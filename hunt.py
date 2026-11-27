@@ -59,12 +59,12 @@ GROUPS = [
     ("bluetooth_earphones", "WF-1000XM5", "WF-1000XM5"),
     ("game_consoles", "Nintendo Switch", "Nintendo Switch"),
     ("game_consoles", "PS5", "PS5 本体"),
-    ("game_consoles", "PS4", "PS4 本体"),
     ("game_consoles", "Xbox Series S", "Xbox Series S 本体"),
     ("cameras", "Osmo Pocket 3", "Osmo Pocket 3"),
     ("cameras", "Osmo Pocket 3", "DJI Pocket 3"),
-    ("smartphones", "iPhone 13", "iPhone 13"),
-    ("smartphones", "iPhone 12", "iPhone 12"),
+    ("smartphones", "iPhone 17", "iPhone 17 本体"),
+    ("smartphones", "iPhone 17", "iPhone 17 Pro 本体"),
+    ("tablets", "iPad", "iPad 本体"),
     ("smartphones", "Pixel 8", "Pixel 8"),
 ]
 
@@ -75,11 +75,10 @@ MODEL_KEYWORDS = {
     "WF-1000XM5": ["WF-1000XM5"],
     "Nintendo Switch": ["Nintendo Switch", "ニンテンドースイッチ", "Switch"],
     "PS5": ["PS5"],
-    "PS4": ["PS4"],
     "Xbox Series S": ["Series S"],
     "Osmo Pocket 3": ["Pocket 3"],
-    "iPhone 13": ["iPhone 13"],
-    "iPhone 12": ["iPhone 12"],
+    "iPhone 17": ["iPhone 17", "iPhone17"],
+    "iPad": ["iPad"],
     "Pixel 8": ["Pixel 8"],
 }
 
@@ -235,6 +234,7 @@ RAKUMA_CATEGORY_OK = {
     "game_consoles": _rakuma_console_ok,
     "smartphones": lambda path: bool(path) and "スマートフォン本体" in path,
     "bluetooth_earphones": lambda path: bool(path) and ("ヘッドフォン/イヤフォン" in path or "イヤホン" in path),
+    "tablets": lambda path: bool(path) and "タブレット" in path,
     "cameras": lambda path: bool(path) and "カメラ" in path and not any(
         w in path for w in ["フィルター", "自撮り棒", "PC周辺機器"]),
 }
@@ -244,12 +244,8 @@ RAKUMA_CATEGORY_OK = {
 RAKUMA_EXTRA_QUERIES = [
     ("game_consoles", "PS5", "CFI-1200 本体"),
     ("game_consoles", "PS5", "CFI-1100 本体"),
-    ("game_consoles", "PS4", "CUH-1200 本体"),
-    ("game_consoles", "PS4", "CUH-1100 本体"),
     ("game_consoles", "Nintendo Switch", "HAC-001 本体"),
     ("game_consoles", "Nintendo Switch", "HEG-001 本体"),
-    ("smartphones", "iPhone 13", "iPhone13 128GB 本体"),
-    ("smartphones", "iPhone 12", "iPhone12 128GB 本体"),
 ]
 
 
@@ -490,6 +486,20 @@ def main():
                 r2["excluded_reason"] = f"description junk marker: {hit.group(0)}"
                 excluded.append(r2)
                 continue
+            # User rule 2026-11-27: a Switch without controllers is not
+            # wanted at all -- exclude console-only listings and any whose
+            # title/description never mentions Joy-Con / a controller.
+            if group == "Nintendo Switch":
+                text = r["title"] + " " + desc
+                no_ctl = re.search(
+                    r"(ジョイコン|Joy-Con|コントローラー).{0,8}"
+                    r"(なし|ありません|欠品|付属しません|別売)", text)
+                if ("本体のみ" in r["title"] or no_ctl
+                        or not re.search(r"ジョイコン|Joy-Con|コントローラー", text)):
+                    r2 = dict(r)
+                    r2["excluded_reason"] = "Switch without controller (user rule)"
+                    excluded.append(r2)
+                    continue
             b = dict(r)
             b["group_median_jpy"] = median
             b["group_count"] = len(recs)
