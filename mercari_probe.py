@@ -60,9 +60,21 @@ def main():
         out["http"] = {"count": 0, "error": traceback.format_exc()[-500:]}
     try:
         from scrapling.fetchers import StealthyFetcher
+        def _pick_japan(page):
+            # Mercari shows a region dialog to non-JP IPs; choose Japan and
+            # confirm so prices render in JPY instead of USD.
+            try:
+                page.get_by_text("日本", exact=True).first.click(timeout=6000)
+                page.wait_for_timeout(800)
+                page.get_by_text("続ける", exact=True).first.click(timeout=6000)
+                page.wait_for_timeout(4000)
+            except Exception:
+                pass
+
         page = StealthyFetcher.fetch(URL, headless=True, network_idle=True,
                                      timeout=90000, wait=5000,
-                                     locale="ja-JP", timezone_id="Asia/Tokyo")
+                                     locale="ja-JP", timezone_id="Asia/Tokyo",
+                                     page_action=_pick_japan)
         items = extract(page)
         out["stealthy"] = {"count": len(items), "sample": items[:5],
                            "diagnostics": diagnostics(page)}
