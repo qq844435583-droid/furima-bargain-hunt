@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install scraper
-        run: pip install "scrapling==0.5.1"
+        run: pip install "scrapling[fetchers]==0.5.1"
       - name: Run hunt
         run: python hunt.py
       - name: Diff new bargains
