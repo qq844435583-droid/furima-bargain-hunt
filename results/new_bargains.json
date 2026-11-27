@@ -4,38 +4,285 @@
   {
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "smartphones",
-   "group": "iPhone 12",
-   "query": "iPhone 12",
-   "title": "Apple iPhone 12 128gb ホワイト SIMフリー 本体",
-   "price_jpy": 13500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733423230",
-   "first_seen_at": "2026-11-27T13:01:32.553399+00:00",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad 第4世代 ホワイト 本体 タブレット",
+   "price_jpy": 3000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z728114154",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 24650.0,
-   "group_count": 72,
+   "group_median_jpy": 13500,
+   "group_count": 87,
    "reasons": [
-    "13500 <= 70% of group median 24650 (n=72)"
+    "3000 <= 70% of group median 13500 (n=87)"
    ],
    "description_checked": true
   },
   {
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "game_consoles",
-   "group": "PS4",
-   "query": "PS4 本体",
-   "title": "最終値下げ　SONY PS4 本体 ジェット・ブラック 接続ケーブルセット　動作良好　　horiコントローラー付き",
-   "price_jpy": 14900,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z677022370",
-   "first_seen_at": "2026-11-27T13:01:32.553399+00:00",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad Air シルバー Wi-Fi モデル タブレット本体 32gb",
+   "price_jpy": 3000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z723503286",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 21350.0,
-   "group_count": 90,
+   "group_median_jpy": 13500,
+   "group_count": 87,
    "reasons": [
-    "14900 <= 70% of group median 21350 (n=90)"
+    "3000 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad mini 3 本体 タブレット wifi cellular モデル",
+   "price_jpy": 3500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z723506356",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "3500 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad mini 4 16GB 本体のみ",
+   "price_jpy": 4200,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z723369308",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "4200 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "正常品iPad第5世代(A1822)本体32GBバッテリ容量80%DMPTK",
+   "price_jpy": 5900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z726239406",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "5900 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "19715 iPad5世代　32GB シルバー Wi-Fiモデル　中古品　※本体のみ",
+   "price_jpy": 5900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z711370456",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "5900 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "正常品SIMフリーiPad第5世代本体32GBバッテリ容量83%GCTVT",
+   "price_jpy": 6000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z731929198",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "6000 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "13061 iPad6世代　32GB シルバー　Wi-Fiモデル　中古品　※本体のみ",
+   "price_jpy": 6800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z723187944",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "6800 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "動作確認済み　AirPods Pro (第1世代) 本体・ケース　 lightning",
+   "price_jpy": 7000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733692178",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12300.0,
+   "group_count": 32,
+   "reasons": [
+    "7000 <= 70% of group median 12300 (n=32)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "正常品SIMフリーiPad第5世代本体128GBバッテリ容量87%DMPVD",
+   "price_jpy": 7400,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z726234538",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "7400 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "美品」Apple iPad 第6世代本体 シルバー Wifi+セルラー",
+   "price_jpy": 7500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732109292",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "7500 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "正常品SIMフリーiPad第6世代本体32GBバッテリ容量89%DMPZ5",
+   "price_jpy": 8100,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732450618",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "8100 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad 第6世代 32GB 本体 ゴールド",
+   "price_jpy": 9000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z717029660",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "9000 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "tablets",
+   "group": "iPad",
+   "query": "iPad 本体",
+   "title": "Apple iPad 本体 シルバー タブレット",
+   "price_jpy": 9200,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z726757140",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13500,
+   "group_count": 87,
+   "reasons": [
+    "9200 <= 70% of group median 13500 (n=87)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "smartphones",
+   "group": "iPhone 17",
+   "query": "iPhone 17 本体",
+   "title": "Apple iPhone 17e 256GB ホワイト SIMフリー 本体",
+   "price_jpy": 107000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z731982274",
+   "first_seen_at": "2026-11-27T21:57:14.793434+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 156350.0,
+   "group_count": 102,
+   "reasons": [
+    "107000 <= 70% of group median 156350 (n=102)"
    ],
    "description_checked": true
   }
