@@ -1,1 +1,43 @@
-{"run_at": null, "bargains": []}
+{
+ "run_at": null,
+ "bargains": [
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "smartphones",
+   "group": "iPhone 12",
+   "query": "iPhone 12",
+   "title": "Apple iPhone 12 128gb ホワイト SIMフリー 本体",
+   "price_jpy": 13500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733423230",
+   "first_seen_at": "2026-11-27T13:01:32.553399+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24650.0,
+   "group_count": 72,
+   "reasons": [
+    "13500 <= 70% of group median 24650 (n=72)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "game_consoles",
+   "group": "PS4",
+   "query": "PS4 本体",
+   "title": "最終値下げ　SONY PS4 本体 ジェット・ブラック 接続ケーブルセット　動作良好　　horiコントローラー付き",
+   "price_jpy": 14900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z677022370",
+   "first_seen_at": "2026-11-27T13:01:32.553399+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 21350.0,
+   "group_count": 90,
+   "reasons": [
+    "14900 <= 70% of group median 21350 (n=90)"
+   ],
+   "description_checked": true
+  }
+ ]
+}
