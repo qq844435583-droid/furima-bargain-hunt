@@ -61,7 +61,8 @@ def main():
     try:
         from scrapling.fetchers import StealthyFetcher
         page = StealthyFetcher.fetch(URL, headless=True, network_idle=True,
-                                     timeout=90000, wait=5000)
+                                     timeout=90000, wait=5000,
+                                     locale="ja-JP", timezone_id="Asia/Tokyo")
         items = extract(page)
         out["stealthy"] = {"count": len(items), "sample": items[:5],
                            "diagnostics": diagnostics(page)}
