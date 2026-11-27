@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Probe: can Mercari search be scraped from a GitHub Actions runner?
+"""Probe v2: can Mercari search be scraped from a GitHub Actions runner?
 
-Tries (1) plain HTTP Fetcher and (2) StealthyFetcher (real headless browser)
-on a Mercari search page and records how many item links each extracts.
+v1 result: HTTP Fetcher got 0 items (empty shell, as expected); the stealthy
+browser launched (after `patchright install chromium`) but extracted 0 item
+links with no error. v2 records page diagnostics (title, text snippet, anchor
+counts) so a bot wall / empty page can be told apart from a parser mismatch.
 Writes results/mercari_probe.json. Read-only, no login.
 """
 import json
@@ -32,6 +34,21 @@ def extract(page):
     return items
 
 
+def diagnostics(page):
+    anchors = page.css("a[href]")
+    item_like = [a.attrib.get("href") for a in anchors
+                 if a.attrib.get("href") and "/item" in a.attrib["href"]]
+    titles = page.css("title")
+    body = re.sub(r"\s+", " ", page.get_all_text() or "").strip()
+    return {
+        "page_title": (titles[0].text if titles else "") or "",
+        "anchors_total": len(anchors),
+        "anchors_with_item_in_href": len(item_like),
+        "item_href_sample": item_like[:5],
+        "body_text_first_400": body[:400],
+    }
+
+
 def main():
     out = {"url": URL, "http": {}, "stealthy": {}}
     from scrapling.fetchers import Fetcher
@@ -44,9 +61,10 @@ def main():
     try:
         from scrapling.fetchers import StealthyFetcher
         page = StealthyFetcher.fetch(URL, headless=True, network_idle=True,
-                                     timeout=90000)
+                                     timeout=90000, wait=5000)
         items = extract(page)
-        out["stealthy"] = {"count": len(items), "sample": items[:5]}
+        out["stealthy"] = {"count": len(items), "sample": items[:5],
+                           "diagnostics": diagnostics(page)}
     except Exception:
         out["stealthy"] = {"count": 0, "error": traceback.format_exc()[-800:]}
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
