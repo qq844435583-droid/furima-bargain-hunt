@@ -1,0 +1,529 @@
+#!/usr/bin/env python3
+"""
+Bargain hunter for Japanese flea markets, built on Scrapling (D4Vinci/Scrapling).
+
+Sites (read-only, public listings, no login, no buying):
+  - Rakuma  (ラクマ)        https://fril.jp/s?query=...&sort=created_at&order=desc
+  - Mercari (メルカリ)      https://jp.mercari.com/search?keyword=...&sort=created_time&order=desc
+  - PayPay Furima (PayPayフリマ) https://paypayfleamarket.yahoo.co.jp/search/...
+
+Strategy:
+  Fetcher (HTTP, curl_cffi impersonation) first.
+  StealthyFetcher (Chromium) only as a one-shot fallback per site when the
+  HTTP fetch returns blocked/empty -- in this sandbox the only Chromium is
+  /opt/hatch/bin/hatch-chromium-sandbox, which has no outbound network, and
+  downloading a Playwright Chromium is policy-blocked (403 from the CDN
+  mirror), so the stealth fallback is expected to fail here and is recorded
+  honestly in site_status instead of being retried for every query.
+
+Bargain logic (tightened 2026-11-27 after main-chat re-verification):
+  Per (site, model group) with >= MIN_GROUP (8) usable listings, compute the
+  median price; flag listings priced <= 70% of the median ONLY.
+  The old "absolute-low threshold" OR branch is REMOVED: it let junk and
+  parts-only listings in (e.g. a ¥26,000 iPhone 13 that was actually back-
+  cracked + non-genuine screen + water-damaged).
+  A bargain candidate must also pass, in its title, the real model name
+  AND 本体 (the device itself), and its detail-page description must not
+  contain junk markers (ジャンク / 画面割れ / 非純正 / 水没 / ...).
+  Candidates whose description cannot be fetched are NOT reported as
+  bargains (unverified). Each record carries first_seen_at (this run's
+  timestamp); the search pages do not reliably expose a listing time, so
+  first_seen_at is the only age signal this script can record.
+  Mercari: this script cannot parse it (HTTP 200, empty SSR, signed API);
+  Mercari is covered by the browser channel in the hourly cron, not here.
+
+Output: latest.json next to this script.
+"""
+import json
+import os
+import re
+import statistics
+import sys
+import time
+import urllib.parse
+from datetime import datetime, timezone
+
+from scrapling.fetchers import Fetcher
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "latest.json")
+MIN_GROUP = 8
+BARGAIN_RATIO = 0.70
+
+# ---------------------------------------------------------------- groups
+# category -> list of (group name, search query). No absolute-low thresholds:
+# the absolute-low OR branch was removed 2026-11-27 (it admitted junk).
+GROUPS = [
+    ("bluetooth_earphones", "AirPods Pro", "AirPods Pro"),
+    ("bluetooth_earphones", "AirPods", "AirPods"),
+    ("bluetooth_earphones", "WF-1000XM5", "WF-1000XM5"),
+    ("game_consoles", "Nintendo Switch", "Nintendo Switch"),
+    ("game_consoles", "PS5", "PS5 本体"),
+    ("game_consoles", "PS4", "PS4 本体"),
+    ("game_consoles", "Xbox Series S", "Xbox Series S 本体"),
+    ("cameras", "Osmo Pocket 3", "Osmo Pocket 3"),
+    ("cameras", "Osmo Pocket 3", "DJI Pocket 3"),
+    ("smartphones", "iPhone 13", "iPhone 13"),
+    ("smartphones", "iPhone 12", "iPhone 12"),
+    ("smartphones", "Pixel 8", "Pixel 8"),
+]
+
+# Title must contain the real model name (case-insensitive) AND 本体.
+MODEL_KEYWORDS = {
+    "AirPods Pro": ["AirPods Pro"],
+    "AirPods": ["AirPods"],
+    "WF-1000XM5": ["WF-1000XM5"],
+    "Nintendo Switch": ["Nintendo Switch", "ニンテンドースイッチ", "Switch"],
+    "PS5": ["PS5"],
+    "PS4": ["PS4"],
+    "Xbox Series S": ["Series S"],
+    "Osmo Pocket 3": ["Pocket 3"],
+    "iPhone 13": ["iPhone 13"],
+    "iPhone 12": ["iPhone 12"],
+    "Pixel 8": ["Pixel 8"],
+}
+
+# Description junk markers (checked on the detail page, not just the title).
+# 画面割れ (cracked screen), 非純正 (non-genuine part), 水没 (water damage)
+# are the ones that let a junk iPhone 13 through on the first run.
+DESC_EXCLUDE_RE = re.compile(
+    r"ジャンク|画面割れ|非純正|水没|故障|壊れ|破損|動作未確認|通電未確認|"
+    r"難あり|訳あり|現状品|現状渡し|部品取り|修理前提|ノイズあり|ジャンク品|"
+    r"イジェクト|たまに起こり|左耳.*聞こえ|聞こえにくい|"
+    r"読み込み不可|読み込めな|読み取り不可|折れて|折れてい|スタンド.*折れ|"
+    r"for parts|junk",
+    re.IGNORECASE,
+)
+
+# Titles that are junk / parts / incomplete -- never bargains.
+EXCLUDE_RE = re.compile(
+    r"ジャンク|部品|パーツ|ケースのみ|箱のみ|カバーのみ|充電器のみ|ケーブルのみ|"
+    r"左耳のみ|右耳のみ|左耳だけ|右耳だけ|片耳|イヤーピースのみ|バンドのみ|"
+    r"空箱|説明書のみ|フィルムのみ|故障|壊れ|破損|動作未確認|通電未確認|未確認|難あり|訳あり|"
+    r"現状品|現状渡し|部品取り|修理前提|ノイズあり|ジャンク品|画面割れ|非純正|水没|"
+    r"交換用電池|交換用バッテリー|電池のみ|バッテリーのみ|"
+    r"for parts|junk",
+    re.IGNORECASE,
+)
+
+# Accessory listings that merely mention the model name (phone case, film,
+# stand, controller-only, stick cover, charging cable...). Without this
+# filter the newest-first results are dominated by ¥300-800 accessories and
+# both the medians and the "bargains" become meaningless.
+# A title that also says 本体 (the device itself) is kept.
+ACCESSORY_RE = re.compile(
+    r"ケース|カバー|フィルム|ガラスフィルム|液晶保護|保護フィルム|スタンド|"
+    r"ホルダー|ストラップ|シール|ステッカー|コントローラー|ジョイコン|Joy-Con|"
+    r"充電ケーブル|イヤーピース|イヤーチップ|スキン|デカール|グリップ|ハンドル",
+    re.IGNORECASE,
+)
+
+
+def exclusion_reason(title):
+    # Bare single-ear listings (右耳 / 左耳 without 両耳) are parts, not bargains.
+    if ("右耳" in title or "左耳" in title) and "両耳" not in title:
+        return "single-earbud listing (bare 右耳/左耳), not a pair"
+    if EXCLUDE_RE.search(title):
+        return "junk/parts/case-only/box-only/single-earbud title"
+    if ACCESSORY_RE.search(title) and "本体" not in title:
+        return "accessory (case/film/stand/controller/cable), not the device"
+    # 本体カバー is a cover, not the console, even though 本体 appears.
+    if "カバー" in title:
+        return "accessory: 本体カバー (cover), not the device itself"
+    return None
+
+
+def title_is_real_device(title, group):
+    """Tightened 2026-11-27: title must name the real model AND 本体."""
+    low = title.lower()
+    if group == "Osmo Pocket 3":
+        # Pocket 3 listings often omit 本体; accept device/combo wording, but
+        # reject any title naming an accessory (filter/lens/case/mount/rig
+        # sets slip in via the word セット otherwise — seen 2026-11-27:
+        # "NDフィルターセット" ¥4,750 and "POV撮影セット" ¥6,100 are NOT cameras).
+        if "pocket 3" not in low:
+            return False
+        if re.search(r"フィルター|レンズ|ケース|カバー|三脚|スタンド|マウント|"
+                     r"アダプター|延長|グリップ|ストラップ|撮影|ハンドル|"
+                     r"バッテリーのみ|充電器のみ|ケーブルのみ", title):
+            return False
+        return any(w in title for w in ["本体", "コンボ", "クリエイター"]) or "combo" in low
+    if "本体" not in title:
+        return False
+    kws = MODEL_KEYWORDS.get(group, [group])
+    return any(kw.lower() in low for kw in kws)
+
+
+def fetch_description_text(url):
+    """Fetch a detail page and return its plain text, or None on failure."""
+    try:
+        resp = Fetcher.get(url, timeout=20, stealthy_headers=True)
+        html = resp.html_content or ""
+        if isinstance(html, bytes):
+            html = html.decode("utf-8", "ignore")
+        text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S | re.I)
+        text = re.sub(r"<[^>]+>", " ", text)
+        return re.sub(r"\s+", " ", text)
+    except Exception:
+        return None
+
+PRICE_RE = re.compile(r"[¥￥]\s*([\d,]+)|([\d,]+)\s*円")
+
+
+def parse_price(text):
+    m = PRICE_RE.search(text or "")
+    if not m:
+        return None
+    return int((m.group(1) or m.group(2)).replace(",", ""))
+
+
+# ---------------------------------------------------------------- parsers
+def parse_rakuma(page):
+    out = []
+    for box in page.css(".item-box"):
+        a = box.css("a")
+        if not a:
+            continue
+        a = a[0]
+        href = a.attrib.get("href", "")
+        if "item.fril.jp" not in href:
+            # first anchor should be the item link; otherwise search inside
+            cand = [x for x in box.css("a") if "item.fril.jp" in (x.attrib.get("href") or "")]
+            if not cand:
+                continue
+            a = cand[0]
+            href = a.attrib.get("href", "")
+        title = a.attrib.get("data-rat-item_name") or ""
+        if not title:
+            lines = [ln.strip() for ln in (box.get_all_text() or "").splitlines() if ln.strip()]
+            # lines look like: [brand?, title, '¥', '3,780', ...]
+            title = next((ln for ln in lines if "¥" not in ln and not re.fullmatch(r"[\d,]+", ln)), "")
+        price = None
+        rp = a.attrib.get("data-rat-price")
+        if rp and str(rp).isdigit():
+            price = int(rp)
+        if price is None:
+            price = parse_price(box.get_all_text() or "")
+        # Rakuma's own category path is embedded in the anchor's title attr:
+        # "...の<category path>の商品詳細ページへのリンク". This is the fix for
+        # Rakuma's fuzzy search: gate on Rakuma's classification, not on the
+        # search keyword that surfaced the item.
+        cat = None
+        m = re.search(r"の(.+?)の商品詳細ページ", a.attrib.get("title") or "")
+        if m:
+            cat = m.group(1)
+        if title and price:
+            out.append({"title": title.strip(), "price": price, "url": href,
+                        "category_path": cat})
+    return out
+
+
+# Rakuma category gate (added 2026-11-27): the terminal category in Rakuma's
+# own path must match the item type we are hunting. Measured on PS5 本体:
+# broad search page 1 had 2/40 real consoles; category-gated + model-code
+# queries are far more precise, and medians computed after gating are sane.
+def _rakuma_console_ok(path):
+    if not path or "ゲーム機本体" not in path:
+        return False
+    # Terminal category is the text inside the last (...): reject software.
+    m = re.search(r"\(([^()]*)\)\s*$", path)
+    terminal = m.group(1) if m else path
+    return "ゲームソフト" not in terminal
+
+
+RAKUMA_CATEGORY_OK = {
+    "game_consoles": _rakuma_console_ok,
+    "smartphones": lambda path: bool(path) and "スマートフォン本体" in path,
+    "bluetooth_earphones": lambda path: bool(path) and ("ヘッドフォン/イヤフォン" in path or "イヤホン" in path),
+    "cameras": lambda path: bool(path) and "カメラ" in path and not any(
+        w in path for w in ["フィルター", "自撮り棒", "PC周辺機器"]),
+}
+
+# Extra Rakuma-only model-code queries: sellers of real devices write the
+# model number; software/accessory listings usually do not.
+RAKUMA_EXTRA_QUERIES = [
+    ("game_consoles", "PS5", "CFI-1200 本体"),
+    ("game_consoles", "PS5", "CFI-1100 本体"),
+    ("game_consoles", "PS4", "CUH-1200 本体"),
+    ("game_consoles", "PS4", "CUH-1100 本体"),
+    ("game_consoles", "Nintendo Switch", "HAC-001 本体"),
+    ("game_consoles", "Nintendo Switch", "HEG-001 本体"),
+    ("smartphones", "iPhone 13", "iPhone13 128GB 本体"),
+    ("smartphones", "iPhone 12", "iPhone12 128GB 本体"),
+]
+
+
+def parse_paypay(page):
+    out, seen = [], set()
+    for a in page.css('a[href*="/item/"]'):
+        href = a.attrib.get("href", "")
+        m = re.search(r"/item/([a-z0-9]+)", href or "")
+        if not m or m.group(1) in seen:
+            continue
+        text = a.get_all_text() or ""
+        price = parse_price(text)
+        if price is None:
+            continue
+        # Card text: "<price>円", badges (いいね！ / 最大10%対象 ...), then title.
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        title_parts = []
+        for ln in lines:
+            if re.fullmatch(r"[\d,]+\s*円", ln) or ln in ("いいね！",) or "対象" in ln and len(ln) <= 10:
+                continue
+            title_parts.append(ln)
+        title = " ".join(title_parts).strip()
+        if not title:
+            continue
+        seen.add(m.group(1))
+        out.append({
+            "title": title,
+            "price": price,
+            "url": "https://paypayfleamarket.yahoo.co.jp/item/" + m.group(1),
+        })
+    return out
+
+
+def parse_mercari(page):
+    out, seen = [], set()
+    for a in page.css('a[href*="/item/"]'):
+        href = a.attrib.get("href", "") or ""
+        m = re.search(r"/item/(m\d+)", href)
+        if not m or m.group(1) in seen:
+            continue
+        text = a.get_all_text() or ""
+        price = parse_price(text)
+        if price is None:
+            continue
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        title = next((ln for ln in lines if "¥" not in ln and "円" not in ln), "")
+        if not title:
+            continue
+        seen.add(m.group(1))
+        out.append({
+            "title": title,
+            "price": price,
+            "url": "https://jp.mercari.com/item/" + m.group(1),
+        })
+    return out
+
+
+SITES = {
+    "rakuma": {
+        "label": "Rakuma (ラクマ)",
+        "url": lambda q: "https://fril.jp/s?query={}&order=desc&sort=created_at".format(urllib.parse.quote(q)),
+        "parse": parse_rakuma,
+    },
+    "mercari": {
+        "label": "Mercari (メルカリ)",
+        "url": lambda q: "https://jp.mercari.com/search?keyword={}&sort=created_time&order=desc&status=on_sale".format(urllib.parse.quote(q)),
+        "parse": parse_mercari,
+    },
+    "paypay_furima": {
+        "label": "PayPay Furima (PayPayフリマ)",
+        "url": lambda q: "https://paypayfleamarket.yahoo.co.jp/search/{}".format(urllib.parse.quote(q)),
+        "parse": parse_paypay,
+    },
+}
+
+
+def fetch_http(url):
+    """Return (status, Selector page or None)."""
+    resp = Fetcher.get(url, timeout=30, stealthy_headers=True)
+    return getattr(resp, "status", None), resp
+
+
+def try_stealth_once(url):
+    """One StealthyFetcher attempt; returns (ok, evidence string)."""
+    from scrapling.fetchers import StealthyFetcher
+
+    exe = os.environ.get("SCRAPLING_CHROMIUM", "/opt/hatch/bin/hatch-chromium-sandbox")
+    kwargs = dict(headless=True, network_idle=False, timeout=30000)
+    if os.path.exists(exe):
+        kwargs["executable_path"] = exe
+    try:
+        resp = StealthyFetcher.fetch(url, **kwargs)
+        html = resp.html_content or ""
+        if isinstance(html, bytes):
+            html = html.decode("utf-8", "ignore")
+        return True, f"status={getattr(resp, 'status', None)} html_len={len(html)}"
+    except Exception as e:  # noqa: BLE001 - evidence is the point
+        return False, f"{type(e).__name__}: {str(e)[:300]}"
+
+
+# ---------------------------------------------------------------- main
+def main():
+    site_status = {}
+    listings, excluded = [], []
+    seen_urls = set()
+    stealth_tried = {}
+
+    run_at = datetime.now(timezone.utc).isoformat()
+    for site_key, site in SITES.items():
+        st = {"label": site["label"], "http_statuses": {}, "parsed": 0, "notes": []}
+        site_status[site_key] = st
+        if site_key == "mercari":
+            # Known 2026-11-27: Mercari HTTP search returns 200/empty SSR and
+            # StealthyFetcher has no network in this sandbox, so this script
+            # records 0 and Mercari is covered by the browser channel in the
+            # hourly cron instead. Do not waste a stealth attempt on it.
+            st["notes"].append(
+                "Mercari is browser-channel only (see cron): HTTP search returns "
+                "empty SSR (signed API), StealthyFetcher has no network here."
+            )
+        # Build the job list for this site. Rakuma gets: pages 1+2 of each
+        # broad query (pagination verified: &page=2 has zero overlap) plus
+        # model-code queries, because its search is fuzzy.
+        jobs = []
+        for category, group, query in GROUPS:
+            if site_key == "rakuma":
+                jobs.append((category, group, query, site["url"](query)))
+                jobs.append((category, group, query, site["url"](query) + "&page=2"))
+            else:
+                jobs.append((category, group, query, site["url"](query)))
+        if site_key == "rakuma":
+            for category, group, query in RAKUMA_EXTRA_QUERIES:
+                jobs.append((category, group, query, site["url"](query)))
+
+        for category, group, query, url in jobs:
+            try:
+                status, page = fetch_http(url)
+            except Exception as e:  # noqa: BLE001
+                st["notes"].append(f"{group}: HTTP fetch error {type(e).__name__}: {str(e)[:200]}")
+                continue
+            st["http_statuses"][group] = status
+            html_len = 0
+            try:
+                hc = page.html_content
+                html_len = len(hc) if hc else 0
+            except Exception:
+                pass
+            items = site["parse"](page) if page is not None else []
+
+            # Stealth fallback: once per site, only when HTTP gave no listings.
+            # (Mercari is skipped above: its stealth attempt is known to fail
+            # with net::ERR_INTERNET_DISCONNECTED in this sandbox.)
+            if not items and site_key != "mercari" and site_key not in stealth_tried:
+                ok, evidence = try_stealth_once(url)
+                stealth_tried[site_key] = (ok, evidence)
+                st["notes"].append(
+                    f"HTTP returned 0 listings for '{group}' (status={status}, html_len={html_len}); "
+                    f"StealthyFetcher fallback tried once: ok={ok}, {evidence}"
+                )
+            elif not items:
+                st["notes"].append(f"{group}: 0 listings parsed (status={status}, html_len={html_len})")
+
+            for it in items:
+                if it["url"] in seen_urls:
+                    continue
+                seen_urls.add(it["url"])
+                rec = {
+                    "site": site_key,
+                    "site_label": site["label"],
+                    "category": category,
+                    "group": group,
+                    "query": query,
+                    "title": it["title"],
+                    "price_jpy": it["price"],
+                    "url": it["url"],
+                    "first_seen_at": run_at,
+                    "listed_at_text": None,
+                    "category_path": it.get("category_path"),
+                }
+                reason = exclusion_reason(it["title"])
+                # Switch 2 is a different, pricier console: keep it out of the
+                # Nintendo Switch group or it inflates that group's median.
+                if not reason and group == "Nintendo Switch" and re.search(
+                        r"Switch\s*2|スイッチ\s*2|Nintendo Switch 2", it["title"], re.IGNORECASE):
+                    reason = "Nintendo Switch 2, different model"
+                # Rakuma fuzzy-search fix: gate on Rakuma's own category.
+                if not reason and site_key == "rakuma":
+                    gate = RAKUMA_CATEGORY_OK.get(category)
+                    if gate is not None and not gate(it.get("category_path")):
+                        reason = f"rakuma category mismatch: {it.get('category_path')}"
+                if reason:
+                    rec["excluded_reason"] = reason
+                    excluded.append(rec)
+                else:
+                    listings.append(rec)
+                    st["parsed"] += 1
+            time.sleep(0.5)  # be polite
+
+    # ------------------------------------------------ bargain logic
+    from collections import defaultdict
+
+    by_group = defaultdict(list)
+    for rec in listings:
+        by_group[(rec["site"], rec["group"])].append(rec)
+
+    group_stats, bargains = [], []
+    for (site_key, group), recs in sorted(by_group.items()):
+        prices = sorted(r["price_jpy"] for r in recs)
+        median = statistics.median(prices) if prices else None
+        group_stats.append({
+            "site": site_key, "group": group, "count_usable": len(recs),
+            "min_jpy": prices[0] if prices else None,
+            "median_jpy": median,
+            "max_jpy": prices[-1] if prices else None,
+        })
+        for r in recs:
+            # Median-only rule; absolute-low OR branch removed 2026-11-27.
+            if not (median and len(recs) >= MIN_GROUP and r["price_jpy"] <= BARGAIN_RATIO * median):
+                continue
+            # Title must name the real model AND 本体.
+            if not title_is_real_device(r["title"], group):
+                r2 = dict(r)
+                r2["excluded_reason"] = "title lacks real model name and/or 本体"
+                excluded.append(r2)
+                continue
+            # Detail-page description check (junk markers incl. 画面割れ /
+            # 非純正 / 水没). Unverified descriptions are NOT bargains.
+            desc = fetch_description_text(r["url"])
+            time.sleep(0.5)
+            if desc is None:
+                r2 = dict(r)
+                r2["excluded_reason"] = "description could not be fetched (unverified)"
+                excluded.append(r2)
+                continue
+            hit = DESC_EXCLUDE_RE.search(desc)
+            if hit:
+                r2 = dict(r)
+                r2["excluded_reason"] = f"description junk marker: {hit.group(0)}"
+                excluded.append(r2)
+                continue
+            b = dict(r)
+            b["group_median_jpy"] = median
+            b["group_count"] = len(recs)
+            b["reasons"] = [f"{r['price_jpy']} <= 70% of group median {int(median)} (n={len(recs)})"]
+            b["description_checked"] = True
+            bargains.append(b)
+
+    bargains.sort(key=lambda b: b["price_jpy"])
+    result = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "tool": "Scrapling Fetcher (StealthyFetcher fallback attempted once per empty site)",
+        "site_status": site_status,
+        "group_stats": group_stats,
+        "total_listings_parsed_usable": len(listings),
+        "total_excluded_junk_parts": len(excluded),
+        "bargain_count": len(bargains),
+        "bargains": bargains,
+        "listings": listings,
+        "excluded": excluded,
+    }
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+
+    print(json.dumps({
+        "total_listings_parsed_usable": len(listings),
+        "total_excluded": len(excluded),
+        "bargain_count": len(bargains),
+        "per_site_parsed": {k: v["parsed"] for k, v in site_status.items()},
+    }, ensure_ascii=False))
+    for b in bargains:
+        print(f"BARGAIN [{b['site']}/{b['group']}] ¥{b['price_jpy']:,} median=¥{int(b['group_median_jpy'] or 0):,} "
+              f"{b['title'][:70]} -> {b['url']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
