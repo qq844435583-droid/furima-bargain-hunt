@@ -249,6 +249,40 @@ RAKUMA_EXTRA_QUERIES = [
 ]
 
 
+
+
+def ipad_generation_ok(title):
+    """User rule 2026-11-28: no old iPads. Regular iPad only from the 9th
+    generation, mini only from the 5th. Air/Pro (not covered by the user's
+    wording) are held to the same era: Air 4+ / M-chip, Pro M-chip or gen 3+.
+    A listing whose generation cannot be identified from the title fails --
+    unverifiable means not reported."""
+    t = re.sub(r"\s+", "", title or "")
+    low = t.lower()
+    if "mini" in low:
+        m = re.search(r"mini第?(\d+)", low) or re.search(r"第(\d+)世代mini", low)
+        return bool(m) and int(m.group(1)) >= 5
+    if "air" in low:
+        if re.search(r"m[123](?![0-9])", low):
+            return True
+        m = re.search(r"air第?(\d+)", low) or re.search(r"第(\d+)世代", low)
+        return bool(m) and int(m.group(1)) >= 4
+    if "pro" in low:
+        if re.search(r"m[124](?![0-9])", low):
+            return True
+        m = re.search(r"第(\d+)世代", low)
+        return bool(m) and int(m.group(1)) >= 3
+    if "a16" in low:  # 11th-gen iPad (2025) is often listed by chip name
+        return True
+    m = re.search(r"第(\d+)世代", low)
+    if m:
+        return int(m.group(1)) >= 9
+    # Bare form ("iPad 10.9インチ" = 10th gen). Only 9/10/11 are plausible
+    # generations here; capacities (64/128/256GB) must not match.
+    return bool(re.search(r"ipad(9|10|11)(?![0-9])", low))
+
+
+
 def parse_paypay(page):
     out, seen = [], set()
     for a in page.css('a[href*="/item/"]'):
@@ -431,6 +465,10 @@ def main():
                 if not reason and group == "Nintendo Switch" and re.search(
                         r"Switch\s*2|スイッチ\s*2|Nintendo Switch 2", it["title"], re.IGNORECASE):
                     reason = "Nintendo Switch 2, different model"
+                # User rule 2026-11-28: iPad generation cutoff (regular
+                # >= 9th gen, mini >= 5th gen); unidentifiable = excluded.
+                if not reason and group == "iPad" and not ipad_generation_ok(it["title"]):
+                    reason = "iPad generation below cutoff or unidentifiable"
                 # Rakuma fuzzy-search fix: gate on Rakuma's own category.
                 if not reason and site_key == "rakuma":
                     gate = RAKUMA_CATEGORY_OK.get(category)
