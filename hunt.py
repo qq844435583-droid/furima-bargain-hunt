@@ -57,6 +57,14 @@ GROUPS = [
     ("bluetooth_earphones", "AirPods Pro", "AirPods Pro"),
     ("bluetooth_earphones", "AirPods", "AirPods"),
     ("bluetooth_earphones", "WF-1000XM5", "WF-1000XM5"),
+    ("bluetooth_earphones", "WH-1000XM4", "WH-1000XM4"),
+    ("bluetooth_earphones", "WH-1000XM4", "WH1000XM4"),
+    ("bluetooth_earphones", "WH-1000XM5", "WH-1000XM5"),
+    ("bluetooth_earphones", "WH-1000XM5", "WH1000XM5"),
+    ("bluetooth_earphones", "WH-1000XM6", "WH-1000XM6"),
+    ("bluetooth_earphones", "WH-1000XM6", "WH1000XM6"),
+    ("bluetooth_earphones", "MOMENTUM 4", "MOMENTUM 4 Wireless"),
+    ("bluetooth_earphones", "MOMENTUM 4", "MOMENTUM4"),
     ("game_consoles", "Nintendo Switch", "Nintendo Switch"),
     ("game_consoles", "PS5", "PS5 本体"),
     ("game_consoles", "Xbox Series S", "Xbox Series S 本体"),
@@ -73,6 +81,10 @@ MODEL_KEYWORDS = {
     "AirPods Pro": ["AirPods Pro"],
     "AirPods": ["AirPods"],
     "WF-1000XM5": ["WF-1000XM5"],
+    "WH-1000XM4": ["WH-1000XM4", "WH1000XM4"],
+    "WH-1000XM5": ["WH-1000XM5", "WH1000XM5"],
+    "WH-1000XM6": ["WH-1000XM6", "WH1000XM6"],
+    "MOMENTUM 4": ["MOMENTUM 4", "MOMENTUM4"],
     "Nintendo Switch": ["Nintendo Switch", "ニンテンドースイッチ", "Switch"],
     "PS5": ["PS5"],
     "Xbox Series S": ["Series S"],
@@ -147,6 +159,15 @@ def title_is_real_device(title, group):
                      r"バッテリーのみ|充電器のみ|ケーブルのみ", title):
             return False
         return any(w in title for w in ["本体", "コンボ", "クリエイター"]) or "combo" in low
+    if group in ("WH-1000XM4", "WH-1000XM5", "WH-1000XM6", "MOMENTUM 4"):
+        # Over-ear headphones (user added 2026-11-28): sellers rarely write
+        # 本体 for headphones, so require the model name and reject
+        # accessory titles and Sennheiser's MOMENTUM True Wireless earbuds.
+        if re.search(r"ケース|カバー|イヤーパッド|ヘッドバンド|ケーブルのみ|"
+                     r"充電器のみ|True\s*Wireless", title, re.IGNORECASE):
+            return False
+        kws = MODEL_KEYWORDS.get(group, [group])
+        return any(kw.lower() in low for kw in kws)
     if "本体" not in title:
         return False
     kws = MODEL_KEYWORDS.get(group, [group])
@@ -469,6 +490,9 @@ def main():
                 # >= 9th gen, mini >= 5th gen); unidentifiable = excluded.
                 if not reason and group == "iPad" and not ipad_generation_ok(it["title"]):
                     reason = "iPad generation below cutoff or unidentifiable"
+                if not reason and group == "MOMENTUM 4" and re.search(
+                        r"True\s*Wireless", it["title"], re.IGNORECASE):
+                    reason = "MOMENTUM True Wireless earbuds, not the headphone"
                 # Rakuma fuzzy-search fix: gate on Rakuma's own category.
                 if not reason and site_key == "rakuma":
                     gate = RAKUMA_CATEGORY_OK.get(category)
