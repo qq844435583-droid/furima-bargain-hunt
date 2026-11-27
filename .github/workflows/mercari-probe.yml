@@ -18,7 +18,7 @@ jobs:
       - name: Install scraper
         run: pip install "scrapling[fetchers]==0.5.1"
       - name: Install browsers
-        run: scrapling install
+        run: patchright install chromium
       - name: Run probe
         run: python mercari_probe.py
       - name: Commit probe result
