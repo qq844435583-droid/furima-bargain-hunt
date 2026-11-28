@@ -3,6 +3,7 @@ name: hourly-hunt
 on:
   schedule:
     - cron: "13 * * * *"
+    - cron: "43 * * * *"
   workflow_dispatch:
 
 permissions:
