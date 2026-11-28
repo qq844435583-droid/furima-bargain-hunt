@@ -65,6 +65,11 @@ GROUPS = [
     ("bluetooth_earphones", "WH-1000XM6", "WH1000XM6"),
     ("bluetooth_earphones", "MOMENTUM 4", "MOMENTUM 4 Wireless"),
     ("bluetooth_earphones", "MOMENTUM 4", "MOMENTUM4"),
+    ("bluetooth_earphones", "Bose QC Ultra", "Bose QuietComfort Ultra"),
+    ("bluetooth_earphones", "Bose QC45", "Bose QuietComfort 45"),
+    ("bluetooth_earphones", "Bose 700", "Bose Noise Cancelling Headphones 700"),
+    ("bluetooth_earphones", "AirPods Max", "AirPods Max"),
+    ("bluetooth_earphones", "Technics EAH-A800", "Technics EAH-A800"),
     ("game_consoles", "Nintendo Switch", "Nintendo Switch"),
     ("game_consoles", "PS5", "PS5 本体"),
     ("game_consoles", "Xbox Series S", "Xbox Series S 本体"),
@@ -85,6 +90,11 @@ MODEL_KEYWORDS = {
     "WH-1000XM5": ["WH-1000XM5", "WH1000XM5"],
     "WH-1000XM6": ["WH-1000XM6", "WH1000XM6"],
     "MOMENTUM 4": ["MOMENTUM 4", "MOMENTUM4"],
+    "Bose QC Ultra": ["QuietComfort Ultra", "QC Ultra"],
+    "Bose QC45": ["QuietComfort 45", "QuietComfort45", "QC45"],
+    "Bose 700": ["Headphones 700", "NC700", "NCH700"],
+    "AirPods Max": ["AirPods Max"],
+    "Technics EAH-A800": ["EAH-A800"],
     "Nintendo Switch": ["Nintendo Switch", "ニンテンドースイッチ", "Switch"],
     "PS5": ["PS5"],
     "Xbox Series S": ["Series S"],
@@ -159,12 +169,15 @@ def title_is_real_device(title, group):
                      r"バッテリーのみ|充電器のみ|ケーブルのみ", title):
             return False
         return any(w in title for w in ["本体", "コンボ", "クリエイター"]) or "combo" in low
-    if group in ("WH-1000XM4", "WH-1000XM5", "WH-1000XM6", "MOMENTUM 4"):
+    if group in ("WH-1000XM4", "WH-1000XM5", "WH-1000XM6", "MOMENTUM 4",
+                 "Bose QC Ultra", "Bose QC45", "Bose 700", "AirPods Max",
+                 "Technics EAH-A800"):
         # Over-ear headphones (user added 2026-11-28): sellers rarely write
         # 本体 for headphones, so require the model name and reject
         # accessory titles and Sennheiser's MOMENTUM True Wireless earbuds.
         if re.search(r"ケース|カバー|イヤーパッド|ヘッドバンド|ケーブルのみ|"
-                     r"充電器のみ|True\s*Wireless", title, re.IGNORECASE):
+                     r"充電器のみ|True\s*Wireless|サウンドバー|Soundbar",
+                     title, re.IGNORECASE):
             return False
         kws = MODEL_KEYWORDS.get(group, [group])
         return any(kw.lower() in low for kw in kws)
@@ -493,6 +506,11 @@ def main():
                 if not reason and group == "MOMENTUM 4" and re.search(
                         r"True\s*Wireless", it["title"], re.IGNORECASE):
                     reason = "MOMENTUM True Wireless earbuds, not the headphone"
+                if not reason and group == "AirPods" and "AirPods Max" in it["title"]:
+                    reason = "AirPods Max headphone, separate group"
+                if not reason and group == "Bose 700" and re.search(
+                        r"サウンドバー|Soundbar", it["title"], re.IGNORECASE):
+                    reason = "Bose soundbar, not the headphone"
                 # Rakuma fuzzy-search fix: gate on Rakuma's own category.
                 if not reason and site_key == "rakuma":
                     gate = RAKUMA_CATEGORY_OK.get(category)
