@@ -112,6 +112,11 @@ DESC_EXCLUDE_RE = re.compile(
     r"難あり|訳あり|現状品|現状渡し|部品取り|修理前提|ノイズあり|ジャンク品|"
     r"イジェクト|たまに起こり|左耳.*聞こえ|聞こえにくい|"
     r"読み込み不可|読み込めな|読み取り不可|折れて|折れてい|スタンド.*折れ|"
+    # User rule 2026-11-29: no worn-out wear parts on headphones --
+    # peeling/flaking earpads or headband, hydrolysis peeling, missing screws.
+    r"イヤーパッド.{0,12}(剥|脱落|ボロボロ)|パッド.{0,8}(剥がれ|剥落|脱落)|"
+    r"ヘッドバンド.{0,12}(剥|脱落|ボロボロ)|加水分解|"
+    r"ネジ.{0,6}(脱落|欠品|欠落)|ねじ.{0,6}(脱落|欠品|欠落)|"
     r"for parts|junk",
     re.IGNORECASE,
 )
