@@ -1,4 +1,119 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "PS5",
+   "query": "PS5 本体",
+   "title": "【特価セール】アンサー PS5（CFI-2000）用 クーリングファンⅡ【本体一",
+   "price_jpy": 3346,
+   "url": "https://item.fril.jp/be82726a089a96501c850a49660fa33d",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": "ゲームソフト/ゲーム機本体(家庭用ゲーム機本体)",
+   "group_median_jpy": 53400.0,
+   "group_count": 82,
+   "reasons": [
+    "3346 <= 70% of group median 53400 (n=82)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Earbuds ホワイト",
+   "price_jpy": 14500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z734997542",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24799.5,
+   "group_count": 88,
+   "reasons": [
+    "14500 <= 70% of group median 24799 (n=88)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Earbuds ブラック ノイズキャンセリングイヤホン",
+   "price_jpy": 15900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z734971796",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24799.5,
+   "group_count": 88,
+   "reasons": [
+    "15900 <= 70% of group median 24799 (n=88)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QUIETCOMFORT ULTRA EARBUDS ホワイト ノイズキャンセリング",
+   "price_jpy": 16000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732262592",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24799.5,
+   "group_count": 88,
+   "reasons": [
+    "16000 <= 70% of group median 24799 (n=88)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Earbuds ノイズキャンセリング イヤホン",
+   "price_jpy": 16800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z734955774",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24799.5,
+   "group_count": 88,
+   "reasons": [
+    "16800 <= 70% of group median 24799 (n=88)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "smartphones",
+   "group": "iPhone 17",
+   "query": "iPhone 17 本体",
+   "title": "Apple版SIMフリー★新品未開封☆iPhone17e 256GB★MHRQ4J/A☆ソフトピンク★スマホ本体☆送料無料",
+   "price_jpy": 122480,
+   "url": "https://item.fril.jp/df1fe9d2d1934fb861d3df68b9b978d0",
+   "first_seen_at": "2026-11-29T10:20:20.607770+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのスマートフォン/携帯電話(スマートフォン本体)",
+   "group_median_jpy": 176999,
+   "group_count": 25,
+   "reasons": [
+    "122480 <= 70% of group median 176999 (n=25)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
