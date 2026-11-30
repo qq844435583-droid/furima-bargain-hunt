@@ -5,18 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z736133854",
-   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "【新品】Apple AirPods Max ワイヤレスヘッドホン互換品　シルバー",
+   "price_jpy": 2580,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z603428756",
+   "first_seen_at": "2026-11-30T23:41:28.370296+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 7900.0,
-   "group_count": 98,
+   "group_median_jpy": 44000,
+   "group_count": 85,
    "reasons": [
-    "850 <= 70% of group median 7900 (n=98)"
+    "2580 <= 70% of group median 44000 (n=85)"
    ],
    "description_checked": true
   },
@@ -24,37 +24,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン (ブラック)",
-   "price_jpy": 18000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z705701392",
-   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max パープル ワイヤレスヘッドホン",
+   "price_jpy": 29500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733934146",
+   "first_seen_at": "2026-11-30T23:41:28.370296+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 25999,
-   "group_count": 63,
+   "group_median_jpy": 44000,
+   "group_count": 85,
    "reasons": [
-    "18000 <= 70% of group median 25999 (n=63)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック",
-   "price_jpy": 18000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z719315866",
-   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 25999,
-   "group_count": 63,
-   "reasons": [
-    "18000 <= 70% of group median 25999 (n=63)"
+    "29500 <= 70% of group median 44000 (n=85)"
    ],
    "description_checked": true
   }
