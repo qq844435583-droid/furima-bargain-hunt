@@ -5,18 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds ルナブルー",
-   "price_jpy": 15500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z735726304",
-   "first_seen_at": "2026-11-30T10:35:37.613376+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z736133854",
+   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 23000,
-   "group_count": 89,
+   "group_median_jpy": 7900.0,
+   "group_count": 98,
    "reasons": [
-    "15500 <= 70% of group median 23000 (n=89)"
+    "850 <= 70% of group median 7900 (n=98)"
    ],
    "description_checked": true
   },
@@ -24,18 +24,37 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "１７.BOSE QC Ultra Earbuds ワイヤレスイヤホン ブラック",
-   "price_jpy": 15900,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z735246580",
-   "first_seen_at": "2026-11-30T10:35:37.613376+00:00",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン (ブラック)",
+   "price_jpy": 18000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z705701392",
+   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 23000,
-   "group_count": 89,
+   "group_median_jpy": 25999,
+   "group_count": 63,
    "reasons": [
-    "15900 <= 70% of group median 23000 (n=89)"
+    "18000 <= 70% of group median 25999 (n=63)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック",
+   "price_jpy": 18000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z719315866",
+   "first_seen_at": "2026-11-30T11:32:19.667664+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25999,
+   "group_count": 63,
+   "reasons": [
+    "18000 <= 70% of group median 25999 (n=63)"
    ],
    "description_checked": true
   }
