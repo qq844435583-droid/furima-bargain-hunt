@@ -2,40 +2,59 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "【新品】Apple AirPods Max ワイヤレスヘッドホン互換品　シルバー",
-   "price_jpy": 2580,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z603428756",
-   "first_seen_at": "2026-11-30T23:41:28.370296+00:00",
+   "title": "【人気商品】 Quarice イヤークッション AirPods Max交換用 ヘッドフォン用イヤパッド 交換用イヤークッション 快",
+   "price_jpy": 2950,
+   "url": "https://item.fril.jp/d10fa2146b1eecec8a1b6b425fb976ca",
+   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
    "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 44000,
-   "group_count": 85,
+   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 24100,
+   "group_count": 29,
    "reasons": [
-    "2580 <= 70% of group median 44000 (n=85)"
+    "2950 <= 70% of group median 24100 (n=29)"
    ],
    "description_checked": true
   },
   {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Apple AirPods Max パープル ワイヤレスヘッドホン",
-   "price_jpy": 29500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733934146",
-   "first_seen_at": "2026-11-30T23:41:28.370296+00:00",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "【在庫セール】 Dexnor Bose QuietComfort Earbuds II＆QuietComfort Ultra Ea",
+   "price_jpy": 3460,
+   "url": "https://item.fril.jp/0e24525baefffc55eece4a510844a1c3",
+   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
    "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 44000,
-   "group_count": 85,
+   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 15200,
+   "group_count": 55,
    "reasons": [
-    "29500 <= 70% of group median 44000 (n=85)"
+    "3460 <= 70% of group median 15200 (n=55)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "Nintendo Switch",
+   "query": "Nintendo Switch",
+   "title": "【在庫セール】 本体ではない-eXtremeRate switch oledに対応用クリア素材バックプレート&PCスイッチ 背面ス",
+   "price_jpy": 4790,
+   "url": "https://item.fril.jp/efbb1eeb7fc191fd93b919f1e3132ab4",
+   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
+   "listed_at_text": null,
+   "category_path": "ゲームソフト/ゲーム機本体(その他)",
+   "group_median_jpy": 22900.0,
+   "group_count": 70,
+   "reasons": [
+    "4790 <= 70% of group median 22900 (n=70)"
    ],
    "description_checked": true
   }
