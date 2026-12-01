@@ -2,21 +2,192 @@
  "run_at": null,
  "bargains": [
   {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737007854",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 8989.5,
+   "group_count": 106,
+   "reasons": [
+    "850 <= 70% of group median 8989 (n=106)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z736631096",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 8989.5,
+   "group_count": 106,
+   "reasons": [
+    "850 <= 70% of group median 8989 (n=106)"
+   ],
+   "description_checked": true
+  },
+  {
    "site": "rakuma",
    "site_label": "Rakuma (ラクマ)",
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "【人気商品】 Quarice イヤークッション AirPods Max交換用 ヘッドフォン用イヤパッド 交換用イヤークッション 快",
-   "price_jpy": 2950,
-   "url": "https://item.fril.jp/d10fa2146b1eecec8a1b6b425fb976ca",
-   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
+   "title": "【特価商品】 Quarice イヤークッション AirPods Max交換用 ヘッドフォン用イヤパッド 交換用イヤークッション 快",
+   "price_jpy": 3190,
+   "url": "https://item.fril.jp/f3a6362fcec698ea1f29c6a1b1780322",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
    "listed_at_text": null,
    "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
-   "group_median_jpy": 24100,
-   "group_count": 29,
+   "group_median_jpy": 24000.0,
+   "group_count": 30,
    "reasons": [
-    "2950 <= 70% of group median 24100 (n=29)"
+    "3190 <= 70% of group median 24000 (n=30)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM6",
+   "query": "WH-1000XM6",
+   "title": "SONY WH-1000XM6 GM 新色 ブルートゥースヘッドホン オリーブグレー ワイヤレスヘッドホン",
+   "price_jpy": 3999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z730003208",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 36800.0,
+   "group_count": 84,
+   "reasons": [
+    "3999 <= 70% of group median 36800 (n=84)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第一世代 本体",
+   "price_jpy": 4000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z679388576",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 9500,
+   "group_count": 43,
+   "reasons": [
+    "4000 <= 70% of group median 9500 (n=43)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Geekria オーディオケーブル マイク付き ソニー Sony WH-1000XM6 WH-1000XM5 WH-1000XM4",
+   "price_jpy": 4760,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/q1241254108",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 8989.5,
+   "group_count": 106,
+   "reasons": [
+    "4760 <= 70% of group median 8989 (n=106)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "for Sony WH-1000XM5 ヘッドフォン用交換用ヒンジ修理キット (ブラック)",
+   "price_jpy": 6290,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/b1254495426",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25999.5,
+   "group_count": 66,
+   "reasons": [
+    "6290 <= 70% of group median 25999 (n=66)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ブラック",
+   "price_jpy": 14600,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737021938",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25999.5,
+   "group_count": 66,
+   "reasons": [
+    "14600 <= 70% of group median 25999 (n=66)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Earbuds第1世代",
+   "price_jpy": 15000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737119476",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 21900,
+   "group_count": 85,
+   "reasons": [
+    "15000 <= 70% of group median 21900 (n=85)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Headphones ブラック ノイズキャンセリング",
+   "price_jpy": 15200,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z736596128",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 21900,
+   "group_count": 85,
+   "reasons": [
+    "15200 <= 70% of group median 21900 (n=85)"
    ],
    "description_checked": true
   },
@@ -24,37 +195,151 @@
    "site": "rakuma",
    "site_label": "Rakuma (ラクマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "【在庫セール】 Dexnor Bose QuietComfort Earbuds II＆QuietComfort Ultra Ea",
-   "price_jpy": 3460,
-   "url": "https://item.fril.jp/0e24525baefffc55eece4a510844a1c3",
-   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
+   "group": "MOMENTUM 4",
+   "query": "MOMENTUM 4 Wireless",
+   "title": "たいすけさん専用 ゼンハイザー MOMENTUM 4 Wireless 1個",
+   "price_jpy": 16000,
+   "url": "https://item.fril.jp/a09ebf461ca72d991bb808a88cb1cbbc",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
    "listed_at_text": null,
-   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
-   "group_median_jpy": 15200,
-   "group_count": 55,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 22861.0,
+   "group_count": 46,
    "reasons": [
-    "3460 <= 70% of group median 15200 (n=55)"
+    "16000 <= 70% of group median 22861 (n=46)"
    ],
    "description_checked": true
   },
   {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "game_consoles",
-   "group": "Nintendo Switch",
-   "query": "Nintendo Switch",
-   "title": "【在庫セール】 本体ではない-eXtremeRate switch oledに対応用クリア素材バックプレート&PCスイッチ 背面ス",
-   "price_jpy": 4790,
-   "url": "https://item.fril.jp/efbb1eeb7fc191fd93b919f1e3132ab4",
-   "first_seen_at": "2026-12-01T01:57:30.074868+00:00",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ワイヤレスヘッドホン　本体のみ",
+   "price_jpy": 17800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z729697670",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
    "listed_at_text": null,
-   "category_path": "ゲームソフト/ゲーム機本体(その他)",
-   "group_median_jpy": 22900.0,
-   "group_count": 70,
+   "category_path": null,
+   "group_median_jpy": 25999.5,
+   "group_count": 66,
    "reasons": [
-    "4790 <= 70% of group median 22900 (n=70)"
+    "17800 <= 70% of group median 25999 (n=66)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック",
+   "price_jpy": 18000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z727533814",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25999.5,
+   "group_count": 66,
+   "reasons": [
+    "18000 <= 70% of group median 25999 (n=66)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price_jpy": 22200,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48000,
+   "group_count": 83,
+   "reasons": [
+    "22200 <= 70% of group median 48000 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
+   "price_jpy": 31250,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z724212836",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48000,
+   "group_count": 83,
+   "reasons": [
+    "31250 <= 70% of group median 48000 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "【動作確認済み】Apple純正＊AirPods Max＊A2096＊Space Gray with Black Headband",
+   "price_jpy": 31497,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z649666646",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48000,
+   "group_count": 83,
+   "reasons": [
+    "31497 <= 70% of group median 48000 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max シルバー ワイヤレスヘッドホン",
+   "price_jpy": 32500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z729080636",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48000,
+   "group_count": 83,
+   "reasons": [
+    "32500 <= 70% of group median 48000 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 本体 アイポッツ マックス",
+   "price_jpy": 33000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z627455314",
+   "first_seen_at": "2026-12-01T12:14:20.839091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48000,
+   "group_count": 83,
+   "reasons": [
+    "33000 <= 70% of group median 48000 (n=83)"
    ],
    "description_checked": true
   }
