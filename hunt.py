@@ -56,7 +56,6 @@ BARGAIN_RATIO = 0.70
 GROUPS = [
     ("bluetooth_earphones", "AirPods Pro", "AirPods Pro"),
     ("bluetooth_earphones", "AirPods", "AirPods"),
-    ("bluetooth_earphones", "WF-1000XM5", "WF-1000XM5"),
     ("bluetooth_earphones", "WH-1000XM4", "WH-1000XM4"),
     ("bluetooth_earphones", "WH-1000XM4", "WH1000XM4"),
     ("bluetooth_earphones", "WH-1000XM5", "WH-1000XM5"),
@@ -85,7 +84,6 @@ GROUPS = [
 MODEL_KEYWORDS = {
     "AirPods Pro": ["AirPods Pro"],
     "AirPods": ["AirPods"],
-    "WF-1000XM5": ["WF-1000XM5"],
     "WH-1000XM4": ["WH-1000XM4", "WH1000XM4"],
     "WH-1000XM5": ["WH-1000XM5", "WH1000XM5"],
     "WH-1000XM6": ["WH-1000XM6", "WH1000XM6"],
