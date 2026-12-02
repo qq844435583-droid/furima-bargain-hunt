@@ -5,18 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose 700",
-   "query": "Bose Noise Cancelling Headphones 700",
-   "title": "ヘッドホン　BOSE ボーズ Noise Cancelling Headphones 700 NC700 ワイヤレス ブラック 中古品 USE",
-   "price_jpy": 4500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/h1246105490",
-   "first_seen_at": "2026-12-01T19:12:59.422872+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737885408",
+   "first_seen_at": "2026-12-02T11:19:31.610426+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 6595.0,
-   "group_count": 58,
+   "group_median_jpy": 8980,
+   "group_count": 103,
    "reasons": [
-    "4500 <= 70% of group median 6595 (n=58)"
+    "850 <= 70% of group median 8980 (n=103)"
    ],
    "description_checked": true
   },
@@ -24,18 +24,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM6",
-   "query": "WH-1000XM6",
-   "title": "Geekria Apollo 6NOCC 銅アップグレードオーディオケーブル（Sony WH-1000XM6/WH-1000XMa",
-   "price_jpy": 6940,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/d1251025109",
-   "first_seen_at": "2026-12-01T19:12:59.422872+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737575042",
+   "first_seen_at": "2026-12-02T11:19:31.610426+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 36500.0,
-   "group_count": 80,
+   "group_median_jpy": 8980,
+   "group_count": 103,
    "reasons": [
-    "6940 <= 70% of group median 36500 (n=80)"
+    "850 <= 70% of group median 8980 (n=103)"
    ],
    "description_checked": true
   },
@@ -45,16 +45,54 @@
    "category": "bluetooth_earphones",
    "group": "WH-1000XM5",
    "query": "WH-1000XM5",
-   "title": "WH-1000XM5 ブラック",
-   "price_jpy": 18100,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z703900078",
-   "first_seen_at": "2026-12-01T19:12:59.422872+00:00",
+   "title": "SONY WH-1000XM5SA ワイヤレスノイズキャンセリングヘッドホン ブラック",
+   "price_jpy": 19000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z671836022",
+   "first_seen_at": "2026-12-02T11:19:31.610426+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 26000,
-   "group_count": 69,
+   "group_median_jpy": 27500.0,
+   "group_count": 68,
    "reasons": [
-    "18100 <= 70% of group median 26000 (n=69)"
+    "19000 <= 70% of group median 27500 (n=68)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ブラック",
+   "price_jpy": 19000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z710036030",
+   "first_seen_at": "2026-12-02T11:19:31.610426+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 27500.0,
+   "group_count": 68,
+   "reasons": [
+    "19000 <= 70% of group median 27500 (n=68)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "動作確認済み★MWW53ZA/A AirPods Max (USB-C)2024年モデル スターライト 即決あり★即日発送可能★送料無料★226W",
+   "price_jpy": 29000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/k1253588350",
+   "first_seen_at": "2026-12-02T11:19:31.610426+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 45450.0,
+   "group_count": 82,
+   "reasons": [
+    "29000 <= 70% of group median 45450 (n=82)"
    ],
    "description_checked": true
   }
