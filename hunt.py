@@ -115,6 +115,12 @@ DESC_EXCLUDE_RE = re.compile(
     r"イヤーパッド.{0,12}(剥|脱落|ボロボロ)|パッド.{0,8}(剥がれ|剥落|脱落)|"
     r"ヘッドバンド.{0,12}(剥|脱落|ボロボロ)|加水分解|"
     r"ネジ.{0,6}(脱落|欠品|欠落)|ねじ.{0,6}(脱落|欠品|欠落)|"
+    # User rule 2026-12-04: no obvious scratches/damage -- noticeable-scratch
+    # condition labels and explicit scratch/dent mentions are out. Bare
+    # やや傷や汚れあり (light-use grade, no specific scratch described) is
+    # left to the human verification layer.
+    r"目立った傷や汚れあり|目立つ傷|目立つキズ|傷が目立|"
+    r"キズやスレあり(?!ません)|擦り傷|すり傷|へこみ|凹み|"
     r"for parts|junk",
     re.IGNORECASE,
 )
