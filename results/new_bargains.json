@@ -5,18 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "for Sony WH-1000XM5 ヘッドフォン用交換用ヒンジ修理キット (ブラック)♪ns",
-   "price_jpy": 5990,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/k1254899330",
-   "first_seen_at": "2026-12-04T09:40:01.435434+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739372720",
+   "first_seen_at": "2026-12-04T17:26:26.767983+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 25000.0,
-   "group_count": 64,
+   "group_median_jpy": 8999,
+   "group_count": 107,
    "reasons": [
-    "5990 <= 70% of group median 25000 (n=64)"
+    "850 <= 70% of group median 8999 (n=107)"
    ],
    "description_checked": true
   },
@@ -24,18 +24,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods",
-   "query": "AirPods",
-   "title": "Apple AirPods 4 第4世代 ワイヤレスイヤホン 本体 箱付き アクティブノイズキャンセリング付き",
-   "price_jpy": 11500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z729559834",
-   "first_seen_at": "2026-12-04T09:40:01.435434+00:00",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Earbuds 第2世代 ホワイトスモーク",
+   "price_jpy": 15000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739372756",
+   "first_seen_at": "2026-12-04T17:26:26.767983+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 16500,
-   "group_count": 21,
+   "group_median_jpy": 22400,
+   "group_count": 83,
    "reasons": [
-    "11500 <= 70% of group median 16500 (n=21)"
+    "15000 <= 70% of group median 22400 (n=83)"
    ],
    "description_checked": true
   }
