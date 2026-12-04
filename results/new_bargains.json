@@ -5,18 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739071094",
-   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "for Sony WH-1000XM5 ヘッドフォン用交換用ヒンジ修理キット (ブラック)♪ns",
+   "price_jpy": 5990,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/k1254899330",
+   "first_seen_at": "2026-12-04T09:40:01.435434+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 8999.5,
-   "group_count": 112,
+   "group_median_jpy": 25000.0,
+   "group_count": 64,
    "reasons": [
-    "850 <= 70% of group median 8999 (n=112)"
+    "5990 <= 70% of group median 25000 (n=64)"
    ],
    "description_checked": true
   },
@@ -24,37 +24,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods Pro",
-   "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第一世代 本体",
-   "price_jpy": 3500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739100142",
-   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
+   "group": "AirPods",
+   "query": "AirPods",
+   "title": "Apple AirPods 4 第4世代 ワイヤレスイヤホン 本体 箱付き アクティブノイズキャンセリング付き",
+   "price_jpy": 11500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z729559834",
+   "first_seen_at": "2026-12-04T09:40:01.435434+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 7000,
-   "group_count": 37,
+   "group_median_jpy": 16500,
+   "group_count": 21,
    "reasons": [
-    "3500 <= 70% of group median 7000 (n=37)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "完全正規品　Apple AirPods Max スペースグレイ ワイヤレスヘッドホン　シリアル番号付き　廃盤カラー",
-   "price_jpy": 29999,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739024182",
-   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 46400,
-   "group_count": 79,
-   "reasons": [
-    "29999 <= 70% of group median 46400 (n=79)"
+    "11500 <= 70% of group median 16500 (n=21)"
    ],
    "description_checked": true
   }
