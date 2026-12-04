@@ -7,16 +7,16 @@
    "category": "bluetooth_earphones",
    "group": "WH-1000XM4",
    "query": "WH-1000XM4",
-   "title": "SONY ワイヤレスノイズキャンセリングヘッドホン WH-1000XM4 Bluetooth 3.5mmイヤホンジャック",
-   "price_jpy": 6000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z721071076",
-   "first_seen_at": "2026-12-03T18:08:45.210950+00:00",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739071094",
+   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 10500,
-   "group_count": 105,
+   "group_median_jpy": 8999.5,
+   "group_count": 112,
    "reasons": [
-    "6000 <= 70% of group median 10500 (n=105)"
+    "850 <= 70% of group median 8999 (n=112)"
    ],
    "description_checked": true
   },
@@ -24,18 +24,37 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "SONY　ワイヤレスノイズキャンセリングヘッドホン　WH-1000XM4 ブラック　使用感あり",
-   "price_jpy": 6980,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/v1254588592",
-   "first_seen_at": "2026-12-03T18:08:45.210950+00:00",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第一世代 本体",
+   "price_jpy": 3500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739100142",
+   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 10500,
-   "group_count": 105,
+   "group_median_jpy": 7000,
+   "group_count": 37,
    "reasons": [
-    "6980 <= 70% of group median 10500 (n=105)"
+    "3500 <= 70% of group median 7000 (n=37)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "完全正規品　Apple AirPods Max スペースグレイ ワイヤレスヘッドホン　シリアル番号付き　廃盤カラー",
+   "price_jpy": 29999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739024182",
+   "first_seen_at": "2026-12-04T08:41:15.545507+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 46400,
+   "group_count": 79,
+   "reasons": [
+    "29999 <= 70% of group median 46400 (n=79)"
    ],
    "description_checked": true
   }
