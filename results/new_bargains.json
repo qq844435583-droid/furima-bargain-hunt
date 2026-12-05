@@ -5,18 +5,37 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM6",
-   "query": "WH-1000XM6",
-   "title": "Geekria Apollo 6NOCC 銅アップグレードオーディオケーブル（Sony WH-1000XM6/WH-1000♪ns",
-   "price_jpy": 6790,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/g1254906658",
-   "first_seen_at": "2026-12-05T19:14:38.324169+00:00",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Earbuds ブルー　値下げ不可",
+   "price_jpy": 6999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z652889188",
+   "first_seen_at": "2026-12-05T23:27:57.269554+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 37000.0,
-   "group_count": 84,
+   "group_median_jpy": 22000,
+   "group_count": 83,
    "reasons": [
-    "6790 <= 70% of group median 37000 (n=84)"
+    "6999 <= 70% of group median 22000 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY ワイヤレスノイズキャンセリングヘッドホン WH-1000XM4 ブラック",
+   "price_jpy": 8500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z727560244",
+   "first_seen_at": "2026-12-05T23:27:57.269554+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12250.0,
+   "group_count": 110,
+   "reasons": [
+    "8500 <= 70% of group median 12250 (n=110)"
    ],
    "description_checked": true
   }
