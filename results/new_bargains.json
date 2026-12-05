@@ -5,56 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods Pro",
-   "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第1世代 本体 ワイヤレスイヤホン",
-   "price_jpy": 7000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z736492844",
-   "first_seen_at": "2026-12-05T17:29:44.128604+00:00",
+   "group": "WH-1000XM6",
+   "query": "WH-1000XM6",
+   "title": "Geekria Apollo 6NOCC 銅アップグレードオーディオケーブル（Sony WH-1000XM6/WH-1000♪ns",
+   "price_jpy": 6790,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/g1254906658",
+   "first_seen_at": "2026-12-05T19:14:38.324169+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 12900.0,
-   "group_count": 48,
+   "group_median_jpy": 37000.0,
+   "group_count": 84,
    "reasons": [
-    "7000 <= 70% of group median 12900 (n=48)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "SONY WH-1000XM4 ワイヤレスノイズキャンセリングヘッドホン ブラック",
-   "price_jpy": 8300,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z713842872",
-   "first_seen_at": "2026-12-05T17:29:44.128604+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 12600.0,
-   "group_count": 108,
-   "reasons": [
-    "8300 <= 70% of group median 12600 (n=108)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "SONY WH-1000XM4ワイヤレスノイズキャンセリングヘッドホン ブラック",
-   "price_jpy": 8600,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z720863622",
-   "first_seen_at": "2026-12-05T17:29:44.128604+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 12600.0,
-   "group_count": 108,
-   "reasons": [
-    "8600 <= 70% of group median 12600 (n=108)"
+    "6790 <= 70% of group median 37000 (n=84)"
    ],
    "description_checked": true
   }
