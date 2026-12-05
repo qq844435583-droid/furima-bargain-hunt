@@ -517,6 +517,14 @@ def main():
                     reason = "MOMENTUM True Wireless earbuds, not the headphone"
                 if not reason and group == "AirPods" and "AirPods Max" in it["title"]:
                     reason = "AirPods Max headphone, separate group"
+                # User rule 2026-12-05: AirPods earbuds must be noise-
+                # cancelling -- only AirPods 4 ANC stays in this group;
+                # AirPods 2/3/4 (regular) have no ANC. AirPods Pro (ANC)
+                # has its own group.
+                if not reason and group == "AirPods" and not re.search(
+                        r"ANC|ノイズキャンセリング|ノイキャン",
+                        it["title"], re.IGNORECASE):
+                    reason = "AirPods without ANC (user wants noise-cancelling only)"
                 if not reason and group == "Bose 700" and re.search(
                         r"サウンドバー|Soundbar", it["title"], re.IGNORECASE):
                     reason = "Bose soundbar, not the headphone"
