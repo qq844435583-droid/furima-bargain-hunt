@@ -5,18 +5,37 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739768190",
-   "first_seen_at": "2026-12-05T01:46:43.061055+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple純正　USB-C - 3.5mm オーディオケーブル 1.2m ホワイト　airpods max有線",
+   "price_jpy": 6000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739964718",
+   "first_seen_at": "2026-12-05T08:26:01.883558+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 8999.5,
-   "group_count": 112,
+   "group_median_jpy": 48000.0,
+   "group_count": 82,
    "reasons": [
-    "850 <= 70% of group median 8999 (n=112)"
+    "6000 <= 70% of group median 48000 (n=82)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY WH-1000XM4 ワイヤレスノイズキャンセリングヘッドホン ブラック　本体のみ",
+   "price_jpy": 6800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z718257120",
+   "first_seen_at": "2026-12-05T08:26:01.883558+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 10500,
+   "group_count": 109,
+   "reasons": [
+    "6800 <= 70% of group median 10500 (n=109)"
    ],
    "description_checked": true
   }
