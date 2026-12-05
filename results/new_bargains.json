@@ -2,59 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "【特価商品】 Dexnor Bose QuietComfort Earbuds II＆QuietComfort Ultra Ear",
-   "price_jpy": 3500,
-   "url": "https://item.fril.jp/7e4b2590c7e73458c255d8acf8f9540a",
-   "first_seen_at": "2026-12-05T00:10:44.791417+00:00",
-   "listed_at_text": null,
-   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
-   "group_median_jpy": 15000,
-   "group_count": 57,
-   "reasons": [
-    "3500 <= 70% of group median 15000 (n=57)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "game_consoles",
-   "group": "Nintendo Switch",
-   "query": "HAC-001 本体",
-   "title": "Nintendo Switch 本体 ニンテンドースイッチ HAC-001",
-   "price_jpy": 12770,
-   "url": "https://item.fril.jp/f8a1ead17766e64bbbc4f77abfaa4fc7",
-   "first_seen_at": "2026-12-05T00:10:44.791417+00:00",
-   "listed_at_text": null,
-   "category_path": "ゲームソフト/ゲーム機本体(家庭用ゲーム機本体)",
-   "group_median_jpy": 19175.0,
-   "group_count": 76,
-   "reasons": [
-    "12770 <= 70% of group median 19175 (n=76)"
-   ],
-   "description_checked": true
-  },
-  {
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "美品 動作確認済み BOSE QuietComfort Ultra Earbuds 441408 ワイヤレスイヤホン ボーズ",
-   "price_jpy": 14000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/r1253486962",
-   "first_seen_at": "2026-12-05T00:10:44.791417+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z739768190",
+   "first_seen_at": "2026-12-05T01:46:43.061055+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 22000,
-   "group_count": 83,
+   "group_median_jpy": 8999.5,
+   "group_count": 112,
    "reasons": [
-    "14000 <= 70% of group median 22000 (n=83)"
+    "850 <= 70% of group median 8999 (n=112)"
    ],
    "description_checked": true
   }
