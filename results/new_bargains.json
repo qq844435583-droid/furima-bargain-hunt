@@ -4,38 +4,19 @@
   {
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
-   "category": "game_consoles",
-   "group": "Xbox Series S",
-   "query": "Xbox Series S 本体",
-   "title": "Xbox Series S 本体",
-   "price_jpy": 11025,
-   "url": "https://jp.mercari.com/item/m90240741697",
-   "first_seen_at": "2026-12-06T19:15:56.808930+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 51977.0,
-   "group_count": 10,
-   "reasons": [
-    "11025 <= 70% of group median 51977 (n=10)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "【即日発送】【美品】AirPods Max（Lightning）",
-   "price_jpy": 33800,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z682684142",
-   "first_seen_at": "2026-12-06T19:15:56.808930+00:00",
+   "title": "Apple AirPods Max 第1世代 Lightning シルバー",
+   "price_jpy": 26250,
+   "url": "https://jp.mercari.com/item/m79186397593",
+   "first_seen_at": "2026-12-06T22:04:05.030385+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 48800,
-   "group_count": 79,
+   "group_median_jpy": 40689.5,
+   "group_count": 12,
    "reasons": [
-    "33800 <= 70% of group median 48800 (n=79)"
+    "26250 <= 70% of group median 40689 (n=12)"
    ],
    "description_checked": true
   }
