@@ -386,8 +386,13 @@ def parse_mercari(page):
         if price is None:
             continue
         lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        # Card text renders the USD price split across lines ("$" then
+        # "48.25") BEFORE the title -- the first integrated run stored the
+        # bare number as the "title". Skip price fragments and badges.
         title = next((ln for ln in lines
-                      if "¥" not in ln and "円" not in ln and "$" not in ln), "")
+                      if "$" not in ln and "¥" not in ln and "円" not in ln
+                      and not re.fullmatch(r"[\d,]+(\.\d{1,2})?", ln)
+                      and ln not in ("送料込み", "送料無料")), "")
         if not title:
             continue
         seen.add(m.group(1))
@@ -621,6 +626,15 @@ def main():
                 if not reason and group == "Bose 700" and re.search(
                         r"サウンドバー|Soundbar", it["title"], re.IGNORECASE):
                     reason = "Bose soundbar, not the headphone"
+                # Mercari pool gating (2026-12-06): Mercari search is fuzzy
+                # and its first page mixes games/cases/accessories into the
+                # console/phone groups, which drags those group medians far
+                # below real-device prices (first integrated run: Switch
+                # median ¥5,250, PS5 ¥6,175, iPhone 17 ¥1,364). Gate the
+                # Mercari pool itself on the real-device title rule so its
+                # medians are computed from actual devices.
+                if not reason and site_key == "mercari" and not title_is_real_device(it["title"], group):
+                    reason = "mercari pool filter: not a real-device title"
                 # Rakuma fuzzy-search fix: gate on Rakuma's own category.
                 if not reason and site_key == "rakuma":
                     gate = RAKUMA_CATEGORY_OK.get(category)
