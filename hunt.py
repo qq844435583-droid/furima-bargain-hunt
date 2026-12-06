@@ -160,6 +160,12 @@ ACCESSORY_RE = re.compile(
 
 
 def exclusion_reason(title):
+    # A cover/case FOR the device body is an accessory, not the device --
+    # it slips past the ACCESSORY_RE check below because the title does
+    # contain 本体 (Mercari run #41: "PS5 本体カバー" listings dragged the
+    # PS5 pool median to ¥4,725).
+    if re.search(r"本体(カバー|ケース|フィルム|保護)", title):
+        return "accessory (本体カバー/ケース), not the device"
     # Bare single-ear listings (右耳 / 左耳 without 両耳) are parts, not bargains.
     if ("右耳" in title or "左耳" in title) and "両耳" not in title:
         return "single-earbud listing (bare 右耳/左耳), not a pair"
@@ -202,6 +208,12 @@ def title_is_real_device(title, group):
         return any(kw.lower() in low for kw in kws)
     if "本体" not in title:
         return False
+    if group == "PS5":
+        # A DualSense controller listing calls the controller its 本体
+        # (Mercari run #41 pool: "PS5 DualSense コントローラー 本体" ¥4,725).
+        # Real console listings name the CFI model code.
+        if "dualsense" in low or ("コントローラー" in title and "cfi" not in low):
+            return False
     kws = MODEL_KEYWORDS.get(group, [group])
     return any(kw.lower() in low for kw in kws)
 
@@ -310,29 +322,37 @@ def ipad_generation_ok(title):
     wording) are held to the same era: Air 4+ / M-chip, Pro M-chip or gen 3+.
     A listing whose generation cannot be identified from the title fails --
     unverifiable means not reported."""
-    t = re.sub(r"\s+", "", title or "")
-    low = t.lower()
-    if "mini" in low:
-        m = re.search(r"mini第?(\d+)", low) or re.search(r"第(\d+)世代mini", low)
+    raw = (title or "").lower()
+    t = re.sub(r"\s+", "", raw)
+    # Model line is detected by the "ipad mini/air/pro" phrase, NOT by bare
+    # substrings: "air" also occurs inside "cellular", which used to route
+    # regular iPads into the Air branch. Generation numbers are read from
+    # the spaced title with a digit-boundary guard: on the stripped title
+    # "mini 2 32GB" merges into "mini232" and parsed as generation 232
+    # (Mercari run #41 let a mini 2 into the pool).
+    if "ipadmini" in t or re.search(r"ipad\s+mini", raw):
+        m = (re.search(r"mini\s*第?\s*(\d{1,2})(?!\d)", raw)
+             or re.search(r"第(\d{1,2})世代", raw))
         return bool(m) and int(m.group(1)) >= 5
-    if "air" in low:
-        if re.search(r"m[123](?![0-9])", low):
+    if "ipadair" in t or re.search(r"ipad\s+air", raw):
+        if re.search(r"m[123](?![0-9])", t):
             return True
-        m = re.search(r"air第?(\d+)", low) or re.search(r"第(\d+)世代", low)
+        m = (re.search(r"air\s*第?\s*(\d{1,2})(?!\d)", raw)
+             or re.search(r"第(\d{1,2})世代", raw))
         return bool(m) and int(m.group(1)) >= 4
-    if "pro" in low:
-        if re.search(r"m[124](?![0-9])", low):
+    if "ipadpro" in t or re.search(r"ipad\s+pro", raw):
+        if re.search(r"m[124](?![0-9])", t):
             return True
-        m = re.search(r"第(\d+)世代", low)
+        m = re.search(r"第(\d{1,2})世代", raw)
         return bool(m) and int(m.group(1)) >= 3
-    if "a16" in low:  # 11th-gen iPad (2025) is often listed by chip name
+    if "a16" in t:  # 11th-gen iPad (2025) is often listed by chip name
         return True
-    m = re.search(r"第(\d+)世代", low)
+    m = re.search(r"第(\d{1,2})世代", raw)
     if m:
         return int(m.group(1)) >= 9
     # Bare form ("iPad 10.9インチ" = 10th gen). Only 9/10/11 are plausible
     # generations here; capacities (64/128/256GB) must not match.
-    return bool(re.search(r"ipad(9|10|11)(?![0-9])", low))
+    return bool(re.search(r"ipad\s*(9|10|11)(?![0-9])", raw))
 
 
 
