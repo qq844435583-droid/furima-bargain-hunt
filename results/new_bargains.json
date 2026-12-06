@@ -2,97 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
-   "group": "Bose 700",
-   "query": "Bose Noise Cancelling Headphones 700",
-   "title": "BOSE Noise Cancelling Headphones 700 シルバー ワイヤレスヘッドホン",
-   "price_jpy": 4900,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z719798760",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
+   "group": "MOMENTUM 4",
+   "query": "MOMENTUM 4 Wireless",
+   "title": "SENNHEISER MOMENTUM 4 ワイヤレスヘッドホン　付属品のみ",
+   "price_jpy": 2625,
+   "url": "https://jp.mercari.com/item/m20324035229",
+   "first_seen_at": "2026-12-06T04:17:33.202823+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 10650.0,
-   "group_count": 38,
+   "group_median_jpy": 22576.0,
+   "group_count": 14,
    "reasons": [
-    "4900 <= 70% of group median 10650 (n=38)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC45",
-   "query": "Bose QuietComfort 45",
-   "title": "WC PadZ QC45 - Bose QuietComfort 45 / QuietComfort Se/QuietComfS",
-   "price_jpy": 5820,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/j1245980599",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 11500.0,
-   "group_count": 52,
-   "reasons": [
-    "5820 <= 70% of group median 11500 (n=52)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose 700",
-   "query": "Bose Noise Cancelling Headphones 700",
-   "title": "BOSE Noise Cancelling Headphones 700 エクリプス ワイヤレスヘッドホン",
-   "price_jpy": 6500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z683025164",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 10650.0,
-   "group_count": 38,
-   "reasons": [
-    "6500 <= 70% of group median 10650 (n=38)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose 700",
-   "query": "Bose Noise Cancelling Headphones 700",
-   "title": "Bose Noise Cancelling Headphones 700 シルバー",
-   "price_jpy": 7000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z652759288",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 10650.0,
-   "group_count": 38,
-   "reasons": [
-    "7000 <= 70% of group median 10650 (n=38)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC45",
-   "query": "Bose QuietComfort 45",
-   "title": "BOSE QuietComfort 45 ヘッドホン ホワイト ノイズキャンセリング",
-   "price_jpy": 7999,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z704834366",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 11500.0,
-   "group_count": 52,
-   "reasons": [
-    "7999 <= 70% of group median 11500 (n=52)"
+    "2625 <= 70% of group median 22576 (n=14)"
    ],
    "description_checked": true
   },
@@ -100,56 +24,37 @@
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds 第2世代本体",
-   "price_jpy": 15751,
-   "url": "https://jp.mercari.com/item/m92838569310",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 26251,
-   "group_count": 13,
-   "reasons": [
-    "15751 <= 70% of group median 26251 (n=13)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY ワイヤレスノイズキャンセリングヘッドホン WH-1000XM5 ブラック",
-   "price_jpy": 17500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740039512",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 26350.0,
-   "group_count": 62,
-   "reasons": [
-    "17500 <= 70% of group median 26350 (n=62)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "アップル ヘッドホン AirPods MAX MGYL3J/A スカイブルー Apple",
-   "price_jpy": 20350,
-   "url": "https://item.fril.jp/563ae855fbd4d3eed81d504516123103",
-   "first_seen_at": "2026-12-06T01:59:38.911589+00:00",
+   "title": "【新品】Apple AirPods Max ワイヤレスヘッドホン互換品　シルバー",
+   "price_jpy": 2709,
+   "url": "https://jp.mercari.com/item/m46203092224",
+   "first_seen_at": "2026-12-06T04:17:33.202823+00:00",
    "listed_at_text": null,
-   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
-   "group_median_jpy": 32950.0,
-   "group_count": 26,
+   "category_path": null,
+   "group_median_jpy": 23626.0,
+   "group_count": 8,
    "reasons": [
-    "20350 <= 70% of group median 32950 (n=26)"
+    "2709 <= 70% of group median 23626 (n=8)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "MOMENTUM 4",
+   "query": "MOMENTUM 4 Wireless",
+   "title": "SENNHEISER MOMENTUM 4 ワイヤレスヘッドホン 付属品のみ",
+   "price_jpy": 3150,
+   "url": "https://jp.mercari.com/item/m94223209671",
+   "first_seen_at": "2026-12-06T04:17:33.202823+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 22576.0,
+   "group_count": 14,
+   "reasons": [
+    "3150 <= 70% of group median 22576 (n=14)"
    ],
    "description_checked": true
   }
