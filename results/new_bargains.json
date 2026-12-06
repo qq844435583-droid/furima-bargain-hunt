@@ -2,116 +2,40 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741108048",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 9000,
-   "group_count": 105,
-   "reasons": [
-    "850 <= 70% of group median 9000 (n=105)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Pro",
-   "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第1世代 本体 箱・ケーブル付き",
-   "price_jpy": 4500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741236998",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 9350.0,
-   "group_count": 44,
-   "reasons": [
-    "4500 <= 70% of group median 9350 (n=44)"
-   ],
-   "description_checked": true
-  },
-  {
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds 本体",
-   "price_jpy": 8505,
-   "url": "https://jp.mercari.com/item/m88618866900",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 18784.0,
-   "group_count": 12,
-   "reasons": [
-    "8505 <= 70% of group median 18784 (n=12)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "MOMENTUM 4",
-   "query": "MOMENTUM 4 Wireless",
-   "title": "SENNHEISER MOMENTUM 4 Wireless M4AEBT White",
-   "price_jpy": 10500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z704415194",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 16000,
-   "group_count": 105,
-   "reasons": [
-    "10500 <= 70% of group median 16000 (n=105)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds ワイヤレスイヤホン ブラック",
-   "price_jpy": 12000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741097672",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 21800.0,
-   "group_count": 80,
-   "reasons": [
-    "12000 <= 70% of group median 21800 (n=80)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
    "category": "game_consoles",
-   "group": "Nintendo Switch",
-   "query": "Nintendo Switch",
-   "title": "【Mana様専用】Switch本体（桃鉄ソフト付き）",
-   "price_jpy": 14000,
-   "url": "https://item.fril.jp/9eedea9e0ec32ff6c6c67163d8d31bf7",
-   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
+   "group": "Xbox Series S",
+   "query": "Xbox Series S 本体",
+   "title": "Xbox Series S 本体",
+   "price_jpy": 11025,
+   "url": "https://jp.mercari.com/item/m90240741697",
+   "first_seen_at": "2026-12-06T19:15:56.808930+00:00",
    "listed_at_text": null,
-   "category_path": "エンタメ/ホビーのゲームソフト/ゲーム機本体(家庭用ゲーム機本体)",
-   "group_median_jpy": 21900,
-   "group_count": 71,
+   "category_path": null,
+   "group_median_jpy": 51977.0,
+   "group_count": 10,
    "reasons": [
-    "14000 <= 70% of group median 21900 (n=71)"
+    "11025 <= 70% of group median 51977 (n=10)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "【即日発送】【美品】AirPods Max（Lightning）",
+   "price_jpy": 33800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z682684142",
+   "first_seen_at": "2026-12-06T19:15:56.808930+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 48800,
+   "group_count": 79,
+   "reasons": [
+    "33800 <= 70% of group median 48800 (n=79)"
    ],
    "description_checked": true
   }
