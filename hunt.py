@@ -29,8 +29,13 @@ Bargain logic (tightened 2026-11-27 after main-chat re-verification):
   bargains (unverified). Each record carries first_seen_at (this run's
   timestamp); the search pages do not reliably expose a listing time, so
   first_seen_at is the only age signal this script can record.
-  Mercari: this script cannot parse it (HTTP 200, empty SSR, signed API);
-  Mercari is covered by the browser channel in the hourly cron, not here.
+  Mercari: HTTP search is an empty SSR shell (signed API), so Mercari is
+  fetched with a stealth browser session. From the runner's non-JP IP its
+  prices render in USD; they are converted back to JPY with the run's live
+  USD/JPY rate (user approved 2026-12-06: "just convert at the latest
+  rate"). Conversion is only for candidate screening -- every Mercari
+  candidate is re-verified in JPY on the real detail page (stealth fetch
+  here, then the hook worker / patrols) before anything is reported.
 
 Output: latest.json next to this script.
 """
@@ -41,6 +46,7 @@ import statistics
 import sys
 import time
 import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 
 from scrapling.fetchers import Fetcher
@@ -356,7 +362,15 @@ def parse_paypay(page):
     return out
 
 
+USD_PRICE_RE = re.compile(r"(?:US\s*)?\$\s*([\d,]+(?:\.\d{1,2})?)")
+USD_JPY_RATE = None  # set in main() before the Mercari pass
+
+
 def parse_mercari(page):
+    """Mercari search cards. From non-JP IPs prices render in USD, so the
+    JPY price is converted back with the run's USD/JPY rate (user approved
+    2026-12-06). Screening only -- candidates are re-verified in JPY on the
+    real detail page before anything is reported."""
     out, seen = [], set()
     for a in page.css('a[href*="/item/"]'):
         href = a.attrib.get("href", "") or ""
@@ -364,11 +378,16 @@ def parse_mercari(page):
         if not m or m.group(1) in seen:
             continue
         text = a.get_all_text() or ""
-        price = parse_price(text)
+        price = parse_price(text)  # JPY if the page happened to render JPY
+        if price is None:
+            um = USD_PRICE_RE.search(text)
+            if um and USD_JPY_RATE:
+                price = int(round(float(um.group(1).replace(",", "")) * USD_JPY_RATE))
         if price is None:
             continue
         lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
-        title = next((ln for ln in lines if "¥" not in ln and "円" not in ln), "")
+        title = next((ln for ln in lines
+                      if "¥" not in ln and "円" not in ln and "$" not in ln), "")
         if not title:
             continue
         seen.add(m.group(1))
@@ -378,6 +397,65 @@ def parse_mercari(page):
             "url": "https://jp.mercari.com/item/" + m.group(1),
         })
     return out
+
+
+def fetch_usd_jpy_rate():
+    """Live USD->JPY rate for converting Mercari's USD-rendered prices."""
+    for url in ("https://api.frankfurter.app/latest?from=USD&to=JPY",
+                "https://open.er-api.com/v6/latest/USD"):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                data = json.load(r)
+            rate = data.get("rates", {}).get("JPY")
+            if rate:
+                return float(rate)
+        except Exception:
+            continue
+    return None
+
+
+_MERCARI_SESSION = None
+
+
+def mercari_fetch(url):
+    """One Mercari page via a shared stealth browser session (works on the
+    GitHub runner; the local sandbox Chromium has no network). Returns a
+    page/Response or None."""
+    global _MERCARI_SESSION
+    try:
+        if _MERCARI_SESSION is None:
+            from scrapling.fetchers import StealthySession
+            _MERCARI_SESSION = StealthySession(
+                headless=True, locale="ja-JP", timezone_id="Asia/Tokyo")
+            _MERCARI_SESSION.start()
+        return _MERCARI_SESSION.fetch(url, network_idle=True, wait=5000,
+                                       timeout=90000)
+    except Exception:
+        return None
+
+
+def mercari_close():
+    global _MERCARI_SESSION
+    if _MERCARI_SESSION is not None:
+        try:
+            _MERCARI_SESSION.close()
+        except Exception:
+            pass
+        _MERCARI_SESSION = None
+
+
+def fetch_mercari_description(url):
+    """Mercari detail text via the stealth session (HTTP gets an empty
+    shell). Short/empty text means unverified -> not a bargain."""
+    page = mercari_fetch(url)
+    if page is None:
+        return None
+    try:
+        text = re.sub(r"\s+", " ", page.get_all_text() or "")
+    except Exception:
+        return None
+    return text if len(text) >= 300 else None
 
 
 SITES = {
@@ -425,6 +503,7 @@ def try_stealth_once(url):
 
 # ---------------------------------------------------------------- main
 def main():
+    global USD_JPY_RATE
     site_status = {}
     listings, excluded = [], []
     seen_urls = set()
@@ -435,14 +514,19 @@ def main():
         st = {"label": site["label"], "http_statuses": {}, "parsed": 0, "notes": []}
         site_status[site_key] = st
         if site_key == "mercari":
-            # Known 2026-11-27: Mercari HTTP search returns 200/empty SSR and
-            # StealthyFetcher has no network in this sandbox, so this script
-            # records 0 and Mercari is covered by the browser channel in the
-            # hourly cron instead. Do not waste a stealth attempt on it.
-            st["notes"].append(
-                "Mercari is browser-channel only (see cron): HTTP search returns "
-                "empty SSR (signed API), StealthyFetcher has no network here."
-            )
+            # Mercari is fetched with a stealth browser session (HTTP search
+            # is an empty SSR shell). Prices render in USD from the runner's
+            # IP and are converted at the live rate (user approved
+            # 2026-12-06). If the rate is unavailable, skip Mercari this run
+            # rather than guessing prices.
+            USD_JPY_RATE = fetch_usd_jpy_rate()
+            if USD_JPY_RATE is None:
+                st["notes"].append("Mercari skipped: USD/JPY rate unavailable")
+            else:
+                st["notes"].append(
+                    f"Mercari via StealthySession; USD prices converted at "
+                    f"USD/JPY={USD_JPY_RATE:.2f}"
+                )
         # Build the job list for this site. Rakuma gets: pages 1+2 of each
         # broad query (pagination verified: &page=2 has zero overlap) plus
         # model-code queries, because its search is fuzzy.
@@ -456,13 +540,22 @@ def main():
         if site_key == "rakuma":
             for category, group, query in RAKUMA_EXTRA_QUERIES:
                 jobs.append((category, group, query, site["url"](query)))
+        if site_key == "mercari" and USD_JPY_RATE is None:
+            jobs = []
 
         for category, group, query, url in jobs:
-            try:
-                status, page = fetch_http(url)
-            except Exception as e:  # noqa: BLE001
-                st["notes"].append(f"{group}: HTTP fetch error {type(e).__name__}: {str(e)[:200]}")
-                continue
+            if site_key == "mercari":
+                page = mercari_fetch(url)
+                status = 200 if page is not None else None
+                if page is None:
+                    st["notes"].append(f"{group}: Mercari stealth fetch failed")
+                    continue
+            else:
+                try:
+                    status, page = fetch_http(url)
+                except Exception as e:  # noqa: BLE001
+                    st["notes"].append(f"{group}: HTTP fetch error {type(e).__name__}: {str(e)[:200]}")
+                    continue
             st["http_statuses"][group] = status
             html_len = 0
             try:
@@ -570,7 +663,9 @@ def main():
                 continue
             # Detail-page description check (junk markers incl. 画面割れ /
             # 非純正 / 水没). Unverified descriptions are NOT bargains.
-            desc = fetch_description_text(r["url"])
+            # Mercari detail pages need the stealth session (HTTP = shell).
+            desc = (fetch_mercari_description(r["url"]) if r["site"] == "mercari"
+                    else fetch_description_text(r["url"]))
             time.sleep(0.5)
             if desc is None:
                 r2 = dict(r)
@@ -604,9 +699,11 @@ def main():
             b["description_checked"] = True
             bargains.append(b)
 
+    mercari_close()
     bargains.sort(key=lambda b: b["price_jpy"])
     result = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
+        "usd_jpy_rate": USD_JPY_RATE,
         "tool": "Scrapling Fetcher (StealthyFetcher fallback attempted once per empty site)",
         "site_status": site_status,
         "group_stats": group_stats,
