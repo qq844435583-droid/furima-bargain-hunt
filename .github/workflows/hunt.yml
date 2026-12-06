@@ -24,6 +24,8 @@ jobs:
           python-version: "3.12"
       - name: Install scraper
         run: pip install "scrapling[fetchers]==0.5.1"
+      - name: Install browsers (for Mercari stealth session)
+        run: patchright install chromium
       - name: Run hunt
         run: python hunt.py
       - name: Diff new bargains
