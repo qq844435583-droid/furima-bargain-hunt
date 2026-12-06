@@ -2,21 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Spigen AirPods Max用 Ultra Hybrid Pro",
-   "price_jpy": 1345,
-   "url": "https://jp.mercari.com/item/m87836965315",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741108048",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 30451,
-   "group_count": 9,
+   "group_median_jpy": 9000,
+   "group_count": 105,
    "reasons": [
-    "1345 <= 70% of group median 30451 (n=9)"
+    "850 <= 70% of group median 9000 (n=105)"
    ],
    "description_checked": true
   },
@@ -26,54 +26,16 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Pro",
    "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第一世代 本体",
-   "price_jpy": 3500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741022176",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
+   "title": "Apple AirPods Pro 第1世代 本体 箱・ケーブル付き",
+   "price_jpy": 4500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741236998",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 9800,
-   "group_count": 47,
+   "group_median_jpy": 9350.0,
+   "group_count": 44,
    "reasons": [
-    "3500 <= 70% of group median 9800 (n=47)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds（黒・右のみ）",
-   "price_jpy": 9975,
-   "url": "https://jp.mercari.com/item/m34435514450",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 20476.0,
-   "group_count": 16,
-   "reasons": [
-    "9975 <= 70% of group median 20476 (n=16)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds 2611-008",
-   "price_jpy": 11551,
-   "url": "https://jp.mercari.com/item/m56516164428",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 20476.0,
-   "group_count": 16,
-   "reasons": [
-    "11551 <= 70% of group median 20476 (n=16)"
+    "4500 <= 70% of group median 9350 (n=44)"
    ],
    "description_checked": true
   },
@@ -84,34 +46,34 @@
    "group": "Bose QC Ultra",
    "query": "Bose QuietComfort Ultra",
    "title": "Bose QuietComfort Ultra Earbuds 本体",
-   "price_jpy": 12391,
-   "url": "https://jp.mercari.com/item/m47885226986",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
+   "price_jpy": 8505,
+   "url": "https://jp.mercari.com/item/m88618866900",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 20476.0,
-   "group_count": 16,
+   "group_median_jpy": 18784.0,
+   "group_count": 12,
    "reasons": [
-    "12391 <= 70% of group median 20476 (n=16)"
+    "8505 <= 70% of group median 18784 (n=12)"
    ],
    "description_checked": true
   },
   {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds 第一世代　美中古",
-   "price_jpy": 12601,
-   "url": "https://jp.mercari.com/item/m83761880260",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
+   "group": "MOMENTUM 4",
+   "query": "MOMENTUM 4 Wireless",
+   "title": "SENNHEISER MOMENTUM 4 Wireless M4AEBT White",
+   "price_jpy": 10500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z704415194",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 20476.0,
-   "group_count": 16,
+   "group_median_jpy": 16000,
+   "group_count": 105,
    "reasons": [
-    "12601 <= 70% of group median 20476 (n=16)"
+    "10500 <= 70% of group median 16000 (n=105)"
    ],
    "description_checked": true
   },
@@ -121,16 +83,35 @@
    "category": "bluetooth_earphones",
    "group": "Bose QC Ultra",
    "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds",
-   "price_jpy": 13500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740842678",
-   "first_seen_at": "2026-12-06T10:19:42.599584+00:00",
+   "title": "BOSE QuietComfort Ultra Earbuds ワイヤレスイヤホン ブラック",
+   "price_jpy": 12000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741097672",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
    "listed_at_text": null,
    "category_path": null,
    "group_median_jpy": 21800.0,
    "group_count": 80,
    "reasons": [
-    "13500 <= 70% of group median 21800 (n=80)"
+    "12000 <= 70% of group median 21800 (n=80)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "Nintendo Switch",
+   "query": "Nintendo Switch",
+   "title": "【Mana様専用】Switch本体（桃鉄ソフト付き）",
+   "price_jpy": 14000,
+   "url": "https://item.fril.jp/9eedea9e0ec32ff6c6c67163d8d31bf7",
+   "first_seen_at": "2026-12-06T13:56:23.509909+00:00",
+   "listed_at_text": null,
+   "category_path": "エンタメ/ホビーのゲームソフト/ゲーム機本体(家庭用ゲーム機本体)",
+   "group_median_jpy": 21900,
+   "group_count": 71,
+   "reasons": [
+    "14000 <= 70% of group median 21900 (n=71)"
    ],
    "description_checked": true
   }
