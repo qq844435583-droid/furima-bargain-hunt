@@ -150,7 +150,11 @@ EXCLUDE_RE = re.compile(
 ACCESSORY_RE = re.compile(
     r"ケース|カバー|フィルム|ガラスフィルム|液晶保護|保護フィルム|スタンド|"
     r"ホルダー|ストラップ|シール|ステッカー|コントローラー|ジョイコン|Joy-Con|"
-    r"充電ケーブル|イヤーピース|イヤーチップ|スキン|デカール|グリップ|ハンドル",
+    r"充電ケーブル|イヤーピース|イヤーチップ|スキン|デカール|グリップ|ハンドル|"
+    # Ear cushions are the accessory itself, never the device (Mercari run
+    # #39 flagged AirPods Max cushion listings as bargains); photo cards
+    # (e.g. "Momentum4カットフォト" idol photos) are not devices either.
+    r"クッション|フォト",
     re.IGNORECASE,
 )
 
@@ -541,7 +545,13 @@ def main():
                 jobs.append((category, group, query, site["url"](query)))
                 jobs.append((category, group, query, site["url"](query) + "&page=2"))
             else:
-                jobs.append((category, group, query, site["url"](query)))
+                q = query
+                # Mercari's recommended-order first page for Switch/Pixel 8
+                # is all games/cases; adding 本体 surfaces actual devices
+                # (run #39 left the Mercari Switch pool empty).
+                if site_key == "mercari" and group in ("Nintendo Switch", "Pixel 8"):
+                    q = query + " 本体"
+                jobs.append((category, group, q, site["url"](q)))
         if site_key == "rakuma":
             for category, group, query in RAKUMA_EXTRA_QUERIES:
                 jobs.append((category, group, query, site["url"](query)))
