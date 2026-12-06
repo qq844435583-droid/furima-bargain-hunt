@@ -5,37 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds ブルー　値下げ不可",
-   "price_jpy": 6999,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z652889188",
-   "first_seen_at": "2026-12-05T23:27:57.269554+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 22000,
-   "group_count": 83,
-   "reasons": [
-    "6999 <= 70% of group median 22000 (n=83)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
    "group": "WH-1000XM4",
    "query": "WH-1000XM4",
-   "title": "SONY ワイヤレスノイズキャンセリングヘッドホン WH-1000XM4 ブラック",
-   "price_jpy": 8500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z727560244",
-   "first_seen_at": "2026-12-05T23:27:57.269554+00:00",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740617704",
+   "first_seen_at": "2026-12-06T00:54:13.229169+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 12250.0,
-   "group_count": 110,
+   "group_median_jpy": 8980,
+   "group_count": 111,
    "reasons": [
-    "8500 <= 70% of group median 12250 (n=110)"
+    "850 <= 70% of group median 8980 (n=111)"
    ],
    "description_checked": true
   }
