@@ -2,21 +2,116 @@
  "run_at": null,
  "bargains": [
   {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BoseQuietComfort Ultra Earbuds ワイヤレス",
+   "price_jpy": 2092,
+   "url": "https://jp.mercari.com/item/m17281276793",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25942,
+   "group_count": 13,
+   "reasons": [
+    "2092 <= 70% of group median 25942 (n=13)"
+   ],
+   "description_checked": true
+  },
+  {
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
    "group": "WH-1000XM4",
    "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741922632",
-   "first_seen_at": "2026-12-07T11:30:21.297628+00:00",
+   "title": "ソニー ワイヤレスノイズキャンセリングステレオヘッドセット WH-1000XM4 ブラック ヘッドフォン 1126-2",
+   "price_jpy": 7999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732555360",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 8980,
-   "group_count": 103,
+   "group_median_jpy": 13200,
+   "group_count": 105,
    "reasons": [
-    "850 <= 70% of group median 8980 (n=103)"
+    "7999 <= 70% of group median 13200 (n=105)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY WH-1000XM4 ワイヤレスノイズキャンセリングヘッドホン プラチナシルバー",
+   "price_jpy": 8900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z690300526",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13200,
+   "group_count": 105,
+   "reasons": [
+    "8900 <= 70% of group median 13200 (n=105)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY ワイヤレスノイズキャンセリングヘッドホン WH-1000XM4 ブラック",
+   "price_jpy": 9000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z717566014",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13200,
+   "group_count": 105,
+   "reasons": [
+    "9000 <= 70% of group median 13200 (n=105)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Earbudsネイビー",
+   "price_jpy": 13807,
+   "url": "https://jp.mercari.com/item/m12912576796",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25942,
+   "group_count": 13,
+   "reasons": [
+    "13807 <= 70% of group median 25942 (n=13)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Earbuds 第1世代",
+   "price_jpy": 14121,
+   "url": "https://jp.mercari.com/item/m82607767166",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25942,
+   "group_count": 13,
+   "reasons": [
+    "14121 <= 70% of group median 25942 (n=13)"
    ],
    "description_checked": true
   },
@@ -26,35 +121,16 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "【新品】Apple AirPods Max ワイヤレスヘッドホン互換品　シルバー",
-   "price_jpy": 2709,
-   "url": "https://jp.mercari.com/item/m49572776607",
-   "first_seen_at": "2026-12-07T11:30:21.297628+00:00",
+   "title": "【Apple】AirPods Max",
+   "price_jpy": 29811,
+   "url": "https://jp.mercari.com/item/m39610872259",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 33497,
-   "group_count": 9,
+   "group_median_jpy": 46024,
+   "group_count": 13,
    "reasons": [
-    "2709 <= 70% of group median 33497 (n=9)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds",
-   "price_jpy": 5460,
-   "url": "https://jp.mercari.com/item/m34670973842",
-   "first_seen_at": "2026-12-07T11:30:21.297628+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 23615.5,
-   "group_count": 14,
-   "reasons": [
-    "5460 <= 70% of group median 23615 (n=14)"
+    "29811 <= 70% of group median 46024 (n=13)"
    ],
    "description_checked": true
   },
@@ -62,37 +138,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds ⅱ 完全ワイヤレスイヤホン",
-   "price_jpy": 5900,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741941872",
-   "first_seen_at": "2026-12-07T11:30:21.297628+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "美品 AirPods Max 第1世代 MGYH3J/A A2096 スペースグレイ Lightning 最終お値下げ",
+   "price_jpy": 32000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740489046",
+   "first_seen_at": "2026-12-07T16:15:57.225142+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 21800,
-   "group_count": 83,
+   "group_median_jpy": 47750.0,
+   "group_count": 80,
    "reasons": [
-    "5900 <= 70% of group median 21800 (n=83)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "SONY WH-1000XM4 ワイヤレスノイズキャンセリングヘッドホン ブラック",
-   "price_jpy": 6000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740518478",
-   "first_seen_at": "2026-12-07T11:30:21.297628+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 8980,
-   "group_count": 103,
-   "reasons": [
-    "6000 <= 70% of group median 8980 (n=103)"
+    "32000 <= 70% of group median 47750 (n=80)"
    ],
    "description_checked": true
   }
