@@ -75,9 +75,12 @@ GROUPS = [
     ("bluetooth_earphones", "Bose 700", "Bose Noise Cancelling Headphones 700"),
     ("bluetooth_earphones", "AirPods Max", "AirPods Max"),
     ("bluetooth_earphones", "Technics EAH-A800", "Technics EAH-A800"),
-    # Priority group added 2026-12-08 (user: focus Anker Q45 / XM5 / MOMENTUM 4)
-    ("bluetooth_earphones", "Anker Soundcore Space Q45", "Soundcore Space Q45"),
-    ("bluetooth_earphones", "Anker Soundcore Space Q45", "Anker Space Q45"),
+    # Priority groups: XM5 / MOMENTUM 4 (2026-12-08); Anker Q45 removed
+    # 2026-12-09 at user request, Panasonic Technics AZ80/AZ100 added.
+    ("bluetooth_earphones", "Technics EAH-AZ80", "Technics EAH-AZ80"),
+    ("bluetooth_earphones", "Technics EAH-AZ80", "EAH-AZ80"),
+    ("bluetooth_earphones", "Technics EAH-AZ100", "Technics EAH-AZ100"),
+    ("bluetooth_earphones", "Technics EAH-AZ100", "EAH-AZ100"),
     ("game_consoles", "Nintendo Switch", "Nintendo Switch"),
     ("game_consoles", "PS5", "PS5 本体"),
     ("game_consoles", "Xbox Series S", "Xbox Series S 本体"),
@@ -102,7 +105,8 @@ MODEL_KEYWORDS = {
     "Bose 700": ["Headphones 700", "NC700", "NCH700"],
     "AirPods Max": ["AirPods Max"],
     "Technics EAH-A800": ["EAH-A800"],
-    "Anker Soundcore Space Q45": ["Space Q45", "Soundcore Q45", "SpaceQ45"],
+    "Technics EAH-AZ80": ["EAH-AZ80", "AZ80"],
+    "Technics EAH-AZ100": ["EAH-AZ100", "AZ100"],
     "Nintendo Switch": ["Nintendo Switch", "ニンテンドースイッチ", "Switch"],
     "PS5": ["PS5"],
     "Xbox Series S": ["Series S"],
@@ -200,7 +204,8 @@ def title_is_real_device(title, group):
         return any(w in title for w in ["本体", "コンボ", "クリエイター"]) or "combo" in low
     if group in ("WH-1000XM4", "WH-1000XM5", "WH-1000XM6", "MOMENTUM 4",
                  "Bose QC Ultra", "Bose QC45", "Bose 700", "AirPods Max",
-                 "Technics EAH-A800", "Anker Soundcore Space Q45"):
+                 "Technics EAH-A800", "Technics EAH-AZ80",
+                 "Technics EAH-AZ100"):
         # Over-ear headphones (user added 2026-11-28): sellers rarely write
         # 本体 for headphones, so require the model name and reject
         # accessory titles and Sennheiser's MOMENTUM True Wireless earbuds.
