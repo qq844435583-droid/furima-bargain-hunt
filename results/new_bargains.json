@@ -2,21 +2,249 @@
  "run_at": null,
  "bargains": [
   {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "EAH-AZ80 (純正イヤピースM) テクニクス Panasonic",
+   "price_jpy": 1490,
+   "url": "https://item.fril.jp/4b74eac9403b2fd96712b53e9f617777",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 10590.0,
+   "group_count": 36,
+   "reasons": [
+    "1490 <= 70% of group median 10590 (n=36)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "付属品/イヤピース/Technics EAH-AZ80-K/ブラック/黒/B1",
+   "price_jpy": 1499,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z709954652",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12540.0,
+   "group_count": 62,
+   "reasons": [
+    "1499 <= 70% of group median 12540 (n=62)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "【数量限定】FINON for テクニクス Technics EAH-AZ100",
+   "price_jpy": 2239,
+   "url": "https://item.fril.jp/13ca5e9f0e39e3353e7185e5d53653bd",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 31000,
+   "group_count": 37,
+   "reasons": [
+    "2239 <= 70% of group median 31000 (n=37)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "EAH-AZ80 (純正イヤピース全サイズ) テクニクス",
+   "price_jpy": 2980,
+   "url": "https://item.fril.jp/863627d632b6d570293de0adf140db2d",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 10590.0,
+   "group_count": 36,
+   "reasons": [
+    "2980 <= 70% of group median 10590 (n=36)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "Technics イヤホン　EAH-AZ80",
+   "price_jpy": 6000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z658419568",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12540.0,
+   "group_count": 62,
+   "reasons": [
+    "6000 <= 70% of group median 12540 (n=62)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY ワイヤレスヘッドホン WH-1000XM4 プラチナシルバー",
+   "price_jpy": 7100,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z695919490",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 10750.0,
+   "group_count": 110,
+   "reasons": [
+    "7100 <= 70% of group median 10750 (n=110)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "Technics EAH-AZ80 ワイヤレスイヤホン シルバー",
+   "price_jpy": 8300,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732459632",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12540.0,
+   "group_count": 62,
+   "reasons": [
+    "8300 <= 70% of group median 12540 (n=62)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "Technics az80",
+   "price_jpy": 8404,
+   "url": "https://jp.mercari.com/item/m65917577860",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 12609,
+   "group_count": 11,
+   "reasons": [
+    "8404 <= 70% of group median 12609 (n=11)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "Technics イヤホン EAH-AZ100-S",
+   "price_jpy": 11500,
+   "url": "https://item.fril.jp/a3a11dc6b4713bf6b5fd47ba5aff063e",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 31000,
+   "group_count": 37,
+   "reasons": [
+    "11500 <= 70% of group median 31000 (n=37)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "Technics イヤホン EAH-AZ100-K",
+   "price_jpy": 16000,
+   "url": "https://item.fril.jp/455056d58b9152b2ec7d5e2d06db2813",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 31000,
+   "group_count": 37,
+   "reasons": [
+    "16000 <= 70% of group median 31000 (n=37)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra ノイズキャンセリングヘッドホン ブラック",
+   "price_jpy": 17400,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z725617370",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24999,
+   "group_count": 83,
+   "reasons": [
+    "17400 <= 70% of group median 24999 (n=83)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "Technics イヤホン EAH-AZ100-K",
+   "price_jpy": 18000,
+   "url": "https://item.fril.jp/78694602b1a488910e44caf6aa72fa3b",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "group_median_jpy": 31000,
+   "group_count": 37,
+   "reasons": [
+    "18000 <= 70% of group median 31000 (n=37)"
+   ],
+   "description_checked": true
+  },
+  {
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "Apple AirPods Max 第一世代",
-   "price_jpy": 7355,
-   "url": "https://jp.mercari.com/item/m79702797549",
-   "first_seen_at": "2026-12-08T17:10:25.224717+00:00",
+   "title": "Apple AirPods Max シルバー 本体　純正",
+   "price_jpy": 19964,
+   "url": "https://jp.mercari.com/item/m26323567503",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 44130.0,
-   "group_count": 12,
+   "group_median_jpy": 49909,
+   "group_count": 15,
    "reasons": [
-    "7355 <= 70% of group median 44130 (n=12)"
+    "19964 <= 70% of group median 49909 (n=15)"
    ],
    "description_checked": true
   },
@@ -26,16 +254,16 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "Apple AirPods Max シルバー 本体",
-   "price_jpy": 8406,
-   "url": "https://jp.mercari.com/item/m27938872395",
-   "first_seen_at": "2026-12-08T17:10:25.224717+00:00",
+   "title": "Apple AirPods Max シルバー Lightning",
+   "price_jpy": 30471,
+   "url": "https://jp.mercari.com/item/m24820226472",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 44130.0,
-   "group_count": 12,
+   "group_median_jpy": 49909,
+   "group_count": 15,
    "reasons": [
-    "8406 <= 70% of group median 44130 (n=12)"
+    "30471 <= 70% of group median 49909 (n=15)"
    ],
    "description_checked": true
   },
@@ -43,37 +271,18 @@
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds 本体",
-   "price_jpy": 11558,
-   "url": "https://jp.mercari.com/item/m61352779814",
-   "first_seen_at": "2026-12-08T17:10:25.224717+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 本体",
+   "price_jpy": 33623,
+   "url": "https://jp.mercari.com/item/m38689215080",
+   "first_seen_at": "2026-12-08T23:13:47.837872+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 25743,
-   "group_count": 11,
+   "group_median_jpy": 49909,
+   "group_count": 15,
    "reasons": [
-    "11558 <= 70% of group median 25743 (n=11)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Headphones",
-   "price_jpy": 17337,
-   "url": "https://jp.mercari.com/item/m91589258819",
-   "first_seen_at": "2026-12-08T17:10:25.224717+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 25743,
-   "group_count": 11,
-   "reasons": [
-    "17337 <= 70% of group median 25743 (n=11)"
+    "33623 <= 70% of group median 49909 (n=15)"
    ],
    "description_checked": true
   }
