@@ -179,7 +179,15 @@ def exclusion_reason(title):
         return "single-earbud listing (bare 右耳/左耳), not a pair"
     if EXCLUDE_RE.search(title):
         return "junk/parts/case-only/box-only/single-earbud title"
-    if ACCESSORY_RE.search(title) and "本体" not in title:
+    # ケース付き = case INCLUDED with the device (AZ100 充電ケース付き,
+    # XM5 収納ケース付き), not a case-only listing; strip it before the
+    # accessory check so full sets are not excluded (2026-12-09: the AZ100
+    # case-only misreport led to a title-first patrol rule, and this script
+    # was rejecting every title mentioning a case). Case-only titles
+    # (ケースのみ / bare ケース) are still rejected here and in
+    # title_is_real_device.
+    title_no_included_case = re.sub(r"(充電|収納|専用)?ケース付き", "", title)
+    if ACCESSORY_RE.search(title_no_included_case) and "本体" not in title:
         return "accessory (case/film/stand/controller/cable), not the device"
     # 本体カバー is a cover, not the console, even though 本体 appears.
     if "カバー" in title:
@@ -209,9 +217,17 @@ def title_is_real_device(title, group):
         # Over-ear headphones (user added 2026-11-28): sellers rarely write
         # 本体 for headphones, so require the model name and reject
         # accessory titles and Sennheiser's MOMENTUM True Wireless earbuds.
-        if re.search(r"ケース|カバー|イヤーパッド|ヘッドバンド|ケーブルのみ|"
+        if re.search(r"ケースのみ|充電ケースのみ|ケース単品|保護ケース|"
+                     r"ケース用|カバー|イヤーパッド|ヘッドバンド|ケーブルのみ|"
                      r"充電器のみ|True\s*Wireless|サウンドバー|Soundbar",
                      title, re.IGNORECASE):
+            return False
+        # A bare ケース mention with nothing signalling the device itself
+        # is a case-only listing (2026-12-09: "EAH-AZ100 ケース" ¥8,780 was
+        # misreported as earbuds); ケース付き / 本体 / 両耳 titles are the
+        # device with its case and stay eligible.
+        if "ケース" in title and not re.search(
+                r"ケース付き|本体|両耳|イヤホン|ヘッドホン", title):
             return False
         kws = MODEL_KEYWORDS.get(group, [group])
         return any(kw.lower() in low for kw in kws)
