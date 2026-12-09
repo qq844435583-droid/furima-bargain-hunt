@@ -2,40 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort Ultra Earbuds ワイヤレスイヤホン",
-   "price_jpy": 12000,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743666564",
-   "first_seen_at": "2026-12-09T14:38:29.829791+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 24000.0,
-   "group_count": 82,
-   "reasons": [
-    "12000 <= 70% of group median 24000 (n=82)"
-   ],
-   "description_checked": true
-  },
-  {
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "APPLE ワイヤレスヘッドホン AIRPODS MAX SPACE GRAY」",
-   "price_jpy": 31510,
-   "url": "https://jp.mercari.com/item/m51729279868",
-   "first_seen_at": "2026-12-09T14:38:29.829791+00:00",
+   "title": "AirPods Max 本体・充電ケーブル(Lightning)・外箱付",
+   "price_jpy": 27409,
+   "url": "https://jp.mercari.com/item/m31697967240",
+   "first_seen_at": "2026-12-09T15:38:25.322844+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 48070.0,
-   "group_count": 10,
+   "group_median_jpy": 44803,
+   "group_count": 11,
    "reasons": [
-    "31510 <= 70% of group median 48070 (n=10)"
+    "27409 <= 70% of group median 44803 (n=11)"
    ],
    "description_checked": true
   }
