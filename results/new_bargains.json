@@ -1,24 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック",
-   "price_jpy": 19700,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z710068076",
-   "first_seen_at": "2026-12-09T19:38:49.015903+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 28200,
-   "group_count": 67,
-   "reasons": [
-    "19700 <= 70% of group median 28200 (n=67)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
