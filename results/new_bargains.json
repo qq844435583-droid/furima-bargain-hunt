@@ -5,18 +5,18 @@
    "site": "mercari",
    "site_label": "Mercari (メルカリ)",
    "category": "bluetooth_earphones",
-   "group": "Technics EAH-AZ100",
-   "query": "Technics EAH-AZ100",
-   "title": "【動作良好】Technics EAH-AZ100　シルバー",
-   "price_jpy": 8961,
-   "url": "https://jp.mercari.com/item/m66515708168",
-   "first_seen_at": "2026-12-09T16:38:22.432193+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY ワイヤレスヘッドホン WH-1000XM4 本体",
+   "price_jpy": 10331,
+   "url": "https://jp.mercari.com/item/m80117759424",
+   "first_seen_at": "2026-12-09T17:21:41.078469+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 25955.5,
-   "group_count": 8,
+   "group_median_jpy": 15813,
+   "group_count": 9,
    "reasons": [
-    "8961 <= 70% of group median 25955 (n=8)"
+    "10331 <= 70% of group median 15813 (n=9)"
    ],
    "description_checked": true
   }
