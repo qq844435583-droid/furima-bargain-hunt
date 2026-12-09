@@ -5,18 +5,94 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743136830",
-   "first_seen_at": "2026-12-09T02:55:22.342403+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max USBーC スマートケース&箱 ブルー 本体なし",
+   "price_jpy": 4000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732211706",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 9640.0,
-   "group_count": 114,
+   "group_median_jpy": 43400.0,
+   "group_count": 82,
    "reasons": [
-    "850 <= 70% of group median 9640 (n=114)"
+    "4000 <= 70% of group median 43400 (n=82)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC45",
+   "query": "Bose QuietComfort 45",
+   "title": "BOSE QuietComfort 45 ワイヤレスヘッドホン ブラック ケース付き",
+   "price_jpy": 6400,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z731799444",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 10800,
+   "group_count": 59,
+   "reasons": [
+    "6400 <= 70% of group median 10800 (n=59)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "bose quietcomfort ultra earbuds",
+   "price_jpy": 9561,
+   "url": "https://jp.mercari.com/item/m94014928220",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25217,
+   "group_count": 11,
+   "reasons": [
+    "9561 <= 70% of group median 25217 (n=11)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Earbuds ⅱ 完全ワイヤレスイヤホン",
+   "price_jpy": 9999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743333036",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24000,
+   "group_count": 81,
+   "reasons": [
+    "9999 <= 70% of group median 24000 (n=81)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 SA ソフトケース付き　海外限定モデル",
+   "price_jpy": 18100,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z671828778",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 26500.0,
+   "group_count": 62,
+   "reasons": [
+    "18100 <= 70% of group median 26500 (n=62)"
    ],
    "description_checked": true
   },
@@ -26,35 +102,73 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "Apple AirPods Max Smart Case ホワイト",
-   "price_jpy": 2627,
-   "url": "https://jp.mercari.com/item/m15961188351",
-   "first_seen_at": "2026-12-09T02:55:22.342403+00:00",
+   "title": "Apple AirPods Max グレー チャンネルがーどまん直筆サイン入り",
+   "price_jpy": 18913,
+   "url": "https://jp.mercari.com/item/m46013654013",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 50434,
-   "group_count": 13,
+   "group_median_jpy": 43079.5,
+   "group_count": 14,
    "reasons": [
-    "2627 <= 70% of group median 50434 (n=13)"
+    "18913 <= 70% of group median 43079 (n=14)"
    ],
    "description_checked": true
   },
   {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY WH-1000XM5 ワイヤレスヘッドホン 本体",
-   "price_jpy": 15761,
-   "url": "https://jp.mercari.com/item/m29054498703",
-   "first_seen_at": "2026-12-09T02:55:22.342403+00:00",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "【Apple AirPods Max】シルバー ワイヤレスヘッドホン　初代・ライトニングモデル　お得　SALE",
+   "price_jpy": 20000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743213514",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 24114.5,
-   "group_count": 20,
+   "group_median_jpy": 43400.0,
+   "group_count": 82,
    "reasons": [
-    "15761 <= 70% of group median 24114 (n=20)"
+    "20000 <= 70% of group median 43400 (n=82)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 第1世代 Lightning ケース付き",
+   "price_jpy": 21900,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z728951332",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 43400.0,
+   "group_count": 82,
+   "reasons": [
+    "21900 <= 70% of group median 43400 (n=82)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max ワイヤレスヘッドホン シルバー スマートケース付き　動作確認済み",
+   "price_jpy": 22999,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741178018",
+   "first_seen_at": "2026-12-09T07:41:49.369730+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 43400.0,
+   "group_count": 82,
+   "reasons": [
+    "22999 <= 70% of group median 43400 (n=82)"
    ],
    "description_checked": true
   }
