@@ -7,16 +7,54 @@
    "category": "bluetooth_earphones",
    "group": "Bose QC45",
    "query": "Bose QuietComfort 45",
-   "title": "Bose QuietComfort 45 ソープストーン 純正ケース付き",
-   "price_jpy": 8910,
-   "url": "https://jp.mercari.com/item/m24389623396",
-   "first_seen_at": "2026-12-09T12:35:35.507888+00:00",
+   "title": "Bose QuietComfort 45 ワイヤレスヘッドホン",
+   "price_jpy": 8406,
+   "url": "https://jp.mercari.com/item/m70853582885",
+   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 13081.0,
-   "group_count": 12,
+   "group_median_jpy": 12609,
+   "group_count": 13,
    "reasons": [
-    "8910 <= 70% of group median 13081 (n=12)"
+    "8406 <= 70% of group median 12609 (n=13)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 本体　スタンド付き",
+   "price_jpy": 28369,
+   "url": "https://jp.mercari.com/item/m32044309886",
+   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 44026,
+   "group_count": 13,
+   "reasons": [
+    "28369 <= 70% of group median 44026 (n=13)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 1 シルバー A2096 正規品",
+   "price_jpy": 29210,
+   "url": "https://jp.mercari.com/item/m90808752470",
+   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 44026,
+   "group_count": 13,
+   "reasons": [
+    "29210 <= 70% of group median 44026 (n=13)"
    ],
    "description_checked": true
   }
