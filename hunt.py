@@ -90,6 +90,9 @@ GROUPS = [
     ("smartphones", "iPhone 17", "iPhone 17 Pro 本体"),
     ("tablets", "iPad", "iPad 本体"),
     ("smartphones", "Pixel 8", "Pixel 8"),
+    # Added 2026-12-10 at user request: MacBook Pro M1 Max, 32GB or 64GB RAM.
+    ("laptops", "MacBook Pro M1 Max 32GB", "MacBook Pro M1 Max 32GB"),
+    ("laptops", "MacBook Pro M1 Max 64GB", "MacBook Pro M1 Max 64GB"),
 ]
 
 # Title must contain the real model name (case-insensitive) AND 本体.
@@ -114,6 +117,8 @@ MODEL_KEYWORDS = {
     "iPhone 17": ["iPhone 17", "iPhone17"],
     "iPad": ["iPad"],
     "Pixel 8": ["Pixel 8"],
+    "MacBook Pro M1 Max 32GB": ["M1 Max", "M1Max"],
+    "MacBook Pro M1 Max 64GB": ["M1 Max", "M1Max"],
 }
 
 # Description junk markers (checked on the detail page, not just the title).
@@ -231,6 +236,24 @@ def title_is_real_device(title, group):
             return False
         kws = MODEL_KEYWORDS.get(group, [group])
         return any(kw.lower() in low for kw in kws)
+    if group.startswith("MacBook Pro M1 Max"):
+        # Added 2026-12-10: only M1 Max with 32GB or 64GB RAM (storage is
+        # 512GB+, so a bare 32GB/64GB in the title is the RAM). Sellers
+        # rarely write 本体 for laptops. Reject M1 Pro / M2+ and accessories.
+        if "macbook" not in low.replace(" ", ""):
+            return False
+        if not re.search(r"m1\s*max", low):
+            return False
+        if re.search(r"m1\s*pro|m2|m3|m4", low):
+            return False
+        ram = "32" if "32GB" in group else "64"
+        if not re.search(ram + r"\s*(gb|g)\b", low):
+            return False
+        if re.search(r"ケース|カバー|キーボードカバー|充電器のみ|アダプターのみ|"
+                     r"箱のみ|空箱|ジャンク|故障|画面割れ|液晶割れ",
+                     title, re.IGNORECASE):
+            return False
+        return True
     if "本体" not in title:
         return False
     if group == "PS5":
