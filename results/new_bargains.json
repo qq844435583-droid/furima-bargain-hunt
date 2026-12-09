@@ -1,4 +1,43 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ80",
+   "query": "Technics EAH-AZ80",
+   "title": "Technics EAH-AZ80 完全ワイヤレスイヤホン ブラック",
+   "price_jpy": 9000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z700485760",
+   "first_seen_at": "2026-12-09T23:33:29.671553+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 13000,
+   "group_count": 65,
+   "reasons": [
+    "9000 <= 70% of group median 13000 (n=65)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "laptops",
+   "group": "MacBook Pro M1 Max 32GB",
+   "query": "MacBook Pro M1 Max 32GB",
+   "title": "Apple MacBook Pro 14 M1 Max 32GB 1TB 美品",
+   "price_jpy": 148500,
+   "url": "https://item.fril.jp/bdf732d23ec04a995bf3712ba45f17be",
+   "first_seen_at": "2026-12-09T23:33:29.671553+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのPC/タブレット(ノートPC)",
+   "group_median_jpy": 223900.0,
+   "group_count": 72,
+   "reasons": [
+    "148500 <= 70% of group median 223900 (n=72)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
