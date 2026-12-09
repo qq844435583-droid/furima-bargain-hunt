@@ -2,21 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC45",
-   "query": "Bose QuietComfort 45",
-   "title": "Bose QuietComfort 45 ワイヤレスヘッドホン",
-   "price_jpy": 8406,
-   "url": "https://jp.mercari.com/item/m70853582885",
-   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "BOSE QuietComfort Ultra Earbuds ワイヤレスイヤホン",
+   "price_jpy": 12000,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743666564",
+   "first_seen_at": "2026-12-09T14:38:29.829791+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 12609,
-   "group_count": 13,
+   "group_median_jpy": 24000.0,
+   "group_count": 82,
    "reasons": [
-    "8406 <= 70% of group median 12609 (n=13)"
+    "12000 <= 70% of group median 24000 (n=82)"
    ],
    "description_checked": true
   },
@@ -26,35 +26,16 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "Apple AirPods Max 本体　スタンド付き",
-   "price_jpy": 28369,
-   "url": "https://jp.mercari.com/item/m32044309886",
-   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
+   "title": "APPLE ワイヤレスヘッドホン AIRPODS MAX SPACE GRAY」",
+   "price_jpy": 31510,
+   "url": "https://jp.mercari.com/item/m51729279868",
+   "first_seen_at": "2026-12-09T14:38:29.829791+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 44026,
-   "group_count": 13,
+   "group_median_jpy": 48070.0,
+   "group_count": 10,
    "reasons": [
-    "28369 <= 70% of group median 44026 (n=13)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Apple AirPods Max 1 シルバー A2096 正規品",
-   "price_jpy": 29210,
-   "url": "https://jp.mercari.com/item/m90808752470",
-   "first_seen_at": "2026-12-09T13:38:28.721009+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 44026,
-   "group_count": 13,
-   "reasons": [
-    "29210 <= 70% of group median 44026 (n=13)"
+    "31510 <= 70% of group median 48070 (n=10)"
    ],
    "description_checked": true
   }
