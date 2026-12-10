@@ -1,4 +1,24 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QC Ultra Earbuds 第一世代　ケース付き",
+   "price_jpy": 5060,
+   "url": "https://jp.mercari.com/item/m90304013596",
+   "first_seen_at": "2026-12-10T00:38:28.292369+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 23613.5,
+   "group_count": 12,
+   "reasons": [
+    "5060 <= 70% of group median 23613 (n=12)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
