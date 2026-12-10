@@ -37,6 +37,16 @@ jobs:
         run: python hunt.py
       - name: Diff new bargains
         run: python make_new.py
+      - name: Build routine report
+        run: |
+          python report_adapter.py
+          python report.py report-input.json report.txt
+          cat report.txt
+      - name: Send routine report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python send_report.py
       - name: Commit results
         run: |
           git config user.name "bargain-hunt-bot"
