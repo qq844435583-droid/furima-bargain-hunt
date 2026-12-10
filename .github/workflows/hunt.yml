@@ -39,5 +39,10 @@ jobs:
             echo "no changes"
           else
             git commit -m "hunt run $(date -u +%FT%TZ)"
-            git push
+            # main may have advanced during the run (e.g. a scope edit
+            # uploaded mid-run); rebase the results commit onto it
+            # instead of failing the push.
+            git fetch --unshallow origin "+refs/heads/main:refs/remotes/origin/main" 2>/dev/null || git fetch origin "+refs/heads/main:refs/remotes/origin/main"
+            git rebase origin/main
+            git push origin HEAD:main || { git fetch origin "+refs/heads/main:refs/remotes/origin/main"; git rebase origin/main; git push origin HEAD:main; }
           fi
