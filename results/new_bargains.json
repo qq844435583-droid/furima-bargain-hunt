@@ -1,4 +1,62 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド ブラック",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z744224848",
+   "first_seen_at": "2026-12-10T11:38:24.648113+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 11900.0,
+   "group_count": 112,
+   "reasons": [
+    "850 <= 70% of group median 11900 (n=112)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック",
+   "price_jpy": 15800,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z744128614",
+   "first_seen_at": "2026-12-10T11:38:24.648113+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 26500.0,
+   "group_count": 64,
+   "reasons": [
+    "15800 <= 70% of group median 26500 (n=64)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM5",
+   "query": "WH-1000XM5",
+   "title": "SONY ワイヤレスヘッドホン WH-1000XM5 本体",
+   "price_jpy": 16790,
+   "url": "https://jp.mercari.com/item/m54120423984",
+   "first_seen_at": "2026-12-10T11:38:24.648113+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 24135.0,
+   "group_count": 22,
+   "reasons": [
+    "16790 <= 70% of group median 24135 (n=22)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
