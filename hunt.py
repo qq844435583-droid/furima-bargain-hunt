@@ -94,7 +94,32 @@ GROUPS = [
     ("laptops", "MacBook Pro M1 Max 32GB", "MacBook Pro M1 Max 32GB"),
     ("laptops", "MacBook Pro M1 Max 64GB", "MacBook Pro M1 Max 64GB"),
     ("laptops", "MacBook Pro M1 Pro 32GB", "MacBook Pro M1 Pro 32GB"),
+    # V2 P1 batch 1 (2026-12-10): period_hours=3 (see GROUP_PERIOD_HOURS).
+    ("game_consoles", "Steam Deck OLED", "Steam Deck OLED"),
+    ("game_consoles", "Switch 2", "Nintendo Switch 2 本体"),
+    ("game_consoles", "PS5 Pro", "PS5 Pro 本体"),
+    ("game_consoles", "Xbox Series X", "Xbox Series X 本体"),
+    ("computers", "Mac mini M4", "Mac mini M4"),
+    ("pc_parts", "RTX 4060 Ti 16GB", "RTX 4060 Ti 16GB"),
+    ("pc_parts", "RTX 5070", "RTX 5070"),
+    ("wired_earphones", "IE200", "Sennheiser IE200"),
+    ("wired_earphones", "HD600", "Sennheiser HD600"),
+    ("cameras", "Insta360 X4", "Insta360 X4"),
+    ("vr", "Meta Quest 3", "Meta Quest 3"),
 ]
+# V2 tiered polling: existing groups keep hourly (period 1); new groups
+# default to every 3 hours, keyed on the JST hour slot. FORCE_ALL_GROUPS=1
+# (workflow_dispatch input) runs everything for verification.
+GROUP_PERIOD_HOURS = {
+    "Steam Deck OLED": 3, "Switch 2": 3, "PS5 Pro": 3, "Xbox Series X": 3,
+    "Mac mini M4": 3, "RTX 4060 Ti 16GB": 3, "RTX 5070": 3,
+    "IE200": 3, "HD600": 3, "Insta360 X4": 3, "Meta Quest 3": 3,
+}
+def group_due(group, jst_hour):
+    if os.environ.get("FORCE_ALL_GROUPS") == "1":
+        return True
+    period = GROUP_PERIOD_HOURS.get(group, 1)
+    return period <= 1 or jst_hour % period == 0
 
 # Title must contain the real model name (case-insensitive) AND 本体.
 MODEL_KEYWORDS = {
@@ -121,6 +146,17 @@ MODEL_KEYWORDS = {
     "MacBook Pro M1 Max 32GB": ["M1 Max", "M1Max"],
     "MacBook Pro M1 Max 64GB": ["M1 Max", "M1Max"],
     "MacBook Pro M1 Pro 32GB": ["M1 Pro", "M1Pro"],
+    "Steam Deck OLED": ["Steam Deck"],
+    "Switch 2": ["Switch 2", "Switch2"],
+    "PS5 Pro": ["PS5 Pro", "PS5Pro"],
+    "Xbox Series X": ["Series X"],
+    "Mac mini M4": ["Mac mini"],
+    "RTX 4060 Ti 16GB": ["4060 Ti", "4060Ti"],
+    "RTX 5070": ["5070"],
+    "IE200": ["IE200", "IE 200"],
+    "HD600": ["HD600", "HD 600"],
+    "Insta360 X4": ["Insta360 X4", "X4"],
+    "Meta Quest 3": ["Quest 3"],
 }
 
 # Description junk markers (checked on the detail page, not just the title).
@@ -258,6 +294,31 @@ def title_is_real_device(title, group):
                      title, re.IGNORECASE):
             return False
         return True
+    if group in GROUP_PERIOD_HOURS:
+        # V2 P1 groups: model keyword + accessory/game rejection, no 本体
+        # requirement (sellers rarely write it for these), plus per-group
+        # guards against neighbouring models mixing into the median.
+        if re.search(r"ケースのみ|カバーのみ|箱のみ|空箱|フィルム|保護ガラス|"
+                     r"スタンドのみ|充電器のみ|ケーブルのみ|コントローラー|"
+                     r"ソフトのみ|ゲームソフト|amiibo|アミーボ",
+                     title, re.IGNORECASE):
+            return False
+        guards = {
+            "Steam Deck OLED": (r"oled", None),
+            "PS5 Pro": (None, r"dualsense|コントローラー"),
+            "Mac mini M4": (r"m4", r"m4\s*pro"),
+            "RTX 4060 Ti 16GB": (r"16\s*gb", None),
+            "RTX 5070": (None, r"5070\s*ti|5070ti"),
+            "Meta Quest 3": (None, r"quest\s*3s"),
+            "Insta360 X4": (r"insta360", None),
+        }
+        must, must_not = guards.get(group, (None, None))
+        if must and not re.search(must, low):
+            return False
+        if must_not and re.search(must_not, low):
+            return False
+        kws = MODEL_KEYWORDS.get(group, [group])
+        return any(kw.lower() in low for kw in kws)
     if "本体" not in title:
         return False
     if group == "PS5":
@@ -591,6 +652,11 @@ def main():
     stealth_tried = {}
 
     run_at = datetime.now(timezone.utc).isoformat()
+    run_started = time.time()
+    from datetime import timedelta
+    jst_hour = (datetime.now(timezone.utc) + timedelta(hours=9)).hour
+    metrics = {"jst_hour": jst_hour, "force_all": os.environ.get("FORCE_ALL_GROUPS") == "1",
+               "requests": {}, "status_429": {}, "groups_run": [], "groups_skipped_tier": []}
     for site_key, site in SITES.items():
         st = {"label": site["label"], "http_statuses": {}, "parsed": 0, "notes": []}
         site_status[site_key] = st
@@ -613,6 +679,12 @@ def main():
         # model-code queries, because its search is fuzzy.
         jobs = []
         for category, group, query in GROUPS:
+            if not group_due(group, jst_hour):
+                if group not in metrics["groups_skipped_tier"]:
+                    metrics["groups_skipped_tier"].append(group)
+                continue
+            if group not in metrics["groups_run"]:
+                metrics["groups_run"].append(group)
             if site_key == "rakuma":
                 jobs.append((category, group, query, site["url"](query)))
                 jobs.append((category, group, query, site["url"](query) + "&page=2"))
@@ -633,6 +705,7 @@ def main():
         for category, group, query, url in jobs:
             if site_key == "mercari":
                 page = mercari_fetch(url)
+                metrics["requests"][site_key] = metrics["requests"].get(site_key, 0) + 1
                 status = 200 if page is not None else None
                 if page is None:
                     st["notes"].append(f"{group}: Mercari stealth fetch failed")
@@ -640,6 +713,14 @@ def main():
             else:
                 try:
                     status, page = fetch_http(url)
+                    metrics["requests"][site_key] = metrics["requests"].get(site_key, 0) + 1
+                    if status == 429:
+                        metrics["status_429"][site_key] = metrics["status_429"].get(site_key, 0) + 1
+                        time.sleep(3)  # V2: one bounded backoff retry, then skip
+                        status, page = fetch_http(url)
+                        metrics["requests"][site_key] += 1
+                        if status == 429:
+                            metrics["status_429"][site_key] += 1
                 except Exception as e:  # noqa: BLE001
                     st["notes"].append(f"{group}: HTTP fetch error {type(e).__name__}: {str(e)[:200]}")
                     continue
@@ -715,7 +796,7 @@ def main():
                 # median ¥5,250, PS5 ¥6,175, iPhone 17 ¥1,364). Gate the
                 # Mercari pool itself on the real-device title rule so its
                 # medians are computed from actual devices.
-                if not reason and site_key == "mercari" and not title_is_real_device(it["title"], group):
+                if not reason and (site_key == "mercari" or group in GROUP_PERIOD_HOURS) and not title_is_real_device(it["title"], group):
                     reason = "mercari pool filter: not a real-device title"
                 # Rakuma fuzzy-search fix: gate on Rakuma's own category.
                 if not reason and site_key == "rakuma":
@@ -802,6 +883,8 @@ def main():
         "usd_jpy_rate": USD_JPY_RATE,
         "tool": "Scrapling Fetcher (StealthyFetcher fallback attempted once per empty site)",
         "site_status": site_status,
+        "metrics": {**metrics, "duration_secs": round(time.time() - run_started, 1),
+                    "bargain_candidates": len(bargains)},
         "group_stats": group_stats,
         "total_listings_parsed_usable": len(listings),
         "total_excluded_junk_parts": len(excluded),
