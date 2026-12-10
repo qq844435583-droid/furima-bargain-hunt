@@ -115,9 +115,16 @@ GROUP_PERIOD_HOURS = {
     "Mac mini M4": 3, "RTX 4060 Ti 16GB": 3, "RTX 5070": 3,
     "IE200": 3, "HD600": 3, "Insta360 X4": 3, "Meta Quest 3": 3,
 }
+# FURIMA_CATALOG_V2_PATCH_1
+import catalog_v2
+import v2_features
+catalog_v2.install_groups(GROUPS, GROUP_PERIOD_HOURS, {})
+
 def group_due(group, jst_hour):
     if os.environ.get("FORCE_ALL_GROUPS") == "1":
         return True
+    if group in catalog_v2.BY_NAME:
+        return catalog_v2.due(group, jst_hour)
     period = GROUP_PERIOD_HOURS.get(group, 1)
     return period <= 1 or jst_hour % period == 0
 
@@ -159,6 +166,7 @@ MODEL_KEYWORDS = {
     "Meta Quest 3": ["Quest 3"],
 }
 
+MODEL_KEYWORDS.update({g: [g] for g in catalog_v2.BY_NAME if g not in MODEL_KEYWORDS})
 # Description junk markers (checked on the detail page, not just the title).
 # 画面割れ (cracked screen), 非純正 (non-genuine part), 水没 (water damage)
 # are the ones that let a junk iPhone 13 through on the first run.
@@ -240,6 +248,16 @@ def exclusion_reason(title):
 def title_is_real_device(title, group):
     """Tightened 2026-11-27: title must name the real model AND 本体."""
     low = title.lower()
+    if group in catalog_v2.BY_NAME:
+        return catalog_v2.matches(title, group)
+    if group == "PS5" and re.search(r"ps5\s*pro", low):
+        return False
+    if group == "Pixel 8" and re.search(r"pixel\s*8\s*(?:pro|a)\b", low):
+        return False
+    if group == "AirPods" and re.search(r"airpods\s*pro", low):
+        return False
+    if group == "Bose QC Ultra" and re.search(r"earbuds|イヤホン|イヤフォン", low):
+        return False
     if group == "Osmo Pocket 3":
         # Pocket 3 listings often omit 本体; accept device/combo wording, but
         # reject any title naming an accessory (filter/lens/case/mount/rig
@@ -649,6 +667,7 @@ def main():
     site_status = {}
     listings, excluded = [], []
     seen_urls = set()
+    throttled_sites = set()
     stealth_tried = {}
 
     run_at = datetime.now(timezone.utc).isoformat()
@@ -706,7 +725,7 @@ def main():
             if site_key == "mercari":
                 page = mercari_fetch(url)
                 metrics["requests"][site_key] = metrics["requests"].get(site_key, 0) + 1
-                status = 200 if page is not None else None
+                status = getattr(page, "status", None) if page is not None else None
                 if page is None:
                     st["notes"].append(f"{group}: Mercari stealth fetch failed")
                     continue
@@ -716,15 +735,19 @@ def main():
                     metrics["requests"][site_key] = metrics["requests"].get(site_key, 0) + 1
                     if status == 429:
                         metrics["status_429"][site_key] = metrics["status_429"].get(site_key, 0) + 1
-                        time.sleep(3)  # V2: one bounded backoff retry, then skip
-                        status, page = fetch_http(url)
-                        metrics["requests"][site_key] += 1
-                        if status == 429:
-                            metrics["status_429"][site_key] += 1
+                        # Stop this platform for this run; no immediate retry.
                 except Exception as e:  # noqa: BLE001
                     st["notes"].append(f"{group}: HTTP fetch error {type(e).__name__}: {str(e)[:200]}")
                     continue
             st["http_statuses"][group] = status
+            if status in (403, 429):
+                if site_key == "mercari" and status == 429:
+                    metrics["status_429"][site_key] = metrics["status_429"].get(site_key, 0) + 1
+                throttled_sites.add(site_key)
+                st["notes"].append(f"{group}: HTTP {status}; stop platform for this run")
+                break
+            if status is not None and not 200 <= status < 300:
+                continue
             html_len = 0
             try:
                 hc = page.html_content
@@ -749,7 +772,6 @@ def main():
             for it in items:
                 if it["url"] in seen_urls:
                     continue
-                seen_urls.add(it["url"])
                 rec = {
                     "site": site_key,
                     "site_label": site["label"],
@@ -803,10 +825,16 @@ def main():
                     gate = RAKUMA_CATEGORY_OK.get(category)
                     if gate is not None and not gate(it.get("category_path")):
                         reason = f"rakuma category mismatch: {it.get('category_path')}"
+                if not reason and group in ("PS5", "Pixel 8", "AirPods", "Bose QC Ultra"):
+                    low_title = catalog_v2.normalized(it["title"])
+                    incompatible = {"PS5": r"ps5\s*pro", "Pixel 8": r"pixel\s*8\s*(?:pro|a)\b", "AirPods": r"airpods\s*pro", "Bose QC Ultra": r"earbuds|イヤホン|イヤフォン"}
+                    if re.search(incompatible[group], low_title):
+                        reason = "different model variant"
                 if reason:
                     rec["excluded_reason"] = reason
                     excluded.append(rec)
                 else:
+                    seen_urls.add(it["url"])
                     listings.append(rec)
                     st["parsed"] += 1
             time.sleep(0.5)  # be polite
@@ -819,6 +847,8 @@ def main():
         by_group[(rec["site"], rec["group"])].append(rec)
 
     group_stats, bargains = [], []
+    reference_medians = v2_features.load_reference_medians()
+    price_track = v2_features.load_price_track()
     for (site_key, group), recs in sorted(by_group.items()):
         prices = sorted(r["price_jpy"] for r in recs)
         median = statistics.median(prices) if prices else None
@@ -829,8 +859,18 @@ def main():
             "max_jpy": prices[-1] if prices else None,
         })
         for r in recs:
+            if site_key in throttled_sites:
+                continue
             # Median-only rule; absolute-low OR branch removed 2026-11-27.
-            if not (median and len(recs) >= MIN_GROUP and r["price_jpy"] <= BARGAIN_RATIO * median):
+            # V2: when this run's sample is thin, fall back to the 7-day
+            # asking-price history median and mark low confidence.
+            effective = median if (median and len(recs) >= MIN_GROUP) else reference_medians.get((site_key, group))
+            low_confidence = not (median and len(recs) >= MIN_GROUP)
+            if effective and r["price_jpy"] <= 0.9 * effective:
+                drop = v2_features.update_price_track(price_track, r["url"], r["price_jpy"], group)
+                if drop:
+                    r["price_drop_from"] = drop
+            if not (effective and r["price_jpy"] <= BARGAIN_RATIO * effective):
                 continue
             # Title must name the real model AND 本体.
             if not title_is_real_device(r["title"], group):
@@ -858,7 +898,7 @@ def main():
             # User rule 2026-11-27: a Switch without controllers is not
             # wanted at all -- exclude console-only listings and any whose
             # title/description never mentions Joy-Con / a controller.
-            if group == "Nintendo Switch":
+            if group in ("Nintendo Switch", "Switch 2"):
                 text = r["title"] + " " + desc
                 no_ctl = re.search(
                     r"(ジョイコン|Joy-Con|コントローラー).{0,8}"
@@ -870,13 +910,43 @@ def main():
                     excluded.append(r2)
                     continue
             b = dict(r)
-            b["group_median_jpy"] = median
+            b["group_median_jpy"] = effective
+            b["reference_source"] = "history_asking_price" if low_confidence else "current_run"
+            b["low_confidence"] = low_confidence
+            b["grade"] = v2_features.grade(r["price_jpy"], effective)
+            if r.get("price_drop_from"):
+                b["price_drop_from"] = r["price_drop_from"]
             b["group_count"] = len(recs)
-            b["reasons"] = [f"{r['price_jpy']} <= 70% of group median {int(median)} (n={len(recs)})"]
+            b["reasons"] = [f"{r['price_jpy']} <= 70% of reference median {int(effective)} (n={len(recs)}, {b['reference_source']})"]
             b["description_checked"] = True
             bargains.append(b)
 
     mercari_close()
+    v2_features.append_group_history(group_stats)
+    v2_features.save_price_track(price_track)
+    discovery = []
+    if jst_hour == 9 or os.environ.get("FORCE_ALL_GROUPS") == "1":
+        for q in v2_features.DISCOVERY_QUERIES:
+            for site_key in ("rakuma", "paypay_furima"):
+                if site_key in throttled_sites:
+                    continue
+                try:
+                    status, page = fetch_http(SITES[site_key]["url"](q))
+                except Exception:
+                    continue
+                if status in (403, 429):
+                    throttled_sites.add(site_key)
+                    continue
+                for it in (SITES[site_key]["parse"](page) if page is not None else []):
+                    if exclusion_reason(it["title"]):
+                        continue
+                    if catalog_v2.BLACKLIST.search(it["title"]):
+                        continue
+                    discovery.append({"site": site_key, "query": q, "title": it["title"],
+                                      "price_jpy": it["price"], "url": it["url"],
+                                      "keyword": any(k in it["title"] for k in v2_features.DISCOVERY_KEYWORDS)})
+                time.sleep(0.5)
+        v2_features.save_discovery(discovery)
     bargains.sort(key=lambda b: b["price_jpy"])
     result = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -890,6 +960,7 @@ def main():
         "total_excluded_junk_parts": len(excluded),
         "bargain_count": len(bargains),
         "bargains": bargains,
+        "discovery_count": len(discovery),
         "listings": listings,
         "excluded": excluded,
     }
