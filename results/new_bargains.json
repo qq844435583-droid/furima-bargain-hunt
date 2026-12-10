@@ -1,24 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM4",
-   "query": "WH-1000XM4",
-   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
-   "price_jpy": 850,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743892814",
-   "first_seen_at": "2026-12-10T01:38:27.326753+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 12600.0,
-   "group_count": 108,
-   "reasons": [
-    "850 <= 70% of group median 12600 (n=108)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
