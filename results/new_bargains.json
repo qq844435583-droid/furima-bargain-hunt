@@ -1,4 +1,27 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max シルバー 最終価格",
+   "price_jpy": 26235,
+   "url": "https://jp.mercari.com/item/m25390985702",
+   "first_seen_at": "2026-12-10T23:38:26.334694+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 45125,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 11,
+   "reasons": [
+    "26235 <= 70% of reference median 45125 (n=11, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
