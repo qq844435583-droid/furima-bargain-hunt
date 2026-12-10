@@ -1,43 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "paypay_furima",
-   "site_label": "PayPay Furima (PayPayフリマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE QuietComfort ultra Earbuds ワイヤレスイヤホン ブラック",
-   "price_jpy": 14500,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z744084188",
-   "first_seen_at": "2026-12-10T06:54:26.858749+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 23599.5,
-   "group_count": 80,
-   "reasons": [
-    "14500 <= 70% of group median 23599 (n=80)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "AirPods Max スターライト USB-C",
-   "price_jpy": 31480,
-   "url": "https://jp.mercari.com/item/m38422762914",
-   "first_seen_at": "2026-12-10T06:54:26.858749+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 45647,
-   "group_count": 9,
-   "reasons": [
-    "31480 <= 70% of group median 45647 (n=9)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
