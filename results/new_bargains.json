@@ -5,37 +5,18 @@
    "site": "paypay_furima",
    "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "AirPods Pro",
-   "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第1世代 本体・充電ケース",
-   "price_jpy": 4450,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743742134",
-   "first_seen_at": "2026-12-10T05:38:24.486330+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 6500,
-   "group_count": 43,
-   "reasons": [
-    "4450 <= 70% of group median 6500 (n=43)"
-   ],
-   "description_checked": true
-  },
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
    "group": "Bose QC Ultra",
    "query": "Bose QuietComfort Ultra",
-   "title": "Bose QuietComfort Ultra Earbuds",
-   "price_jpy": 10493,
-   "url": "https://jp.mercari.com/item/m90931804961",
-   "first_seen_at": "2026-12-10T05:38:24.486330+00:00",
+   "title": "BOSE QuietComfort ultra Earbuds ワイヤレスイヤホン ブラック",
+   "price_jpy": 14500,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z744084188",
+   "first_seen_at": "2026-12-10T06:54:26.858749+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 25908.0,
-   "group_count": 12,
+   "group_median_jpy": 23599.5,
+   "group_count": 80,
    "reasons": [
-    "10493 <= 70% of group median 25908 (n=12)"
+    "14500 <= 70% of group median 23599 (n=80)"
    ],
    "description_checked": true
   },
@@ -45,16 +26,16 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Max",
    "query": "AirPods Max",
-   "title": "Apple AirPods Max シルバー A2096 Lightning",
-   "price_jpy": 31271,
-   "url": "https://jp.mercari.com/item/m40464707780",
-   "first_seen_at": "2026-12-10T05:38:24.486330+00:00",
+   "title": "AirPods Max スターライト USB-C",
+   "price_jpy": 31480,
+   "url": "https://jp.mercari.com/item/m38422762914",
+   "first_seen_at": "2026-12-10T06:54:26.858749+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 49319,
+   "group_median_jpy": 45647,
    "group_count": 9,
    "reasons": [
-    "31271 <= 70% of group median 49319 (n=9)"
+    "31480 <= 70% of group median 45647 (n=9)"
    ],
    "description_checked": true
   }
