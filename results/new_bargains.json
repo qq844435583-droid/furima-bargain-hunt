@@ -1,4 +1,27 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "smartphones",
+   "group": "Galaxy S24 Ultra",
+   "query": "Galaxy S24 Ultra",
+   "title": "国内版　SAMSUNG GALAXY S24 ULTRA 256GB scg26 Android　au シムフリー　スマートフォン",
+   "price_jpy": 64800,
+   "url": "https://item.fril.jp/59a4e0f2f9a906d8d1dff3b006c958ea",
+   "first_seen_at": "2026-12-10T19:38:25.505806+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのスマートフォン/携帯電話(スマートフォン本体)",
+   "group_median_jpy": 105000,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 13,
+   "reasons": [
+    "64800 <= 70% of reference median 105000 (n=13, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
