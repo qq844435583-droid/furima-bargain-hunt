@@ -2,21 +2,21 @@
  "run_at": null,
  "bargains": [
   {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
+   "site": "paypay_furima",
+   "site_label": "PayPay Furima (PayPayフリマ)",
    "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "Bose QC Ultra Earbuds 第一世代　ケース付き",
-   "price_jpy": 5060,
-   "url": "https://jp.mercari.com/item/m90304013596",
-   "first_seen_at": "2026-12-10T00:38:28.292369+00:00",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "Sony WH-1000XM4 対応 交換用 ヘッドホンパッド プラチナシルバー",
+   "price_jpy": 850,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z743892814",
+   "first_seen_at": "2026-12-10T01:38:27.326753+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "group_median_jpy": 23613.5,
-   "group_count": 12,
+   "group_median_jpy": 12600.0,
+   "group_count": 108,
    "reasons": [
-    "5060 <= 70% of group median 23613 (n=12)"
+    "850 <= 70% of group median 12600 (n=108)"
    ],
    "description_checked": true
   }
