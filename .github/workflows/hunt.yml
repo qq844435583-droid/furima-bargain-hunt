@@ -5,6 +5,11 @@ on:
     - cron: "13 * * * *"
     - cron: "43 * * * *"
   workflow_dispatch:
+    inputs:
+      force_all:
+        description: "Run all tiered groups regardless of schedule slot"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,6 +32,8 @@ jobs:
       - name: Install browsers (for Mercari stealth session)
         run: patchright install chromium
       - name: Run hunt
+        env:
+          FORCE_ALL_GROUPS: ${{ inputs.force_all && '1' || '0' }}
         run: python hunt.py
       - name: Diff new bargains
         run: python make_new.py
