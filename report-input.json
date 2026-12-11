@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-12 02:00 JST",
- "finished_at": "2026-12-12 02:49",
+ "run_id": "2026-12-12 03:00 JST",
+ "finished_at": "2026-12-12 03:52",
  "status": "partial",
- "searched_count": 4652,
- "new_count": 1,
- "drop_count": 1,
+ "searched_count": 6331,
+ "new_count": 3,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 4652,
+  "scanned": 6331,
   "checked": 40,
   "qualified": 2,
-  "condition": 7,
-  "sold": 12,
-  "unknown": 19
+  "condition": 6,
+  "sold": 16,
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,32 +20,32 @@
  },
  "items": [
   {
-   "category": "Technics EAH-AZ100",
-   "title": "Technics EAH-AZ100 【シルバー】ワイヤレスイヤホン",
-   "price": 12000,
-   "reference": 25094.5,
+   "category": "Insta360 X4",
+   "title": "Insta360 純正 3m 超長い見えない自撮り棒 カーボン X4 X3",
+   "price": 16800,
+   "reference": 41895.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-11T17:49:40.450748+00:00",
-   "url": "https://jp.mercari.com/item/m17742235052"
+   "detail_checked_at": "2026-12-11T18:52:24.999300+00:00",
+   "url": "https://item.fril.jp/497ba7fa86b95df697d735169796f387"
   },
   {
-   "category": "IE300",
-   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
-   "price": 9280,
-   "reference": 17990,
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC",
+   "price": 140000,
+   "reference": 322303.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-11T17:49:42.882603+00:00",
-   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
+   "detail_checked_at": "2026-12-11T18:52:35.265914+00:00",
+   "url": "https://jp.mercari.com/item/m73922677996"
   }
  ]
 }
