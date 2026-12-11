@@ -10,6 +10,7 @@ No extra network requests.
 """
 import json
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +41,15 @@ def build(latest, new_bargains):
         if not ref or rec["price_jpy"] > ref:
             continue
         if not hunt.title_is_real_device(rec["title"], rec["group"]):
+            continue
+        # Routine report must not list known accessories: old-group title
+        # rules let 対応/交換用/for-parts style listings through, and
+        # extreme ratios (>65% below median) are almost always accessories.
+        if re.search(r"対応|交換用|互換|for\s|フィルム|ガラス|ケース|カバー|"
+                     r"バッテリー|パッド|クッション|箱のみ|空箱|スタンド|ホルダー",
+                     rec["title"], re.IGNORECASE):
+            continue
+        if rec["price_jpy"] < 0.35 * ref:
             continue
         items.append({
             "category": rec["group"], "title": rec["title"],
