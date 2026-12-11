@@ -10,6 +10,10 @@ on:
         description: "Run all tiered groups regardless of schedule slot"
         type: boolean
         default: false
+      force_report:
+        description: "Force-send Telegram report ignoring hourly dedup"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -46,6 +50,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE_REPORT: ${{ inputs.force_report }}
         run: python send_report.py
       - name: Commit results
         run: |
