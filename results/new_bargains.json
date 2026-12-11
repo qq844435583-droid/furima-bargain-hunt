@@ -1,4 +1,34 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 4090",
+   "query": "RTX 4090 グラフィックボード",
+   "title": "ZOTAC RTX 4090 AMP/Trinity用 ウォーターブロック",
+   "price_jpy": 10000,
+   "url": "https://jp.mercari.com/item/m12143313315",
+   "first_seen_at": "2026-12-11T21:38:37.030329+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T21:49:43.674112+00:00",
+   "price": 10000,
+   "group_median_jpy": 41911.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 8,
+   "reasons": [
+    "10000 <= 70% of reference median 41911 (n=8, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }

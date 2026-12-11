@@ -1,22 +1,79 @@
 {
- "run_id": "2026-12-12 05:00 JST",
- "finished_at": "2026-12-12 05:48",
+ "run_id": "2026-12-12 06:00 JST",
+ "finished_at": "2026-12-12 06:52",
  "status": "partial",
- "searched_count": 4283,
- "new_count": 0,
- "drop_count": 2,
+ "searched_count": 5952,
+ "new_count": 1,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 4283,
+  "scanned": 5952,
   "checked": 40,
-  "qualified": 0,
-  "condition": 5,
-  "sold": 18,
-  "unknown": 17
+  "qualified": 4,
+  "condition": 6,
+  "sold": 14,
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": []
+ "items": [
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【送料無料】 CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1450,
+   "reference": 4074.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T21:51:58.031707+00:00",
+   "url": "https://item.fril.jp/9e0b9404b908a2a950899d1a27ffc510"
+  },
+  {
+   "category": "Insta360 X4",
+   "title": "Insta360 純正 3m 超長い見えない自撮り棒 カーボン X4 X3",
+   "price": 16800,
+   "reference": 41895.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T21:52:00.919342+00:00",
+   "url": "https://item.fril.jp/497ba7fa86b95df697d735169796f387"
+  },
+  {
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC",
+   "price": 140000,
+   "reference": 322303.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T21:52:19.806718+00:00",
+   "url": "https://jp.mercari.com/item/m73922677996"
+  },
+  {
+   "category": "RTX 5070",
+   "title": "（新品未開封）Minisforum AtomMan G7 pro-5070",
+   "price": 177000,
+   "reference": 322303.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T21:52:42.375028+00:00",
+   "url": "https://jp.mercari.com/item/m82348290908"
+  }
+ ]
 }
