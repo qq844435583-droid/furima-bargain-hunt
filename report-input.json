@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-12 01:00 JST",
- "finished_at": "2026-12-12 01:50",
+ "run_id": "2026-12-12 02:00 JST",
+ "finished_at": "2026-12-12 02:49",
  "status": "partial",
- "searched_count": 5252,
- "new_count": 0,
- "drop_count": 0,
+ "searched_count": 4652,
+ "new_count": 1,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 5252,
+  "scanned": 4652,
   "checked": 40,
-  "qualified": 1,
-  "condition": 8,
-  "sold": 10,
-  "unknown": 21
+  "qualified": 2,
+  "condition": 7,
+  "sold": 12,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,15 +23,29 @@
    "category": "Technics EAH-AZ100",
    "title": "Technics EAH-AZ100 【シルバー】ワイヤレスイヤホン",
    "price": 12000,
-   "reference": 25042,
+   "reference": 25094.5,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-11T16:50:04.707482+00:00",
+   "detail_checked_at": "2026-12-11T17:49:40.450748+00:00",
    "url": "https://jp.mercari.com/item/m17742235052"
+  },
+  {
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 17990,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-11T17:49:42.882603+00:00",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
   }
  ]
 }
