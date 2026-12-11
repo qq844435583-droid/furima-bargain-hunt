@@ -35,6 +35,8 @@ jobs:
         run: pip install "scrapling[fetchers]==0.5.1"
       - name: Install browsers (for Mercari stealth session)
         run: patchright install chromium
+      - name: Run strict filter tests
+        run: python -m unittest test_strict_filter test_detail_gate
       - name: Run hunt
         env:
           FORCE_ALL_GROUPS: ${{ inputs.force_all && '1' || '0' }}
