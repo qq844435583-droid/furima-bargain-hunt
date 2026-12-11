@@ -1,4 +1,49 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X4",
+   "query": "Insta360 X4",
+   "title": "【新品】Insta360 x4 アクセサリー4点セット インスタ360",
+   "price_jpy": 3142,
+   "url": "https://jp.mercari.com/item/m98694998241",
+   "first_seen_at": "2026-12-11T15:38:24.795821+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 38768.5,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 8,
+   "reasons": [
+    "3142 <= 70% of reference median 38768 (n=8, current_run)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "Technics EAH-AZ100 【シルバー】ワイヤレスイヤホン",
+   "price_jpy": 14145,
+   "url": "https://jp.mercari.com/item/m17742235052",
+   "first_seen_at": "2026-12-11T15:38:24.795821+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "group_median_jpy": 25042,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 11,
+   "reasons": [
+    "14145 <= 70% of reference median 25042 (n=11, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }

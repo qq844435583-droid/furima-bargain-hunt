@@ -1,7 +1,7 @@
-二手监控 | 2026-12-11 23:47 JST
-轮次: 2026-12-11 23:00 JST | 状态: partial
-扫描商品: 4235
-新增商品: 0
+二手监控 | 2026-12-12 00:52 JST
+轮次: 2026-12-12 00:00 JST | 状态: partial
+扫描商品: 5887
+新增商品: 2
 降价商品: 0
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
@@ -9,12 +9,12 @@ Rakuma (ラクマ): 正常
 分类低价候选（脚本初筛，非购买推荐）:
 ボーズ/NOISE CANCELLING HEADPHONES 700/U32 ワイヤレスヘッドホン ¥3,900 | 参考差价 +64.9% | 未核查
 https://paypayfleamarket.yahoo.co.jp/item/z663384318
+Apple AirPods Max スペースグレイ Lightning 動作良好 箱付き A2096 ¥15,500 | 参考差价 +64.5% | 未核查
+https://paypayfleamarket.yahoo.co.jp/item/z742827184
+【送料無料】 CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ ¥1,450 | 参考差价 +64.4% | 已核查（以记录为准）
+https://item.fril.jp/9e0b9404b908a2a950899d1a27ffc510
 SENNHEISER MOMENTUM4 ヘッドホン ¥8,000 | 参考差价 +63.8% | 未核查
 https://item.fril.jp/b31993d7368866a8e06c4dd1956b94c3
 Technics イヤホン EAH-AZ100-S ¥11,500 | 参考差价 +63.5% | 已核查（以记录为准）
 https://item.fril.jp/a3a11dc6b4713bf6b5fd47ba5aff063e
-Apple AirPods Max スペースグレイ Lightning 動作良好 箱付き A2096 ¥15,500 | 参考差价 +63.1% | 未核查
-https://paypayfleamarket.yahoo.co.jp/item/z742827184
-Nintendo switch 本体のみ HAC-001 ¥8,500 | 参考差价 +58.8% | 未核查
-https://item.fril.jp/225bac2aaaa9b1d0b8fdd49e3c255faf
 覆盖不完整，请勿将缺失数据视为零。
