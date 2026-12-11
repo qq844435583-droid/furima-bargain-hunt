@@ -1,27 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "WH-1000XM5",
-   "query": "WH-1000XM5",
-   "title": "SONY WH-1000XM5 ワイヤレスヘッドホン 本体のみ",
-   "price_jpy": 16241,
-   "url": "https://jp.mercari.com/item/m66912896538",
-   "first_seen_at": "2026-12-11T13:38:26.833937+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 25147,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 19,
-   "reasons": [
-    "16241 <= 70% of reference median 25147 (n=19, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
