@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-11T00:24:48.110470+00:00",
+ "run_at": "2026-12-11T00:54:51.865981+00:00",
  "candidates": [
   {
    "site": "rakuma",
@@ -267,14 +267,6 @@
   },
   {
    "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "新品未使用 ゲーミングPC RTX5070・i7-14700F・水冷・1TB",
-   "price_jpy": 269000,
-   "url": "https://item.fril.jp/6162fab3decca86a77931819c174cb74",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
    "query": "ミニPC メモリ32GB",
    "title": "MINISFORUM UM690 Pro（Venus series）ミニPC",
    "price_jpy": 95000,
@@ -340,14 +332,6 @@
   {
    "site": "rakuma",
    "query": "ミニPC メモリ32GB",
-   "title": "ダイナブック R632 WIN11 Pro Core i3 SSD 512GB",
-   "price_jpy": 27000,
-   "url": "https://item.fril.jp/ffface145a6167ed45a172f207b8a1e0",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ミニPC メモリ32GB",
    "title": "レノボミニPC for windows11",
    "price_jpy": 9500,
    "url": "https://item.fril.jp/1fd211aa95de9ae880359e1b515c527c",
@@ -375,14 +359,6 @@
    "title": "32. i5 第8世代13.3型Windows11ノートパソコン",
    "price_jpy": 14980,
    "url": "https://item.fril.jp/7c299fb53693b9133573cae9cdde9e37",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ミニPC メモリ32GB",
-   "title": "【中古】 【Win 10】 TOSHIBA R632 F 第三世代Core i5 1.8GHz 大容量メモリー 8GB SSD 480GB 13インチ HDMI USB 3.0",
-   "price_jpy": 75600,
-   "url": "https://item.fril.jp/29094bc2b60f420f44a319aedd2069f9",
    "keyword": false
   },
   {
@@ -556,6 +532,14 @@
   {
    "site": "rakuma",
    "query": "ミニPC メモリ32GB",
+   "title": "【中古】「非常に良い」【Windows 11】【Office 機能搭載 】 ウィルス対策ソフト付 中古ノートパソコンDynabook Satellite B552 /Core i5 3210M 2.50GHz/メモリ 4GB/SSD",
+   "price_jpy": 50100,
+   "url": "https://item.fril.jp/060f5c0185a3049012e0ea5b0297e05a",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ミニPC メモリ32GB",
    "title": "【中古】「非常に良い」パソコン Windows10 デスクトップ  NEC MK32MB-G Core i5 4570 3.2(～最大3.6)GHz MEM:8GB HDD:250GB DVDマルチ Win10Pro64Bit",
    "price_jpy": 45940,
    "url": "https://item.fril.jp/5e5a43144d2d8945466fb33c0dacc063",
@@ -583,6 +567,14 @@
    "title": "【ミニPC】DELL mini OptiPlex 3020",
    "price_jpy": 6000,
    "url": "https://item.fril.jp/6e357835cff2497d85de770268bfbefb",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ミニPC メモリ32GB",
+   "title": "intel  Mini  PC  N5095  使用2週間 Windows11",
+   "price_jpy": 10000,
+   "url": "https://item.fril.jp/f820c6b96d91da5b8efdc1d573fececb",
    "keyword": false
   },
   {
@@ -799,6 +791,14 @@
    "title": "A03. i7 8700K+GTX1060ゲーミングPC本体  ゲーミング",
    "price_jpy": 55000,
    "url": "https://item.fril.jp/4ac2e12f79c5a28d997edc6d8f131a95",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "A03.i7 8700K+23インチモニターゲーミングPCセット",
+   "price_jpy": 69800,
+   "url": "https://item.fril.jp/8ecf090b396870b556a9ae1a4665427e",
    "keyword": false
   }
  ]
