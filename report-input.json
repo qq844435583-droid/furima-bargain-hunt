@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-12 01:00 JST",
- "finished_at": "2026-12-12 01:19",
+ "finished_at": "2026-12-12 01:50",
  "status": "partial",
- "searched_count": 5125,
- "new_count": 1,
+ "searched_count": 5252,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5125,
+  "scanned": 5252,
   "checked": 40,
   "qualified": 1,
   "condition": 8,
-  "sold": 11,
-  "unknown": 20
+  "sold": 10,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -22,7 +22,7 @@
   {
    "category": "Technics EAH-AZ100",
    "title": "Technics EAH-AZ100 【シルバー】ワイヤレスイヤホン",
-   "price": 13500,
+   "price": 12000,
    "reference": 25042,
    "currency": "JPY",
    "eligible": true,
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-11T16:19:01.421467+00:00",
+   "detail_checked_at": "2026-12-11T16:50:04.707482+00:00",
    "url": "https://jp.mercari.com/item/m17742235052"
   }
  ]
