@@ -1,7 +1,7 @@
-二手监控 | 2026-12-11 10:58 JST
-轮次: 2026-12-11 10:00 JST | 状态: partial
-扫描商品: 4737
-新增商品: 1
+二手监控 | 2026-12-11 11:12 JST
+轮次: 2026-12-11 11:00 JST | 状态: partial
+扫描商品: 4097
+新增商品: 0
 降价商品: 0
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
@@ -15,6 +15,6 @@ Technics イヤホン EAH-AZ100-S ¥11,500 | 参考差价 +62.5% | 已核查（�
 https://item.fril.jp/a3a11dc6b4713bf6b5fd47ba5aff063e
 【動作確認済み】Nintendo Switch 本体 スイッチ 本体 旧型 本体のみ ¥8,000 | 参考差价 +60.8% | 未核查
 https://item.fril.jp/b06522c74f0cdca1fc01e0de92c8a4f8
-【Apple AirPods Max】シルバー ワイヤレスヘッドホン 初代・ライトニングモデル お得 SALE ¥17,900 | 参考差价 +59.9% | 未核查
+【Apple AirPods Max】シルバー ワイヤレスヘッドホン 初代・ライトニングモデル お得 SALE ¥17,900 | 参考差价 +60.1% | 未核查
 https://paypayfleamarket.yahoo.co.jp/item/z743213514
 覆盖不完整，请勿将缺失数据视为零。

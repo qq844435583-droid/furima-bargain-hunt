@@ -1,27 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Apple AirPods Max シルバー 本体　ヘッドホン",
-   "price_jpy": 314,
-   "url": "https://jp.mercari.com/item/m16147240232",
-   "first_seen_at": "2026-12-11T01:48:32.811772+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "group_median_jpy": 33581,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 11,
-   "reasons": [
-    "314 <= 70% of reference median 33581 (n=11, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
