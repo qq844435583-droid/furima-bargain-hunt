@@ -1,51 +1,22 @@
 {
- "run_id": "2026-12-12 03:00 JST",
- "finished_at": "2026-12-12 03:52",
+ "run_id": "2026-12-12 04:00 JST",
+ "finished_at": "2026-12-12 04:50",
  "status": "partial",
- "searched_count": 6331,
- "new_count": 3,
+ "searched_count": 4818,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 6331,
+  "scanned": 4818,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 0,
   "condition": 6,
-  "sold": 16,
-  "unknown": 16
+  "sold": 10,
+  "unknown": 24
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": [
-  {
-   "category": "Insta360 X4",
-   "title": "Insta360 純正 3m 超長い見えない自撮り棒 カーボン X4 X3",
-   "price": 16800,
-   "reference": 41895.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "未使用に近い",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-11T18:52:24.999300+00:00",
-   "url": "https://item.fril.jp/497ba7fa86b95df697d735169796f387"
-  },
-  {
-   "category": "RTX 5070",
-   "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC",
-   "price": 140000,
-   "reference": 322303.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-11T18:52:35.265914+00:00",
-   "url": "https://jp.mercari.com/item/m73922677996"
-  }
- ]
+ "items": []
 }
