@@ -1,7 +1,7 @@
-二手监控 | 2026-12-11 20:48 JST
-轮次: 2026-12-11 20:00 JST | 状态: partial
-扫描商品: 4559
-新增商品: 0
+二手监控 | 2026-12-11 21:52 JST
+轮次: 2026-12-11 21:00 JST | 状态: partial
+扫描商品: 6283
+新增商品: 3
 降价商品: 0
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
@@ -9,12 +9,12 @@ Rakuma (ラクマ): 正常
 分类低价候选（脚本初筛，非购买推荐）:
 ボーズ/NOISE CANCELLING HEADPHONES 700/U32 ワイヤレスヘッドホン ¥3,900 | 参考差价 +64.9% | 未核查
 https://paypayfleamarket.yahoo.co.jp/item/z663384318
-Apple AirPods Max スペースグレイ Lightning 動作良好 箱付き A2096 ¥15,500 | 参考差价 +64.7% | 未核查
+★極上品★ GOPRO Anamorphic Cinematic Ultra wide HERO13 Black Y3943#11 ¥15,600 | 参考差价 +64.2% | 未核查
+https://item.fril.jp/6f21c2add67fa5240a1f1fcac47e18c2
+Apple AirPods Max スペースグレイ Lightning 動作良好 箱付き A2096 ¥15,500 | 参考差价 +63.9% | 未核查
 https://paypayfleamarket.yahoo.co.jp/item/z742827184
 SENNHEISER MOMENTUM4 ヘッドホン ¥8,000 | 参考差价 +63.8% | 未核查
 https://item.fril.jp/b31993d7368866a8e06c4dd1956b94c3
 Technics イヤホン EAH-AZ100-S ¥11,500 | 参考差价 +63.5% | 已核查（以记录为准）
 https://item.fril.jp/a3a11dc6b4713bf6b5fd47ba5aff063e
-SONY WH-1000XM5 ワイヤレスノイズキャンセリングヘッドホン ブラック ¥11,500 | 参考差价 +58.2% | 未核查
-https://paypayfleamarket.yahoo.co.jp/item/z723181158
 覆盖不完整，请勿将缺失数据视为零。
