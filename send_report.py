@@ -24,7 +24,7 @@ def main():
             sent = json.load(f)
     except Exception:
         sent = {}
-    if sent.get("slot") == slot:
+    if sent.get("slot") == slot and os.environ.get("FORCE_REPORT") != "true":
         print(f"Report already sent for slot {slot}; skipping")
         return
     import notify
