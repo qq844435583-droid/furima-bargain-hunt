@@ -1,6 +1,6 @@
-二手监控 | 2026-12-11 11:12 JST
+二手监控 | 2026-12-11 11:47 JST
 轮次: 2026-12-11 11:00 JST | 状态: partial
-扫描商品: 4097
+扫描商品: 4288
 新增商品: 0
 降价商品: 0
 Mercari (メルカリ): 正常
@@ -9,12 +9,12 @@ Rakuma (ラクマ): 正常
 分类低价候选（脚本初筛，非购买推荐）:
 ボーズ/NOISE CANCELLING HEADPHONES 700/U32 ワイヤレスヘッドホン ¥3,900 | 参考差价 +64.9% | 未核查
 https://paypayfleamarket.yahoo.co.jp/item/z663384318
+Apple AirPods Max スペースグレイ Lightning 動作良好 箱付き A2096 ¥15,500 | 参考差价 +63.9% | 未核查
+https://paypayfleamarket.yahoo.co.jp/item/z742827184
 SENNHEISER MOMENTUM4 ヘッドホン ¥8,000 | 参考差价 +63.9% | 未核查
 https://item.fril.jp/b31993d7368866a8e06c4dd1956b94c3
 Technics イヤホン EAH-AZ100-S ¥11,500 | 参考差价 +62.5% | 已核查（以记录为准）
 https://item.fril.jp/a3a11dc6b4713bf6b5fd47ba5aff063e
-【動作確認済み】Nintendo Switch 本体 スイッチ 本体 旧型 本体のみ ¥8,000 | 参考差价 +60.8% | 未核查
-https://item.fril.jp/b06522c74f0cdca1fc01e0de92c8a4f8
-【Apple AirPods Max】シルバー ワイヤレスヘッドホン 初代・ライトニングモデル お得 SALE ¥17,900 | 参考差价 +60.1% | 未核查
-https://paypayfleamarket.yahoo.co.jp/item/z743213514
+センバイザー Sennheiser HD 650 ¥19,800 | 参考差价 +58.8% | 已核查（以记录为准）
+https://item.fril.jp/a3b85f3b87d0f797befc6e4a60f9a7cf
 覆盖不完整，请勿将缺失数据视为零。
