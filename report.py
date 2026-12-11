@@ -1,7 +1,16 @@
-"""Offline report generator. No network or AI calls. Explicit input contract."""
+"""Offline report generator. No network or AI calls. Explicit input contract.
+
+Strict gate (2026-12-12): every displayed item must pass
+strict_filter.reject_reason -- confirmed available (strict bool), condition
+目立った傷や汚れなし or better, detail checked within 5 minutes. Unknown,
+sold and bad-condition items never appear; zero qualified items is a
+normal report, never padded by relaxing rules.
+"""
 import argparse, json, math
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
+
+from strict_filter import reject_reason
 
 JST = timezone(timedelta(hours=9))
 
@@ -19,10 +28,14 @@ def render(data):
     lines=[f'二手监控 | {clean(data["finished_at"])} JST',f'轮次: {run} | 状态: {status}']
     for key,label in [('searched_count','扫描商品'),('new_count','新增商品'),('drop_count','降价商品')]:
         val=data.get(key); lines.append(f'{label}: {val if isinstance(val,int) and val>=0 else "未知"}')
+    stats=data.get('strict_stats') or {}
+    def _n(k):
+        v=stats.get(k); return v if isinstance(v,int) and v>=0 else '未知'
+    lines.append(f'详情核查: {_n("checked")} | 合格: {_n("qualified")} | 成色淘汰: {_n("condition")} | 已售淘汰: {_n("sold")} | 未知/核查失败: {_n("unknown")}')
     for site,state in sorted(data.get('platforms',{}).items()): lines.append(f'{clean(site)}: {clean(state)}')
     best={}; seen=set()
     for x in data['items']:
-        if not isinstance(x,dict) or x.get('eligible') is not True or x.get('available') is False: continue
+        if not isinstance(x,dict) or reject_reason(x) is not None: continue
         if not positive(x.get('price')) or not positive(x.get('reference')): continue
         if x.get('currency')!='JPY': continue
         url=x.get('url',''); category=clean(x.get('category','其他'))
@@ -30,11 +43,10 @@ def render(data):
         if url in seen: continue
         seen.add(url); ratio=x['price']/x['reference']
         if category not in best or ratio<best[category][0]: best[category]=(ratio,x)
-    lines.append('分类低价候选（脚本初筛，非购买推荐）:')
+    lines.append('分类低价候选（已详情核查在售/成色，脚本初筛非购买推荐）:')
     for ratio,x in sorted(best.values(),key=lambda z:z[0])[:5]:
-        label='已核查（以记录为准）' if x.get('verified') is True else '未核查'
-        lines.extend([f'{clean(x.get("title","未知"))} ¥{x["price"]:,.0f} | 参考差价 {(1-ratio)*100:+.1f}% | {label}',x['url']])
-    if not best: lines.append('本轮没有可展示候选；不代表全市场没有好价。')
+        lines.extend([f'{clean(x.get("title","未知"))} ¥{x["price"]:,.0f} | 参考差价 {(1-ratio)*100:+.1f}% | {clean(x.get("condition",""))}',x['url']])
+    if not best: lines.append('合格商品: 0件。本轮没有通过在售/成色核查的候选，不放宽标准凑数。')
     if status!='ok': lines.append('覆盖不完整，请勿将缺失数据视为零。')
     return '\n'.join(lines)
 

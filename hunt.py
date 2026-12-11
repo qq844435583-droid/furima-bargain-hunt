@@ -618,6 +618,179 @@ def fetch_mercari_description(url):
     return text if len(text) >= 300 else None
 
 
+# ------------------------------------------------ strict detail recheck
+# Fail-closed detail verification (2026-12-12 strict-filter patch): a
+# candidate may only be recommended with explicit structured evidence from
+# its own detail page -- product availability (Open Graph / JSON-LD),
+# JPY price, and the 商品の状態 condition grade. Anything missing or
+# ambiguous is "unknown" and never recommended; sold is never inferred
+# from absence, and availability is never inferred from search results.
+CONDITIONS = ("新品、未使用", "新品未使用", "未使用に近い",
+              "目立った傷や汚れなし", "やや傷や汚れあり",
+              "傷や汚れあり", "全体的に状態が悪い")
+_RECOMMENDATION_MARKERS = ("この商品を見ている人におすすめ",
+                           "この商品をみている人にオススメ",
+                           "こちらの商品もおすすめです")
+_DETAIL_THROTTLED = set()  # sites stopped for this run after 403/429
+
+
+def _detail_segment(text):
+    """Detail text up to the recommendations block (other items' junk
+    markers / sold badges must not pollute this item's checks)."""
+    cut = len(text)
+    for marker in _RECOMMENDATION_MARKERS:
+        idx = text.find(marker)
+        if idx != -1:
+            cut = min(cut, idx)
+    return text[:cut]
+
+
+def parse_detail_facts(url, html, text):
+    """Parse structured facts from a detail page. Returns dict or None
+    when the page cannot be positively identified as this item's detail
+    page. available/condition/price may individually be None (unknown)."""
+    if not text or len(text) < 200:
+        return None
+    html = html or ""
+    # Availability: only from structured product metadata.
+    available = None
+    m = (re.search(r'product:availability"\s+content="([^"]+)"', html, re.I)
+         or re.search(r'"availability"\s*:\s*"https?://schema\.org/([A-Za-z]+)"', html)
+         or re.search(r'"availability"\s*:\s*"([A-Za-z ]+)"', html))
+    if m:
+        val = re.sub(r"[^a-z]", "", m.group(1).lower())
+        if val in ("instock", "instoreonly", "onlineonly", "presale"):
+            available = True
+        elif val in ("outofstock", "soldout", "discontinued", "outofprint"):
+            available = False
+    # Price: structured JPY amount only (Mercari meta is JPY even when the
+    # rendered page shows USD; a non-JPY currency is unknown, not guessed).
+    price = None
+    pm = re.search(r'product:price:amount"\s+content="([\d.]+)"', html)
+    cm = re.search(r'product:price:currency"\s+content="([A-Z]+)"', html)
+    if pm and (cm is None or cm.group(1) == "JPY"):
+        price = int(float(pm.group(1)))
+    if price is None and re.search(r'"priceCurrency"\s*:\s*"JPY"', html):
+        jm = re.search(r'"price"\s*:\s*"?([\d.]+)"?', html)
+        if jm:
+            price = int(float(jm.group(1)))
+    # Condition: the grade printed after the 商品の状態 label only.
+    condition = None
+    seg = _detail_segment(text)
+    idx = seg.rfind("商品の状態")
+    if idx != -1:
+        tail = seg[idx:idx + 120]
+        for grade in CONDITIONS:
+            if grade in tail:
+                condition = grade
+                break
+    return {"url": url, "available": available, "condition": condition,
+            "price_jpy": price, "_segment": seg}
+
+
+def _eligible_on_detail(rec, segment):
+    """Recompute existing eligibility rules on current detail text."""
+    title, group = rec.get("title", ""), rec.get("group", "")
+    if exclusion_reason(title) or not title_is_real_device(title, group):
+        return False
+    if group == "AirPods" and not re.search(
+            r"ANC|ノイズキャンセリング|ノイキャン", title, re.IGNORECASE):
+        return False
+    if DESC_EXCLUDE_RE.search(segment):
+        return False
+    if group in ("Nintendo Switch", "Switch 2"):
+        text = title + " " + segment
+        no_ctl = re.search(r"(ジョイコン|Joy-Con|コントローラー).{0,8}"
+                           r"(なし|ありません|欠品|付属しません|別売)", text)
+        if ("本体のみ" in title or no_ctl
+                or not re.search(r"ジョイコン|Joy-Con|コントローラー", text)):
+            return False
+    return True
+
+
+def fetch_detail_facts(rec):
+    """strict_filter.recheck callback: fetch this item's detail page now
+    and return normalized facts, or None on any failure/unknown identity.
+    403/429 stops the site for the rest of the run."""
+    site, url = rec.get("site"), rec.get("url")
+    if not url or site in _DETAIL_THROTTLED:
+        return None
+    html = text = None
+    try:
+        if site == "mercari":
+            page = mercari_fetch(url)
+            if page is None:
+                return None
+            status = getattr(page, "status", None)
+            if status in (403, 429):
+                _DETAIL_THROTTLED.add(site)
+                return None
+            html = page.html_content or ""
+            if isinstance(html, bytes):
+                html = html.decode("utf-8", "ignore")
+            text = re.sub(r"\s+", " ", page.get_all_text() or "")
+        else:
+            resp = Fetcher.get(url, timeout=20, stealthy_headers=True)
+            status = getattr(resp, "status", None)
+            if status in (403, 429):
+                _DETAIL_THROTTLED.add(site)
+                return None
+            if status is not None and not 200 <= status < 300:
+                return None
+            html = resp.html_content or ""
+            if isinstance(html, bytes):
+                html = html.decode("utf-8", "ignore")
+            text = re.sub(r"<script.*?</script>|<style.*?</style>", " ",
+                          html, flags=re.S | re.I)
+            text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
+            # JSON-LD lives in <script>; keep it for structured parsing.
+            ld = " ".join(re.findall(
+                r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>',
+                html, flags=re.S | re.I))
+            if ld:
+                html = html + ld
+    except Exception:
+        return None
+    facts = parse_detail_facts(url, html, text)
+    if facts is None:
+        return None
+    segment = facts.pop("_segment")
+    facts["eligible"] = _eligible_on_detail(rec, segment)
+    facts["sold"] = facts["available"] is False
+    facts["detail_checked"] = True
+    facts["detail_checked_at"] = datetime.now(timezone.utc).isoformat()
+    return facts
+
+
+def strict_recheck(rec):
+    """Gate one candidate through detail recheck; returns the refreshed
+    record or None. Also returns a reject bucket for statistics."""
+    import strict_filter
+    item = dict(rec)
+    item.setdefault("eligible", True)
+    facts = fetch_detail_facts(rec)
+    if facts is None:
+        return None, "unknown"
+    merged = dict(item)
+    for key in ("available", "condition", "eligible", "sold",
+                "detail_checked", "detail_checked_at"):
+        merged.pop(key, None)
+    merged.update(facts)
+    if facts.get("price_jpy"):
+        merged["price_jpy"] = facts["price_jpy"]
+        merged["price"] = facts["price_jpy"]
+    reason = strict_filter.reject_reason(merged)
+    if reason is None:
+        return merged, None
+    # Bucket by the decisive fact (eligible=False often just reflects the
+    # bad-condition grade appearing in the description text).
+    if facts.get("available") is False:
+        return None, "sold"
+    if strict_filter.norm(facts.get("condition")) not in strict_filter.ALLOWED:
+        return None, "condition" if facts.get("condition") else "unknown"
+    return None, "unknown"
+
+
 SITES = {
     "rakuma": {
         "label": "Rakuma (ラクマ)",
@@ -847,6 +1020,9 @@ def main():
         by_group[(rec["site"], rec["group"])].append(rec)
 
     group_stats, bargains = [], []
+    strict_stats = {"checked": 0, "qualified": 0, "condition": 0,
+                    "sold": 0, "unknown": 0}
+    DETAIL_BUDGET = 80
     reference_medians = v2_features.load_reference_medians()
     price_track = v2_features.load_price_track()
     for (site_key, group), recs in sorted(by_group.items()):
@@ -878,37 +1054,33 @@ def main():
                 r2["excluded_reason"] = "title lacks real model name and/or 本体"
                 excluded.append(r2)
                 continue
-            # Detail-page description check (junk markers incl. 画面割れ /
-            # 非純正 / 水没). Unverified descriptions are NOT bargains.
-            # Mercari detail pages need the stealth session (HTTP = shell).
-            desc = (fetch_mercari_description(r["url"]) if r["site"] == "mercari"
-                    else fetch_description_text(r["url"]))
+            # Strict detail recheck (2026-12-12): structured availability,
+            # 商品の状態 grade (only 目立った傷や汚れなし or better), junk
+            # markers and Switch-controller rule recomputed on the detail
+            # page. Unknown/sold/bad-condition are NOT bargains.
+            if strict_stats["checked"] >= DETAIL_BUDGET:
+                r2 = dict(r)
+                r2["excluded_reason"] = "detail-check budget exhausted (unverified)"
+                excluded.append(r2)
+                strict_stats["unknown"] += 1
+                continue
+            strict_stats["checked"] += 1
+            checked_rec, bucket = strict_recheck(r)
             time.sleep(0.5)
-            if desc is None:
+            if checked_rec is None:
+                strict_stats[bucket] += 1
                 r2 = dict(r)
-                r2["excluded_reason"] = "description could not be fetched (unverified)"
+                r2["excluded_reason"] = f"strict detail gate: {bucket}"
                 excluded.append(r2)
                 continue
-            hit = DESC_EXCLUDE_RE.search(desc)
-            if hit:
+            strict_stats["qualified"] += 1
+            r = checked_rec
+            # Price may have moved since search; re-verify the ratio.
+            if r["price_jpy"] > BARGAIN_RATIO * effective:
                 r2 = dict(r)
-                r2["excluded_reason"] = f"description junk marker: {hit.group(0)}"
+                r2["excluded_reason"] = "price rose above bargain line on detail page"
                 excluded.append(r2)
                 continue
-            # User rule 2026-11-27: a Switch without controllers is not
-            # wanted at all -- exclude console-only listings and any whose
-            # title/description never mentions Joy-Con / a controller.
-            if group in ("Nintendo Switch", "Switch 2"):
-                text = r["title"] + " " + desc
-                no_ctl = re.search(
-                    r"(ジョイコン|Joy-Con|コントローラー).{0,8}"
-                    r"(なし|ありません|欠品|付属しません|別売)", text)
-                if ("本体のみ" in r["title"] or no_ctl
-                        or not re.search(r"ジョイコン|Joy-Con|コントローラー", text)):
-                    r2 = dict(r)
-                    r2["excluded_reason"] = "Switch without controller (user rule)"
-                    excluded.append(r2)
-                    continue
             b = dict(r)
             b["group_median_jpy"] = effective
             b["reference_source"] = "history_asking_price" if low_confidence else "current_run"
@@ -959,6 +1131,7 @@ def main():
         "total_listings_parsed_usable": len(listings),
         "total_excluded_junk_parts": len(excluded),
         "bargain_count": len(bargains),
+        "strict_stats": strict_stats,
         "bargains": bargains,
         "discovery_count": len(discovery),
         "listings": listings,

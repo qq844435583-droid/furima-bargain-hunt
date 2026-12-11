@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Send report.txt via Telegram once per JST hour slot.
+"""Send the hourly report via Telegram once per JST hour slot.
 
-Skips gracefully when Telegram secrets are not configured yet, so the
-workflow stays green. Records the slot only after Telegram accepts.
+Strict filtering (2026-12-12): the report is regenerated immediately
+before sending -- final candidates are rechecked on their detail pages
+(report_adapter.build) and re-rendered, so a stale report.txt is never
+sent. If regeneration fails, only a status message (no candidate links)
+is sent; there is no fallback to the old file. Hourly dedup and secrets
+handling are unchanged; the slot is recorded only after Telegram accepts.
 """
 import json
 import os
@@ -12,6 +16,31 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 SLOT_PATH = os.path.join(HERE, "state", "report_sent.json")
 JST = timezone(timedelta(hours=9))
+
+
+def regenerate():
+    """Fresh detail recheck + render. Raises on failure."""
+    import report
+    import report_adapter
+    latest = report_adapter.load(os.path.join(HERE, "latest.json"), {})
+    new_bargains = report_adapter.load(
+        os.path.join(HERE, "results", "new_bargains.json"), {})
+    data = report_adapter.build(latest, new_bargains)
+    with open(os.path.join(HERE, "report-input.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    message = report.render(data) + "\n"
+    with open(os.path.join(HERE, "report.txt"), "w", encoding="utf-8") as f:
+        f.write(message)
+    print(f"regenerated report items={len(data['items'])} "
+          f"strict={data['strict_stats']}")
+    return message
+
+
+def status_only_message(slot):
+    return (f"二手监控 | {slot} JST\n"
+            "状态: partial\n"
+            "本轮发送前详情核查失败，覆盖不足；为避免推荐已售/成色不明商品，"
+            "本轮不展示任何候选链接。合格商品: 未知（核查失败）。\n")
 
 
 def main():
@@ -27,9 +56,13 @@ def main():
     if sent.get("slot") == slot and os.environ.get("FORCE_REPORT") != "true":
         print(f"Report already sent for slot {slot}; skipping")
         return
+    try:
+        message = regenerate()
+    except Exception as e:  # never fall back to a stale report.txt
+        print(f"report regeneration failed ({type(e).__name__}: {e}); "
+              "sending status only")
+        message = status_only_message(slot)
     import notify
-    with open(os.path.join(HERE, "report.txt"), encoding="utf-8") as f:
-        message = f.read()
     try:
         notify.send(message)
     except (ValueError, RuntimeError) as e:

@@ -24,7 +24,12 @@ def main():
     raw_seen = load(os.path.join(HERE, "state", "seen.json"), [])
     # V2: seen maps url -> last reported price (migrates legacy list format).
     seen = {u: None for u in raw_seen} if isinstance(raw_seen, list) else dict(raw_seen)
-    bargains = latest.get("bargains", [])
+    # Strict gate (2026-12-12): new/drop/agent candidates obey the same
+    # rules as the Telegram report -- confirmed available, condition
+    # 目立った傷や汚れなし or better, fresh detail check. Fail closed.
+    from strict_filter import reject_reason
+    bargains = [b for b in latest.get("bargains", [])
+                if reject_reason({**b, "eligible": True}) is None]
     new = []
     for b in bargains:
         url = b.get("url")
