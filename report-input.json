@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-13 06:00 JST",
- "finished_at": "2026-12-13 06:50",
+ "run_id": "2026-12-13 07:00 JST",
+ "finished_at": "2026-12-13 07:21",
  "status": "partial",
- "searched_count": 4627,
+ "searched_count": 4764,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4627,
+  "scanned": 4764,
   "checked": 40,
-  "qualified": 2,
-  "condition": 8,
-  "sold": 10,
-  "unknown": 20
+  "qualified": 3,
+  "condition": 7,
+  "sold": 12,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 18490.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T22:20:53.199469+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
+  },
   {
    "category": "Technics EAH-AZ100",
    "title": "【未使用級】Technics EAH-AZ100 イヤホン 左 ブラック",
@@ -30,7 +47,7 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T21:49:39.512476+00:00",
+   "detail_checked_at": "2026-12-12T22:21:08.570887+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T21:49:51.043835+00:00",
+   "detail_checked_at": "2026-12-12T22:21:22.714866+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
