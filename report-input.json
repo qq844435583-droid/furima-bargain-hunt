@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-12 14:00 JST",
- "finished_at": "2026-12-12 14:19",
+ "finished_at": "2026-12-12 14:49",
  "status": "partial",
- "searched_count": 4386,
+ "searched_count": 4341,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4386,
+  "scanned": 4341,
   "checked": 40,
-  "qualified": 1,
-  "condition": 6,
-  "sold": 11,
-  "unknown": 22
+  "qualified": 2,
+  "condition": 5,
+  "sold": 14,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "HD650",
+   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
+   "price": 14480,
+   "reference": 34500,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T05:49:13.660071+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/fed821974adc2bf25bb2b8e68eaee533"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple AirPods Max 本体 シルバー",
@@ -30,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T05:18:40.546879+00:00",
+   "detail_checked_at": "2026-12-12T05:49:29.250058+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
