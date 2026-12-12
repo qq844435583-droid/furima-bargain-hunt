@@ -11,7 +11,7 @@ on:
         type: boolean
         default: false
       force_report:
-        description: "Force-send Telegram report ignoring hourly dedup"
+        description: "Force-send Telegram report ignoring half-hour dedup"
         type: boolean
         default: false
 
@@ -36,7 +36,7 @@ jobs:
       - name: Install browsers (for Mercari stealth session)
         run: patchright install chromium
       - name: Run strict filter tests
-        run: python -m unittest test_strict_filter test_detail_gate
+        run: python -m unittest discover -v
       - name: Run hunt
         env:
           FORCE_ALL_GROUPS: ${{ inputs.force_all && '1' || '0' }}
