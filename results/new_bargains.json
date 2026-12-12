@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "cameras",
-   "group": "Insta360 X5",
-   "query": "Insta360 X5",
-   "title": "Insta360 X5 バッテリー レンズ交換セット　キャンバスバッグ",
-   "price_jpy": 7000,
-   "url": "https://jp.mercari.com/item/m99343400705",
-   "first_seen_at": "2026-12-12T10:38:28.862410+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T10:48:05.802016+00:00",
-   "price": 7000,
-   "group_median_jpy": 59934,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 11,
-   "reasons": [
-    "7000 <= 70% of reference median 59934 (n=11, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
