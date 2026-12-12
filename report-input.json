@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-13 01:00 JST",
- "finished_at": "2026-12-13 01:52",
+ "run_id": "2026-12-13 02:00 JST",
+ "finished_at": "2026-12-13 02:20",
  "status": "partial",
- "searched_count": 5192,
- "new_count": 1,
+ "searched_count": 4448,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5192,
+  "scanned": 4448,
   "checked": 40,
   "qualified": 2,
-  "condition": 9,
-  "sold": 14,
-  "unknown": 15
+  "condition": 6,
+  "sold": 11,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "AirPods Max",
-   "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
-   "price": 21900,
-   "reference": 44124.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T16:52:10.985279+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m75970384795"
-  },
   {
    "category": "WH-1000XM4",
    "title": "SONY WH-1000XM4 ノイズキャンセル",
@@ -47,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T16:52:29.652250+00:00",
+   "detail_checked_at": "2026-12-12T17:20:11.475476+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m40448741447"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
+   "price": 21900,
+   "reference": 39292.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T17:20:23.994617+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m75970384795"
   }
  ]
 }
