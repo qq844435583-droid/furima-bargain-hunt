@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-12 10:00 JST",
- "finished_at": "2026-12-12 10:18",
+ "finished_at": "2026-12-12 10:50",
  "status": "partial",
- "searched_count": 4350,
- "new_count": 1,
+ "searched_count": 4838,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4350,
+  "scanned": 4838,
   "checked": 40,
   "qualified": 1,
-  "condition": 5,
-  "sold": 11,
-  "unknown": 23
+  "condition": 4,
+  "sold": 13,
+  "unknown": 22
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "Technics EAH-AZ100",
-   "title": "美品 Technics AZ100 ブラック 右のみ ワイヤレスイヤホン",
-   "price": 9400,
-   "reference": 25042.0,
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC",
+   "price": 140000,
+   "reference": 306167,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T01:17:42.808973+00:00",
+   "detail_checked_at": "2026-12-12T01:50:39.013269+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m63196930671"
+   "subcategory": "スマホ・タブレット・パソコン",
+   "url": "https://jp.mercari.com/item/m73922677996"
   }
  ]
 }
