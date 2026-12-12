@@ -100,10 +100,13 @@ def matches(title, group):
     if model.reject and re.search(model.reject,clean,re.I): return False
     return bool(re.search(model.pattern,clean,re.I))
 
-def due(group,jst_hour):
+def due(group,halfhour_slot):
+    # Half-hour scanning (2026-12-12): period is in hours, so a 3h group
+    # runs every 6 half-hour slots and a 6h group every 12, hash-staggered.
     model=BY_NAME[group]
-    slot=int(hashlib.sha256(group.encode()).hexdigest()[:8],16)%model.period
-    return jst_hour%model.period==slot
+    period_slots=model.period*2
+    slot=int(hashlib.sha256(group.encode()).hexdigest()[:8],16)%period_slots
+    return halfhour_slot%period_slots==slot
 
 def install_groups(groups, periods, keywords):
     """Only add missing model groups; never overwrite existing settings."""

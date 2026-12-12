@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 import re
 import unicodedata
+from accessory_filter import is_accessory
 
 ALLOWED = {'新品未使用', '未使用に近い', '目立った傷や汚れなし'}
 
@@ -11,6 +12,8 @@ def norm(value):
 def reject_reason(item, now=None, max_age_seconds=300):
     if not isinstance(item, dict):
         return 'invalid_item'
+    if is_accessory(item):
+        return 'accessory_only'
     if item.get('eligible') is not True:
         return 'existing_rules'
     if item.get('available') is not True:
@@ -54,7 +57,7 @@ def recheck(item, fetch_detail, now=None):
         if not isinstance(facts, dict) or facts.get('url') != item['url']:
             return None
         current = dict(item)
-        for key in ('available','condition','eligible','sold','reserved','deleted','detail_checked','detail_checked_at'):
+        for key in ('available','condition','eligible','sold','reserved','deleted','detail_checked','detail_checked_at','device_confirmed','accessory_only','subcategory','category_name'):
             current.pop(key, None)
         current.update(facts)
         return current if reject_reason(current, now=now) is None else None

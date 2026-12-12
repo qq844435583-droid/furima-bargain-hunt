@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Send the hourly report via Telegram once per JST hour slot.
+"""Send the half-hour report via Telegram once per half-hour slot.
 
 Strict filtering (2026-12-12): the report is regenerated immediately
 before sending -- final candidates are rechecked on their detail pages
 (report_adapter.build) and re-rendered, so a stale report.txt is never
 sent. If regeneration fails, only a status message (no candidate links)
-is sent; there is no fallback to the old file. Hourly dedup and secrets
-handling are unchanged; the slot is recorded only after Telegram accepts.
+is sent; there is no fallback to the old file. Dedup key is UTC epoch//1800 (2026-12-12 half-hour patch); the slot
+is recorded only after Telegram accepts, and a manual force_report
+send is independent (does not consume the slot). Secrets unchanged.
 """
 import json
 import os
@@ -47,7 +48,9 @@ def main():
     if not os.environ.get("TELEGRAM_BOT_TOKEN") or not os.environ.get("TELEGRAM_CHAT_ID"):
         print("Telegram secrets not configured; report generated but not sent")
         return
-    slot = datetime.now(JST).strftime("%Y-%m-%d %H")
+    slot = int(datetime.now(timezone.utc).timestamp() // 1800)
+    slot_label = datetime.now(JST).strftime("%Y-%m-%d %H:") + (
+        "00" if datetime.now(JST).minute < 30 else "30")
     try:
         with open(SLOT_PATH, encoding="utf-8") as f:
             sent = json.load(f)
@@ -61,16 +64,17 @@ def main():
     except Exception as e:  # never fall back to a stale report.txt
         print(f"report regeneration failed ({type(e).__name__}: {e}); "
               "sending status only")
-        message = status_only_message(slot)
+        message = status_only_message(slot_label)
     import notify
     try:
         notify.send(message)
     except (ValueError, RuntimeError) as e:
         sys.exit(str(e))
-    os.makedirs(os.path.dirname(SLOT_PATH), exist_ok=True)
-    with open(SLOT_PATH, "w", encoding="utf-8") as f:
-        json.dump({"slot": slot}, f)
-    print(f"Telegram report sent for slot {slot}")
+    if os.environ.get("FORCE_REPORT") != "true":
+        os.makedirs(os.path.dirname(SLOT_PATH), exist_ok=True)
+        with open(SLOT_PATH, "w", encoding="utf-8") as f:
+            json.dump({"slot": slot, "slot_label": slot_label}, f)
+    print(f"Telegram report sent for slot {slot_label}")
 
 
 if __name__ == "__main__":

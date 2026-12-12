@@ -51,6 +51,8 @@ from datetime import datetime, timezone
 
 from scrapling.fetchers import Fetcher
 
+from accessory_filter import is_accessory, BUNDLE as _ACC_BUNDLE, ONLY as _ACC_ONLY
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "latest.json")
 MIN_GROUP = 8
@@ -120,13 +122,47 @@ import catalog_v2
 import v2_features
 catalog_v2.install_groups(GROUPS, GROUP_PERIOD_HOURS, {})
 
-def group_due(group, jst_hour):
+def halfhour_slot(epoch=None):
+    """UTC epoch // 1800 -- the shared half-hour scan/report slot key."""
+    return int((time.time() if epoch is None else epoch) // 1800)
+
+
+SCAN_SLOT_PATH = os.path.join(HERE, "state", "scan_slot.json")
+
+
+def scan_slot_done(slot, path=None):
+    """True only if this half-hour slot already had a SUCCESSFUL scan
+    (persisted state committed by that run). A failed slot may retry."""
+    try:
+        with open(path or SCAN_SLOT_PATH, encoding="utf-8") as f:
+            state = json.load(f)
+    except Exception:
+        return False
+    return state.get("slot") == slot and state.get("status") == "success"
+
+
+def record_scan_slot(slot, path=None):
+    path = path or SCAN_SLOT_PATH
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"slot": slot, "status": "success",
+                   "finished_at": datetime.now(timezone.utc).isoformat()}, f)
+
+
+def group_due(group, slot):
+    """Tiered polling on half-hour slots: period-1 (priority/core)
+    groups every 30 min; original 3h/6h groups every 6/12 slots,
+    hash-staggered so they do not all land on the same slot."""
     if os.environ.get("FORCE_ALL_GROUPS") == "1":
         return True
     if group in catalog_v2.BY_NAME:
-        return catalog_v2.due(group, jst_hour)
-    period = GROUP_PERIOD_HOURS.get(group, 1)
-    return period <= 1 or jst_hour % period == 0
+        return catalog_v2.due(group, slot)
+    period_slots = GROUP_PERIOD_HOURS.get(group, 1) * 2
+    if period_slots <= 2:
+        return True
+    import hashlib
+    offset = int(hashlib.sha256(group.encode()).hexdigest()[:8], 16) % period_slots
+    return slot % period_slots == offset
 
 # Title must contain the real model name (case-insensitive) AND 本体.
 MODEL_KEYWORDS = {
@@ -408,8 +444,12 @@ def parse_rakuma(page):
         if m:
             cat = m.group(1)
         if title and price:
+            sub = None
+            if cat:
+                m2 = re.search(r"\(([^()]*)\)\s*$", cat)
+                sub = (m2.group(1) if m2 else cat.split("/")[-1]).strip() or None
             out.append({"title": title.strip(), "price": price, "url": href,
-                        "category_path": cat})
+                        "category_path": cat, "subcategory": sub})
     return out
 
 
@@ -684,8 +724,31 @@ def parse_detail_facts(url, html, text):
             if grade in tail:
                 condition = grade
                 break
+    # Actual subcategory printed on the detail page (never the search
+    # keyword): text following the カテゴリー label, bounded.
+    subcategory = None
+    cm2 = re.search(r"カテゴリー\s*[:：]?\s*([^\s]{2,40})", seg)
+    if cm2:
+        subcategory = cm2.group(1)
     return {"url": url, "available": available, "condition": condition,
-            "price_jpy": price, "_segment": seg}
+            "price_jpy": price, "subcategory": subcategory, "_segment": seg}
+
+
+def _device_evidence(rec, segment):
+    """Refresh device_confirmed/accessory_only from THIS detail page.
+    device_confirmed only on explicit full-device evidence; an
+    accessory-only statement or accessory subcategory wins."""
+    title = rec.get("title", "")
+    text = title + " " + segment
+    if re.search(r"本体(なし|無し|はありません|付属しません|は含まれません)", text):
+        return False, True
+    if re.search(_ACC_ONLY, title):
+        return False, True
+    confirmed = bool(
+        title_is_real_device(title, rec.get("group", ""))
+        and re.search(r"本体", segment)
+        and re.search(r"動作確認|付属|同梱|セット内容|内容物", segment))
+    return confirmed, False
 
 
 def _eligible_on_detail(rec, segment):
@@ -755,7 +818,13 @@ def fetch_detail_facts(rec):
     if facts is None:
         return None
     segment = facts.pop("_segment")
-    facts["eligible"] = _eligible_on_detail(rec, segment)
+    confirmed, acc_only = _device_evidence(rec, segment)
+    facts["device_confirmed"] = confirmed
+    facts["accessory_only"] = acc_only
+    if not facts.get("subcategory"):
+        facts["subcategory"] = rec.get("subcategory")
+    facts["eligible"] = _eligible_on_detail(rec, segment) and not is_accessory(
+        {**rec, **facts})
     facts["sold"] = facts["available"] is False
     facts["detail_checked"] = True
     facts["detail_checked_at"] = datetime.now(timezone.utc).isoformat()
@@ -773,7 +842,8 @@ def strict_recheck(rec):
         return None, "unknown"
     merged = dict(item)
     for key in ("available", "condition", "eligible", "sold",
-                "detail_checked", "detail_checked_at"):
+                "detail_checked", "detail_checked_at",
+                "device_confirmed", "accessory_only", "subcategory"):
         merged.pop(key, None)
     merged.update(facts)
     if facts.get("price_jpy"):
@@ -846,8 +916,16 @@ def main():
     run_at = datetime.now(timezone.utc).isoformat()
     run_started = time.time()
     from datetime import timedelta
-    jst_hour = (datetime.now(timezone.utc) + timedelta(hours=9)).hour
-    metrics = {"jst_hour": jst_hour, "force_all": os.environ.get("FORCE_ALL_GROUPS") == "1",
+    jst_now = datetime.now(timezone.utc) + timedelta(hours=9)
+    jst_hour = jst_now.hour
+    slot = halfhour_slot()
+    # Persistent scan-slot dedup: PC trigger (:08/:38) and GitHub cron
+    # backup (:13/:43) share a half-hour slot; only the first successful
+    # scan counts. Manual force_all verification always runs.
+    if os.environ.get("FORCE_ALL_GROUPS") != "1" and scan_slot_done(slot):
+        print(json.dumps({"scan_skipped_duplicate_slot": slot}))
+        return 0
+    metrics = {"jst_hour": jst_hour, "halfhour_slot": slot, "force_all": os.environ.get("FORCE_ALL_GROUPS") == "1",
                "requests": {}, "status_429": {}, "groups_run": [], "groups_skipped_tier": []}
     for site_key, site in SITES.items():
         st = {"label": site["label"], "http_statuses": {}, "parsed": 0, "notes": []}
@@ -871,7 +949,7 @@ def main():
         # model-code queries, because its search is fuzzy.
         jobs = []
         for category, group, query in GROUPS:
-            if not group_due(group, jst_hour):
+            if not group_due(group, slot):
                 if group not in metrics["groups_skipped_tier"]:
                     metrics["groups_skipped_tier"].append(group)
                 continue
@@ -957,8 +1035,20 @@ def main():
                     "first_seen_at": run_at,
                     "listed_at_text": None,
                     "category_path": it.get("category_path"),
+                    "subcategory": it.get("subcategory"),
                 }
                 reason = exclusion_reason(it["title"])
+                # Accessory filter (2026-12-12): single earphone cables /
+                # selfie sticks etc. never enter price samples, candidates
+                # or dedup. A bundle title naming the real device stays in
+                # the pool only pending detail-page device confirmation;
+                # the strict gate decides recommendation.
+                if not reason and is_accessory(rec):
+                    bundle = (re.search(_ACC_BUNDLE, it["title"])
+                              and not re.search(_ACC_ONLY, it["title"])
+                              and title_is_real_device(it["title"], group))
+                    if not bundle:
+                        reason = "accessory only (cable/selfie stick/etc.)"
                 # Switch 2 is a different, pricier console: keep it out of the
                 # Nintendo Switch group or it inflates that group's median.
                 if not reason and group == "Nintendo Switch" and re.search(
@@ -1097,7 +1187,7 @@ def main():
     v2_features.append_group_history(group_stats)
     v2_features.save_price_track(price_track)
     discovery = []
-    if jst_hour == 9 or os.environ.get("FORCE_ALL_GROUPS") == "1":
+    if (jst_hour == 9 and jst_now.minute < 30) or os.environ.get("FORCE_ALL_GROUPS") == "1":
         for q in v2_features.DISCOVERY_QUERIES:
             for site_key in ("rakuma", "paypay_furima"):
                 if site_key in throttled_sites:
@@ -1139,6 +1229,7 @@ def main():
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
+    record_scan_slot(slot)  # only a completed scan marks the slot
 
     print(json.dumps({
         "total_listings_parsed_usable": len(listings),

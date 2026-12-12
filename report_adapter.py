@@ -49,6 +49,11 @@ def build(latest, new_bargains, recheck=None):
             continue
         if not hunt.title_is_real_device(rec["title"], rec["group"]):
             continue
+        from accessory_filter import is_accessory, BUNDLE, ONLY
+        if is_accessory(rec) and not (
+                re.search(BUNDLE, rec["title"])
+                and not re.search(ONLY, rec["title"])):
+            continue  # accessory-only; bundle needs detail confirmation
         if re.search(r"対応|交換用|互換|for\s|フィルム|ガラス|ケース|カバー|"
                      r"バッテリー|パッド|クッション|箱のみ|空箱|スタンド|ホルダー",
                      rec["title"], re.IGNORECASE):
@@ -85,6 +90,9 @@ def build(latest, new_bargains, recheck=None):
                 "available": True, "condition": checked.get("condition"),
                 "detail_checked": True,
                 "detail_checked_at": checked.get("detail_checked_at"),
+                "device_confirmed": checked.get("device_confirmed"),
+                "accessory_only": checked.get("accessory_only"),
+                "subcategory": checked.get("subcategory"),
                 "url": rec["url"],
             })
     finally:
