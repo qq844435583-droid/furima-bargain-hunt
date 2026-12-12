@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-12 18:00 JST",
- "finished_at": "2026-12-12 18:50",
+ "run_id": "2026-12-12 19:00 JST",
+ "finished_at": "2026-12-12 19:20",
  "status": "partial",
- "searched_count": 4584,
+ "searched_count": 4597,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4584,
+  "scanned": 4597,
   "checked": 40,
   "qualified": 1,
-  "condition": 8,
-  "sold": 11,
+  "condition": 6,
+  "sold": 13,
   "unknown": 20
  },
  "platforms": {
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max 本体 シルバー",
-   "price": 20000,
-   "reference": 36935.0,
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 18490.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T09:50:02.561277+00:00",
+   "detail_checked_at": "2026-12-12T10:20:25.158598+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m41640616187"
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
   }
  ]
 }
