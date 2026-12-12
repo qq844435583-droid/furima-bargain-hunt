@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-12 10:00 JST",
- "finished_at": "2026-12-12 10:50",
+ "run_id": "2026-12-12 11:00 JST",
+ "finished_at": "2026-12-12 11:19",
  "status": "partial",
- "searched_count": 4838,
- "new_count": 0,
+ "searched_count": 4521,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4838,
+  "scanned": 4521,
   "checked": 40,
   "qualified": 1,
-  "condition": 4,
-  "sold": 13,
-  "unknown": 22
+  "condition": 6,
+  "sold": 12,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "RTX 5070",
-   "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC",
-   "price": 140000,
-   "reference": 306167,
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体 シルバー",
+   "price": 20000,
+   "reference": 44532,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T01:50:39.013269+00:00",
+   "detail_checked_at": "2026-12-12T02:18:49.143981+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m73922677996"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m41640616187"
   }
  ]
 }
