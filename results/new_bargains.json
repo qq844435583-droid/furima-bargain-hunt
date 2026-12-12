@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Apple AirPods Max A2096 美品 付属品完備",
-   "price_jpy": 26400,
-   "url": "https://jp.mercari.com/item/m22884023193",
-   "first_seen_at": "2026-12-12T14:38:28.791747+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T14:44:53.464764+00:00",
-   "price": 26400,
-   "group_median_jpy": 44008,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 15,
-   "reasons": [
-    "26400 <= 70% of reference median 44008 (n=15, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
