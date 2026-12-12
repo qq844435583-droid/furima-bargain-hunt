@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "cameras",
-   "group": "DJI Osmo Action 5 Pro",
-   "query": "DJI Osmo Action 5 Pro",
-   "title": "【数量限定】VRIG DJI Osmo Action 5Pro 4 3用 三脚",
-   "price_jpy": 4115,
-   "url": "https://item.fril.jp/62f9c10019a50e0a6959a1bca31a3c21",
-   "first_seen_at": "2026-12-12T21:08:26.910718+00:00",
-   "listed_at_text": null,
-   "category_path": "カメラ(コンパクトデジタルカメラ)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "コンパクトデジタルカメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T21:18:29.757755+00:00",
-   "price": 4115,
-   "group_median_jpy": 21752.5,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 14,
-   "reasons": [
-    "4115 <= 70% of reference median 21752 (n=14, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
