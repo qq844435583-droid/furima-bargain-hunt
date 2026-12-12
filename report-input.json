@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-13 02:00 JST",
- "finished_at": "2026-12-13 02:50",
+ "run_id": "2026-12-13 03:00 JST",
+ "finished_at": "2026-12-13 03:20",
  "status": "partial",
- "searched_count": 4376,
- "new_count": 1,
+ "searched_count": 4345,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4376,
+  "scanned": 4345,
   "checked": 40,
-  "qualified": 2,
-  "condition": 6,
-  "sold": 15,
-  "unknown": 17
+  "qualified": 1,
+  "condition": 9,
+  "sold": 10,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,38 +20,21 @@
  },
  "items": [
   {
-   "category": "HD650",
-   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
-   "price": 14480,
-   "reference": 38750.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T17:49:35.992440+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/fed821974adc2bf25bb2b8e68eaee533"
-  },
-  {
    "category": "AirPods Max",
-   "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
-   "price": 21900,
-   "reference": 39292.5,
+   "title": "Apple AirPods Max ワイヤレスヘッドホン 本体",
+   "price": 25000,
+   "reference": 42960.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T17:50:13.416672+00:00",
+   "detail_checked_at": "2026-12-12T18:20:26.123184+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m75970384795"
+   "url": "https://jp.mercari.com/item/m99752453497"
   }
  ]
 }
