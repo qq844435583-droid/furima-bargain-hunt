@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-12 23:00 JST",
- "finished_at": "2026-12-12 23:21",
+ "finished_at": "2026-12-12 23:50",
  "status": "partial",
- "searched_count": 4659,
+ "searched_count": 4280,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4659,
+  "scanned": 4280,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 3,
   "condition": 7,
-  "sold": 10,
-  "unknown": 21
+  "sold": 11,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,14 +23,14 @@
    "category": "AirPods Max",
    "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
    "price": 21900,
-   "reference": 44240,
+   "reference": 44008,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T14:20:47.779955+00:00",
+   "detail_checked_at": "2026-12-12T14:49:27.890658+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T14:20:56.188920+00:00",
+   "detail_checked_at": "2026-12-12T14:49:38.067668+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m82123650489"
+  },
+  {
+   "category": "Technics EAH-AZ100",
+   "title": "【未使用級】Technics EAH-AZ100 イヤホン 左 ブラック",
+   "price": 12480,
+   "reference": 22842.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T14:49:59.065955+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m37271106867"
   }
  ]
 }
