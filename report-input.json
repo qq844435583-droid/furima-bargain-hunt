@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-12 21:00 JST",
- "finished_at": "2026-12-12 21:50",
+ "run_id": "2026-12-12 22:00 JST",
+ "finished_at": "2026-12-12 22:20",
  "status": "partial",
- "searched_count": 4959,
- "new_count": 0,
+ "searched_count": 4408,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4959,
+  "scanned": 4408,
   "checked": 40,
-  "qualified": 1,
-  "condition": 9,
-  "sold": 11,
-  "unknown": 19
+  "qualified": 2,
+  "condition": 7,
+  "sold": 9,
+  "unknown": 22
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,18 +23,35 @@
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort Ultra Headphones",
    "price": 18000,
-   "reference": 35416,
+   "reference": 38087.5,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T12:50:13.124025+00:00",
+   "detail_checked_at": "2026-12-12T13:20:13.770771+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m82123650489"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
+   "price": 21900,
+   "reference": 45578.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T13:20:20.908693+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m75970384795"
   }
  ]
 }
