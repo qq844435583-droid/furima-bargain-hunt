@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-13 04:00 JST",
- "finished_at": "2026-12-13 04:19",
+ "finished_at": "2026-12-13 04:50",
  "status": "partial",
- "searched_count": 4428,
- "new_count": 0,
+ "searched_count": 4700,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4428,
+  "scanned": 4700,
   "checked": 40,
-  "qualified": 1,
-  "condition": 7,
-  "sold": 10,
-  "unknown": 22
+  "qualified": 3,
+  "condition": 8,
+  "sold": 13,
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "Switch 2",
+   "title": "ゼルダの伝説 40周年 アニバーサリーエディション Switch2 プロコン",
+   "price": 15999,
+   "reference": 43000.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T19:49:20.517028+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "家庭用ゲーム機本体",
+   "url": "https://item.fril.jp/1a17e2de79fe4267a863b23de19ea25d"
+  },
+  {
+   "category": "RTX 5070",
+   "title": "PNY GeForce RTX 5070 12GB ARGB GDDR7",
+   "price": 133000,
+   "reference": 235753,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T19:50:02.526478+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "スマホ・タブレット・パソコン",
+   "url": "https://jp.mercari.com/item/m54022340113"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple AirPods Max ワイヤレスヘッドホン 本体",
@@ -30,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T19:19:04.024740+00:00",
+   "detail_checked_at": "2026-12-12T19:50:09.654788+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
