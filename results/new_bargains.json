@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070",
+   "query": "RTX 5070",
+   "title": "PNY GeForce RTX 5070 12GB ARGB GDDR7",
+   "price_jpy": 133000,
+   "url": "https://jp.mercari.com/item/m54022340113",
+   "first_seen_at": "2026-12-12T07:38:24.126676+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-12T07:48:18.278609+00:00",
+   "price": 133000,
+   "group_median_jpy": 278714.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 8,
+   "reasons": [
+    "133000 <= 70% of reference median 278714 (n=8, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
