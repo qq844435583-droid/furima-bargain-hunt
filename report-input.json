@@ -1,16 +1,16 @@
 {
  "run_id": "2026-12-13 00:00 JST",
- "finished_at": "2026-12-13 00:20",
+ "finished_at": "2026-12-13 00:50",
  "status": "partial",
- "searched_count": 4627,
+ "searched_count": 4631,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4627,
+  "scanned": 4631,
   "checked": 40,
-  "qualified": 2,
-  "condition": 7,
-  "sold": 11,
+  "qualified": 1,
+  "condition": 9,
+  "sold": 10,
   "unknown": 20
  },
  "platforms": {
@@ -23,35 +23,18 @@
    "category": "AirPods Max",
    "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
    "price": 21900,
-   "reference": 46103,
+   "reference": 44240,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T15:20:26.720314+00:00",
+   "detail_checked_at": "2026-12-12T15:50:08.016016+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m75970384795"
-  },
-  {
-   "category": "DJI Osmo Action 5 Pro",
-   "title": "【在庫セール】DJI Osmo Action 5 Pro 4 3用 三脚 自撮り",
-   "price": 2670,
-   "reference": 4446,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T15:20:55.949109+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/551ce4efba39a80438018c99b30d65ef"
   }
  ]
 }
