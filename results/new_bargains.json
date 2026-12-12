@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "cameras",
-   "group": "Insta360 X4",
-   "query": "Insta360 X4",
-   "title": "【新品未開封】Insta360 X4 クイックリーダー",
-   "price_jpy": 5800,
-   "url": "https://jp.mercari.com/item/m72676989093",
-   "first_seen_at": "2026-12-12T05:38:24.105297+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-12T05:46:38.438392+00:00",
-   "price": 5800,
-   "group_median_jpy": 51761.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 8,
-   "reasons": [
-    "5800 <= 70% of reference median 51761 (n=8, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
