@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-13 02:00 JST",
- "finished_at": "2026-12-13 02:20",
+ "finished_at": "2026-12-13 02:50",
  "status": "partial",
- "searched_count": 4448,
- "new_count": 0,
+ "searched_count": 4376,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4448,
+  "scanned": 4376,
   "checked": 40,
   "qualified": 2,
   "condition": 6,
-  "sold": 11,
-  "unknown": 21
+  "sold": 15,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "WH-1000XM4",
-   "title": "SONY WH-1000XM4 ノイズキャンセル",
-   "price": 12000,
-   "reference": 22527.5,
+   "category": "HD650",
+   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
+   "price": 14480,
+   "reference": 38750.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T17:20:11.475476+00:00",
+   "detail_checked_at": "2026-12-12T17:49:35.992440+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m40448741447"
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/fed821974adc2bf25bb2b8e68eaee533"
   },
   {
    "category": "AirPods Max",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T17:20:23.994617+00:00",
+   "detail_checked_at": "2026-12-12T17:50:13.416672+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
