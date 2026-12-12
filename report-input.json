@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-12 20:00 JST",
- "finished_at": "2026-12-12 20:48",
+ "run_id": "2026-12-12 21:00 JST",
+ "finished_at": "2026-12-12 21:19",
  "status": "partial",
- "searched_count": 4435,
- "new_count": 1,
- "drop_count": 1,
+ "searched_count": 4317,
+ "new_count": 3,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 4435,
+  "scanned": 4317,
   "checked": 40,
   "qualified": 1,
-  "condition": 5,
-  "sold": 15,
-  "unknown": 19
+  "condition": 10,
+  "sold": 11,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "HD650",
-   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
-   "price": 14480,
-   "reference": 38750.0,
+   "category": "Bose QC Ultra",
+   "title": "Bose QuietComfort Ultra Headphones",
+   "price": 18000,
+   "reference": 34473.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T11:48:04.315048+00:00",
+   "detail_checked_at": "2026-12-12T12:19:35.902650+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/fed821974adc2bf25bb2b8e68eaee533"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m82123650489"
   }
  ]
 }
