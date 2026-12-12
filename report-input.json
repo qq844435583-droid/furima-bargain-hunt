@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-12 19:00 JST",
- "finished_at": "2026-12-12 19:20",
+ "finished_at": "2026-12-12 19:52",
  "status": "partial",
- "searched_count": 4597,
- "new_count": 0,
+ "searched_count": 5274,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4597,
+  "scanned": 5274,
   "checked": 40,
   "qualified": 1,
   "condition": 6,
-  "sold": 13,
-  "unknown": 20
+  "sold": 16,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "IE300",
-   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
-   "price": 9280,
-   "reference": 18490.0,
+   "category": "Technics EAH-AZ100",
+   "title": "美品 Technics AZ100 ブラック 右のみ ワイヤレスイヤホン",
+   "price": 9400,
+   "reference": 24990.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-12T10:20:25.158598+00:00",
+   "detail_checked_at": "2026-12-12T10:51:41.266883+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m63196930671"
   }
  ]
 }
