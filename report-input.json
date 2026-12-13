@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-13 17:00 JST",
- "finished_at": "2026-12-13 17:44",
+ "run_id": "2026-12-13 23:00 JST",
+ "finished_at": "2026-12-13 23:05",
  "status": "partial",
- "searched_count": 4240,
- "new_count": 5,
- "drop_count": 2,
+ "searched_count": 4749,
+ "new_count": 4,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 4240,
+  "scanned": 4749,
   "checked": 40,
   "qualified": 0,
-  "condition": 9,
-  "sold": 11,
-  "unknown": 20
+  "condition": 8,
+  "sold": 14,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
