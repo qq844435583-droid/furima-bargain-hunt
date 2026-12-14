@@ -1,22 +1,40 @@
 {
- "run_id": "2026-12-14 14:00 JST",
- "finished_at": "2026-12-14 14:30",
+ "run_id": "2026-12-15 00:00 JST",
+ "finished_at": "2026-12-15 00:49",
  "status": "partial",
- "searched_count": 4452,
- "new_count": 6,
+ "searched_count": 4752,
+ "new_count": 3,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4452,
+  "scanned": 4752,
   "checked": 40,
-  "qualified": 0,
-  "condition": 6,
-  "sold": 10,
-  "unknown": 24
+  "qualified": 1,
+  "condition": 7,
+  "sold": 11,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": []
+ "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体 シルバー",
+   "price": 19000,
+   "reference": 34721.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-14T15:49:12.501026+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m41640616187"
+  }
+ ]
 }
