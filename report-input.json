@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-15 21:00 JST",
- "finished_at": "2026-12-15 21:52",
+ "run_id": "2026-12-16 02:00 JST",
+ "finished_at": "2026-12-16 02:13",
  "status": "partial",
- "searched_count": 4857,
- "new_count": 7,
- "drop_count": 0,
+ "searched_count": 4466,
+ "new_count": 2,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4857,
+  "scanned": 4466,
   "checked": 40,
-  "qualified": 1,
-  "condition": 6,
-  "sold": 10,
-  "unknown": 23
+  "qualified": 2,
+  "condition": 7,
+  "sold": 11,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体",
+   "price": 15200,
+   "reference": 34651,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-15T17:12:54.718113+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m35305920542"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-15T12:51:57.033933+00:00",
+   "detail_checked_at": "2026-12-15T17:13:04.285918+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
