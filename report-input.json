@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-16 22:00 JST",
- "finished_at": "2026-12-16 22:51",
+ "run_id": "2026-12-16 23:00 JST",
+ "finished_at": "2026-12-16 23:19",
  "status": "partial",
- "searched_count": 4847,
+ "searched_count": 4546,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4847,
+  "scanned": 4546,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 4,
   "condition": 5,
-  "sold": 12,
-  "unknown": 20
+  "sold": 10,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T13:51:19.128689+00:00",
+   "detail_checked_at": "2026-12-16T14:19:10.219650+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T13:51:23.256506+00:00",
+   "detail_checked_at": "2026-12-16T14:19:13.268984+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -64,11 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T13:51:34.346087+00:00",
+   "detail_checked_at": "2026-12-16T14:19:24.913473+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m50528724106"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "R*b様 c*p様 Apple AirPods Max",
+   "price": 20000,
+   "reference": 35876.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T14:19:35.500313+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m13163746930"
   }
  ]
 }
