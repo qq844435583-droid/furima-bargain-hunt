@@ -1,4 +1,70 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "cameras",
+   "group": "DJI Osmo Action 5 Pro",
+   "query": "DJI Osmo Action 5 Pro",
+   "title": "【在庫処分】レンズキャップ DJI Osmo Action 4/Action 3/Action 5 pro対応 オズモアクション",
+   "price_jpy": 790,
+   "url": "https://item.fril.jp/e3f5dcffadd8103b89d45d0b452e3c62",
+   "first_seen_at": "2026-12-16T21:08:35.786396+00:00",
+   "listed_at_text": null,
+   "category_path": "カメラ(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T21:18:32.095176+00:00",
+   "price": 790,
+   "group_median_jpy": 3195.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 18,
+   "reasons": [
+    "790 <= 70% of reference median 3195 (n=18, current_run)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max 本体 スペースグレイ　美品",
+   "price_jpy": 30000,
+   "url": "https://jp.mercari.com/item/m83668279809",
+   "first_seen_at": "2026-12-16T21:08:35.786396+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 34651,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T21:16:10.017307+00:00",
+   "price": 30000,
+   "group_median_jpy": 48594.5,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 16,
+   "reasons": [
+    "30000 <= 70% of reference median 48594 (n=16, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
