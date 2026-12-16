@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X4",
+   "query": "Insta360 X4",
+   "title": "AFAITH Invisible Dive Case Insta360 X4",
+   "price_jpy": 9000,
+   "url": "https://jp.mercari.com/item/m40995589467",
+   "first_seen_at": "2026-12-16T05:38:29.271408+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T05:46:32.264329+00:00",
+   "price": 9000,
+   "group_median_jpy": 49769,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "9000 <= 70% of reference median 49769 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
