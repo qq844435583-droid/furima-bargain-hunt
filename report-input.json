@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-17 06:00 JST",
- "finished_at": "2026-12-17 06:50",
+ "run_id": "2026-12-17 07:00 JST",
+ "finished_at": "2026-12-17 07:20",
  "status": "partial",
- "searched_count": 4724,
- "new_count": 0,
+ "searched_count": 4645,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4724,
+  "scanned": 4645,
   "checked": 40,
-  "qualified": 5,
+  "qualified": 6,
   "condition": 4,
-  "sold": 10,
-  "unknown": 21
+  "sold": 12,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ Lightningモデル",
+   "price": 22500,
+   "reference": 48594.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T22:20:18.070848+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m21600952779"
+  },
+  {
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 18490.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T22:20:19.719557+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
+  },
   {
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort Ultra ワイヤレスヘッドホン",
@@ -30,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T21:50:19.463628+00:00",
+   "detail_checked_at": "2026-12-16T22:20:32.643058+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,7 +81,7 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T21:50:27.348054+00:00",
+   "detail_checked_at": "2026-12-16T22:20:40.584181+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -64,7 +98,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T21:50:36.902495+00:00",
+   "detail_checked_at": "2026-12-16T22:20:49.138282+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -81,28 +115,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T21:50:38.489276+00:00",
+   "detail_checked_at": "2026-12-16T22:20:50.847846+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
-  },
-  {
-   "category": "Technics EAH-AZ100",
-   "title": "✨極美品✨Technics EAH-AZ100 ワイヤレスイヤホン 左 ゴールド",
-   "price": 10000,
-   "reference": 18058,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-16T21:50:49.488641+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m45842173429"
   }
  ]
 }

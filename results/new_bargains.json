@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ Lightningモデル",
+   "price_jpy": 22500,
+   "url": "https://jp.mercari.com/item/m21600952779",
+   "first_seen_at": "2026-12-16T22:08:29.059307+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T22:15:57.762678+00:00",
+   "price": 22500,
+   "group_median_jpy": 48594.5,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 16,
+   "reasons": [
+    "22500 <= 70% of reference median 48594 (n=16, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
