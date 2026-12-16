@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "cameras",
+   "group": "Fujifilm X100VI",
+   "query": "FUJIFILM X100VI",
+   "title": "【送料無料】Haoge Cap-X54W メタルレンズキャップ Fujifilm X100VI Fuji X100V カメラ用 シ",
+   "price_jpy": 1510,
+   "url": "https://item.fril.jp/b5a9ba29973615a0117ff8b9e7a39e25",
+   "first_seen_at": "2026-12-16T20:08:36.494445+00:00",
+   "listed_at_text": null,
+   "category_path": "カメラ(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T20:18:50.745889+00:00",
+   "price": 1510,
+   "group_median_jpy": 262800,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 6,
+   "reasons": [
+    "1510 <= 70% of reference median 262800 (n=6, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
