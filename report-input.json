@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-16 12:00 JST",
- "finished_at": "2026-12-16 12:49",
+ "run_id": "2026-12-16 13:00 JST",
+ "finished_at": "2026-12-16 13:18",
  "status": "partial",
- "searched_count": 4704,
+ "searched_count": 4624,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4704,
+  "scanned": 4624,
   "checked": 40,
-  "qualified": 2,
-  "condition": 7,
-  "sold": 13,
-  "unknown": 18
+  "qualified": 3,
+  "condition": 6,
+  "sold": 14,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max 本体",
-   "price": 15300,
-   "reference": 40634.5,
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 18490.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T03:48:58.816514+00:00",
+   "detail_checked_at": "2026-12-16T04:18:31.559047+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m35305920542"
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
   },
   {
    "category": "AirPods Max",
@@ -47,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-16T03:49:11.480334+00:00",
+   "detail_checked_at": "2026-12-16T04:18:46.551470+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
+  },
+  {
+   "category": "WH-1000XM4",
+   "title": "SONY ワイヤレスヘッドホン 本体 WH-1000XM4",
+   "price": 7000,
+   "reference": 13387.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-16T04:18:54.343467+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m15647736664"
   }
  ]
 }
