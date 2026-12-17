@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "cameras",
-   "group": "Ricoh GR IIIx",
-   "query": "RICOH GR IIIx",
-   "title": "【在庫セール】JJC 金属 レンズキャップ Ricoh GR IIIx GR M",
-   "price_jpy": 2060,
-   "url": "https://item.fril.jp/85437ceb7dcd86d6eec28e1d5ba37ad8",
-   "first_seen_at": "2026-12-17T02:08:26.013957+00:00",
-   "listed_at_text": null,
-   "category_path": "カメラ(その他)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "その他",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T02:17:56.969064+00:00",
-   "price": 2060,
-   "group_median_jpy": 3062.5,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 32,
-   "reasons": [
-    "2060 <= 70% of reference median 3062 (n=32, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
