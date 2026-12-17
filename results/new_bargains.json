@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "Apple アップル/AirPods Max 2020 ピンク/MGYM3J/A/H0YDV1QVP3WF/Bランク/70【中古】",
-   "price_jpy": 29900,
-   "url": "https://item.fril.jp/e31e115fa32797a22d1f92f3b1fae74d",
-   "first_seen_at": "2026-12-17T15:08:24.179695+00:00",
-   "listed_at_text": null,
-   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T15:17:18.591889+00:00",
-   "price": 29900,
-   "group_median_jpy": 42785.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 26,
-   "reasons": [
-    "29900 <= 70% of reference median 42785 (n=26, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
