@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-17 12:00 JST",
- "finished_at": "2026-12-17 12:48",
+ "run_id": "2026-12-17 13:00 JST",
+ "finished_at": "2026-12-17 13:20",
  "status": "partial",
- "searched_count": 4578,
- "new_count": 1,
+ "searched_count": 4712,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4578,
+  "scanned": 4712,
   "checked": 40,
-  "qualified": 2,
-  "condition": 5,
-  "sold": 11,
-  "unknown": 22
+  "qualified": 4,
+  "condition": 4,
+  "sold": 13,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "IE300",
+   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
+   "price": 9280,
+   "reference": 17990,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T04:19:39.548758+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
+  },
   {
    "category": "WH-1000XM4",
    "title": "SONY ワイヤレスヘッドホン 本体 WH-1000XM4",
@@ -30,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T03:48:37.883447+00:00",
+   "detail_checked_at": "2026-12-17T04:19:47.184882+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m15647736664"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ Lightning*箱あり*",
+   "price": 21000,
+   "reference": 39832,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T04:19:57.973316+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m21600952779"
   },
   {
    "category": "AirPods Max",
@@ -47,7 +81,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T03:48:44.608639+00:00",
+   "detail_checked_at": "2026-12-17T04:20:01.574738+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",

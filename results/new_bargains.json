@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Max",
-   "query": "AirPods Max",
-   "title": "【Apple】AirPods Max　スペースグレー　ライトニング",
-   "price_jpy": 22000,
-   "url": "https://jp.mercari.com/item/m16724395212",
-   "first_seen_at": "2026-12-17T03:38:33.175718+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T03:45:48.239346+00:00",
-   "price": 22000,
-   "group_median_jpy": 35639.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 14,
-   "reasons": [
-    "22000 <= 70% of reference median 35639 (n=14, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
