@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-17 15:00 JST",
- "finished_at": "2026-12-17 15:50",
+ "run_id": "2026-12-17 16:00 JST",
+ "finished_at": "2026-12-17 16:18",
  "status": "partial",
- "searched_count": 4835,
+ "searched_count": 4339,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4835,
+  "scanned": 4339,
   "checked": 40,
   "qualified": 3,
-  "condition": 5,
+  "condition": 4,
   "sold": 10,
-  "unknown": 22
+  "unknown": 23
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "【Apple】AirPods Max　スペースグレー　ライトニング",
+   "price": 22000,
+   "reference": 46854.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T07:18:00.640237+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m16724395212"
+  },
   {
    "category": "WH-1000XM4",
    "title": "SONY ワイヤレスヘッドホン 本体 WH-1000XM4",
@@ -30,28 +47,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T06:50:07.686861+00:00",
+   "detail_checked_at": "2026-12-17T07:18:08.272580+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m15647736664"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "【Apple】AirPods Max　スペースグレー　ライトニング",
-   "price": 22000,
-   "reference": 41928,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T06:50:18.735228+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m16724395212"
   },
   {
    "category": "AirPods Max",
@@ -64,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T06:50:21.564937+00:00",
+   "detail_checked_at": "2026-12-17T07:18:14.565812+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
