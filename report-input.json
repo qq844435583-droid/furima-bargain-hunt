@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-18 04:00 JST",
- "finished_at": "2026-12-18 04:50",
+ "finished_at": "2026-12-18 04:58",
  "status": "partial",
  "searched_count": 4594,
  "new_count": 0,
@@ -8,10 +8,10 @@
  "strict_stats": {
   "scanned": 4594,
   "checked": 40,
-  "qualified": 1,
-  "condition": 5,
-  "sold": 14,
-  "unknown": 20
+  "qualified": 4,
+  "condition": 8,
+  "sold": 21,
+  "unknown": 7
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max ワイヤレスヘッドホン",
+   "price": 17000,
+   "reference": 40000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T19:57:41.693495+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732387552"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,11 +47,45 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T19:50:07.991468+00:00",
+   "detail_checked_at": "2026-12-17T19:57:54.932771+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max シルバー ワイヤレスヘッドホン",
+   "price": 19999,
+   "reference": 40000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T19:57:59.508294+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z747557786"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price": 21700,
+   "reference": 40000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T19:58:06.356863+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
   }
  ]
 }
