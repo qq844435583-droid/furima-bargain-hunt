@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-18 02:00 JST",
- "finished_at": "2026-12-18 02:49",
+ "run_id": "2026-12-18 03:00 JST",
+ "finished_at": "2026-12-18 03:18",
  "status": "partial",
- "searched_count": 4441,
- "new_count": 0,
+ "searched_count": 4397,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4441,
+  "scanned": 4397,
   "checked": 40,
-  "qualified": 1,
-  "condition": 8,
-  "sold": 10,
+  "qualified": 2,
+  "condition": 6,
+  "sold": 11,
   "unknown": 21
  },
  "platforms": {
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T17:49:25.860537+00:00",
+   "detail_checked_at": "2026-12-17T18:18:24.402312+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体",
+   "price": 25500,
+   "reference": 46826,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T18:18:45.358860+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m76596428776"
   }
  ]
 }
