@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-17 22:00 JST",
- "finished_at": "2026-12-17 22:18",
+ "finished_at": "2026-12-17 22:49",
  "status": "partial",
- "searched_count": 4338,
- "new_count": 0,
+ "searched_count": 4690,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4338,
+  "scanned": 4690,
   "checked": 40,
-  "qualified": 3,
-  "condition": 5,
-  "sold": 10,
-  "unknown": 22
+  "qualified": 1,
+  "condition": 6,
+  "sold": 13,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,45 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T13:17:53.260215+00:00",
+   "detail_checked_at": "2026-12-17T13:49:09.477222+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
-  },
-  {
-   "category": "Technics EAH-AZ100",
-   "title": "✨極美品✨Technics EAH-AZ100 ワイヤレスイヤホン 左 ゴールド",
-   "price": 10000,
-   "reference": 18595.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T13:18:05.001599+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m45842173429"
-  },
-  {
-   "category": "Technics EAH-AZ100",
-   "title": "✨極美品✨Technics EAH-AZ100 ワイヤレスイヤホン 右 ゴールド",
-   "price": 10000,
-   "reference": 18595.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T13:18:11.806619+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m83056233195"
   }
  ]
 }

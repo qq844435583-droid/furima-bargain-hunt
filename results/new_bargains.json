@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "Switch 2",
+   "query": "Nintendo Switch 2 本体",
+   "title": "Switch2 64コントローラ　Nintendo",
+   "price_jpy": 8000,
+   "url": "https://item.fril.jp/558234d87e3b820ef25ef9318e4bc4f5",
+   "first_seen_at": "2026-12-17T13:38:30.435830+00:00",
+   "listed_at_text": null,
+   "category_path": "ゲームソフト/ゲーム機本体(家庭用ゲーム機本体)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "家庭用ゲーム機本体",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T13:48:15.030268+00:00",
+   "price": 8000,
+   "group_median_jpy": 25999.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "8000 <= 70% of reference median 25999 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
