@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 4090",
+   "query": "RTX 4090 グラフィックボード",
+   "title": "Xiatiaosann 12VHPWR 600W 変換ケーブル RTX4090",
+   "price_jpy": 1340,
+   "url": "https://jp.mercari.com/item/m43460488672",
+   "first_seen_at": "2026-12-17T16:38:34.297492+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-17T16:47:33.298757+00:00",
+   "price": 1340,
+   "group_median_jpy": 73344,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 6,
+   "reasons": [
+    "1340 <= 70% of reference median 73344 (n=6, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }

@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-18 01:00 JST",
- "finished_at": "2026-12-18 01:17",
+ "finished_at": "2026-12-18 01:50",
  "status": "partial",
- "searched_count": 4613,
- "new_count": 0,
+ "searched_count": 5137,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4613,
+  "scanned": 5137,
   "checked": 40,
-  "qualified": 2,
-  "condition": 6,
-  "sold": 12,
-  "unknown": 20
+  "qualified": 1,
+  "condition": 5,
+  "sold": 15,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-17T16:17:42.470662+00:00",
+   "detail_checked_at": "2026-12-17T16:49:50.775235+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
-  },
-  {
-   "category": "IE300",
-   "title": "【超希少-最高仕様】16コア IE300 600 900/4.4mmバランス",
-   "price": 9280,
-   "reference": 17990,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-17T16:17:45.194073+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/d5c0539ad21778e7ae6b95f936d71361"
   }
  ]
 }
