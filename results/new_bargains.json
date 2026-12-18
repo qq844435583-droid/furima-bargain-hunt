@@ -1,4 +1,38 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X4",
+   "query": "Insta360 X4",
+   "title": "美品　万能フレーム　Insta360 X4 Air Utility Frame",
+   "price_jpy": 6800,
+   "url": "https://jp.mercari.com/item/m19896347830",
+   "first_seen_at": "2026-12-18T02:38:51.551937+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 9225,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-18T02:46:35.711272+00:00",
+   "price": 6800,
+   "group_median_jpy": 42960.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "6800 <= 70% of reference median 42960 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
