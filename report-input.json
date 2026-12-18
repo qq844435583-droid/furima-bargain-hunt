@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-18 09:00 JST",
- "finished_at": "2026-12-18 09:18",
+ "finished_at": "2026-12-18 09:50",
  "status": "partial",
- "searched_count": 4288,
+ "searched_count": 4915,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4288,
+  "scanned": 4915,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 3,
   "condition": 5,
   "sold": 10,
-  "unknown": 24
+  "unknown": 22
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,11 +30,45 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-18T00:18:23.880815+00:00",
+   "detail_checked_at": "2026-12-18T00:50:18.127222+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/2349e1f968d85208bcf2043e492897a2"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体 スペースグレイ",
+   "price": 21400,
+   "reference": 40673.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-18T00:50:29.819159+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m48566519228"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max シルバー本体箱付き発送",
+   "price": 22000,
+   "reference": 40673.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-18T00:50:39.889737+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m63541690851"
   }
  ]
 }
