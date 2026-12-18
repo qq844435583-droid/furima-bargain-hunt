@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "Nintendo Switch",
+   "query": "HAC-001 本体",
+   "title": "ElecGear 交換用スライドレール, Switch本体HAC-001とJoy",
+   "price_jpy": 2554,
+   "url": "https://item.fril.jp/01580cccf7d5b8dbad6768db98938dc2",
+   "first_seen_at": "2026-12-18T11:38:35.197549+00:00",
+   "listed_at_text": null,
+   "category_path": "ゲームソフト/ゲーム機本体(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-18T11:46:59.414844+00:00",
+   "price": 2554,
+   "group_median_jpy": 19990.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 68,
+   "reasons": [
+    "2554 <= 70% of reference median 19990 (n=68, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
