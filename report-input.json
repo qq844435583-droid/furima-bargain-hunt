@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-18 16:00 JST",
- "finished_at": "2026-12-18 16:19",
+ "finished_at": "2026-12-18 16:50",
  "status": "partial",
- "searched_count": 4298,
- "new_count": 0,
+ "searched_count": 4676,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4298,
+  "scanned": 4676,
   "checked": 40,
-  "qualified": 2,
-  "condition": 9,
-  "sold": 10,
-  "unknown": 19
+  "qualified": 1,
+  "condition": 8,
+  "sold": 13,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-18T07:19:18.341453+00:00",
+   "detail_checked_at": "2026-12-18T07:49:52.795234+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple/アップル AirPods Max スペースグレー　A2096 付属品",
-   "price": 20800,
-   "reference": 36557.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-18T07:19:45.716109+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m75970384795"
   }
  ]
 }
