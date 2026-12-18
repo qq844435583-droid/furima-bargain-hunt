@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-19 01:00 JST",
- "finished_at": "2026-12-19 01:53",
+ "run_id": "2026-12-19 02:00 JST",
+ "finished_at": "2026-12-19 02:20",
  "status": "partial",
- "searched_count": 5248,
- "new_count": 1,
+ "searched_count": 4471,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5248,
+  "scanned": 4471,
   "checked": 40,
-  "qualified": 3,
-  "condition": 8,
-  "sold": 13,
-  "unknown": 16
+  "qualified": 2,
+  "condition": 9,
+  "sold": 10,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "RTX 4090",
-   "title": "Bykski Zotac Gaming RTX 4090 ウォーターブロック",
-   "price": 25000,
-   "reference": 71025,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-18T16:52:53.722984+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m11950612324"
-  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -47,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-18T16:53:04.045215+00:00",
+   "detail_checked_at": "2026-12-18T17:19:21.505891+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -64,7 +47,7 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-18T16:53:20.700661+00:00",
+   "detail_checked_at": "2026-12-18T17:19:37.169351+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
