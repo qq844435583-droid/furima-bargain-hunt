@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "pc_parts",
-   "group": "RTX 5070",
-   "query": "RTX 5070",
-   "title": "ASUS PRIME GeForce RTX 5070 12GB 中古",
-   "price_jpy": 149800,
-   "url": "https://jp.mercari.com/item/m95371944203",
-   "first_seen_at": "2026-12-18T07:38:35.408609+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-18T07:47:25.408763+00:00",
-   "price": 149800,
-   "group_median_jpy": 265130.0,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "A",
-   "group_count": 2,
-   "reasons": [
-    "149800 <= 70% of reference median 265130 (n=2, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
