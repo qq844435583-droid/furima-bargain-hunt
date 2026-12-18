@@ -1,38 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "BOSE Bluetoothヘッドホン QUIETCOMFORT ULTRA BLACK",
-   "price_jpy": 17777,
-   "url": "https://item.fril.jp/a23b8e3cd408ac9c86c128fda280103f",
-   "first_seen_at": "2026-12-18T09:08:34.304014+00:00",
-   "listed_at_text": null,
-   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
-   "price_drop_from": 19999,
-   "available": true,
-   "condition": "未使用に近い",
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-18T09:17:18.730541+00:00",
-   "price": 17777,
-   "group_median_jpy": 27635.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 22,
-   "reasons": [
-    "17777 <= 70% of reference median 27635 (n=22, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
