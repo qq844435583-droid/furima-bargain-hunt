@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070",
+   "query": "RTX 5070",
+   "title": "動作品 GeForce RTX 5070 Infinity 3 12GB",
+   "price_jpy": 139980,
+   "url": "https://jp.mercari.com/item/m70000054291",
+   "first_seen_at": "2026-12-18T16:38:37.901218+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-18T16:49:23.800393+00:00",
+   "price": 139980,
+   "group_median_jpy": 246754.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "A",
+   "group_count": 4,
+   "reasons": [
+    "139980 <= 70% of reference median 246754 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
