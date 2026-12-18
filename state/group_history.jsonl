@@ -14099,3 +14099,35 @@
 {"ts": "2026-12-18T08:18:07.689554+00:00", "site": "rakuma", "group": "Xbox Series S", "median": 15370, "n": 39}
 {"ts": "2026-12-18T08:18:07.689554+00:00", "site": "rakuma", "group": "iPad", "median": 78000, "n": 3}
 {"ts": "2026-12-18T08:18:07.689554+00:00", "site": "rakuma", "group": "iPhone 17", "median": 178540.0, "n": 26}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "AirPods Max", "median": 38124.5, "n": 18}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Bose 700", "median": 14185, "n": 9}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Bose QC Ultra", "median": 29559.0, "n": 10}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Bose QC45", "median": 10340.0, "n": 16}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Insta360 X4", "median": 38625.5, "n": 10}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "MOMENTUM 4", "median": 23919.0, "n": 14}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Mac Studio M1 Max", "median": 221488.0, "n": 4}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "MacBook Pro M1 Max 32GB", "median": 240237.0, "n": 14}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "MacBook Pro M1 Max 64GB", "median": 312622.5, "n": 8}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "MacBook Pro M1 Pro 32GB", "median": 171299.5, "n": 4}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Osmo Pocket 3", "median": 55881.0, "n": 6}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "RTX 4060 Ti 16GB", "median": 125341, "n": 5}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Technics EAH-A800", "median": 36348, "n": 1}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Technics EAH-AZ100", "median": 20890, "n": 7}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Technics EAH-AZ80", "median": 14101, "n": 7}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "WH-1000XM4", "median": 14623.0, "n": 10}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "WH-1000XM5", "median": 24024, "n": 17}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "WH-1000XM6", "median": 48048, "n": 11}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "Xbox Series S", "median": 46481, "n": 1}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "iPad", "median": 63715.0, "n": 2}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "mercari", "group": "iPhone 17", "median": 172343.5, "n": 2}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "AirPods", "median": 16100, "n": 7}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "AirPods Max", "median": 40000, "n": 79}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "AirPods Pro", "median": 7650.0, "n": 48}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "Bose 700", "median": 11050.0, "n": 40}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "Bose QC Ultra", "median": 29990.0, "n": 36}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "Bose QC45", "median": 10700.0, "n": 64}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "MOMENTUM 4", "median": 17750.0, "n": 94}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "Technics EAH-A800", "median": 39800, "n": 1}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "WH-1000XM4", "median": 13500, "n": 99}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "WH-1000XM5", "median": 22800, "n": 65}
+{"ts": "2026-12-18T08:46:00.127448+00:00", "site": "paypay_furima", "group": "WH-1000XM6", "median": 37000, "n": 81}
