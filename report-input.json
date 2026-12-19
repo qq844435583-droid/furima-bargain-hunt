@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-19 09:00 JST",
- "finished_at": "2026-12-19 09:19",
+ "finished_at": "2026-12-19 09:29",
  "status": "partial",
  "searched_count": 4297,
  "new_count": 0,
@@ -8,10 +8,10 @@
  "strict_stats": {
   "scanned": 4297,
   "checked": 40,
-  "qualified": 1,
-  "condition": 9,
-  "sold": 11,
-  "unknown": 19
+  "qualified": 6,
+  "condition": 14,
+  "sold": 17,
+  "unknown": 3
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max ワイヤレスヘッドホン",
+   "price": 17000,
+   "reference": 39999.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T00:28:47.904976+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732387552"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,11 +47,79 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T00:19:12.219861+00:00",
+   "detail_checked_at": "2026-12-19T00:28:59.563574+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
+   "price": 21600,
+   "reference": 39999.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T00:29:21.747537+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z750679650"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price": 21700,
+   "reference": 39999.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T00:29:24.354537+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
+  },
+  {
+   "category": "Bose QC Ultra",
+   "title": "ボーズ QuietComfort ULTRA ワイヤレスヘッドホン（第1世代）",
+   "price": 18500,
+   "reference": 32000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T00:29:42.837708+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z741768844"
+  },
+  {
+   "category": "Bose QC Ultra",
+   "title": "【使用品】BOSE NCヘッドホンQuietComfort Ultra Headphones LUN ※箱無し・値下げ不可",
+   "price": 18800,
+   "reference": 32000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T00:29:47.783134+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z471377452"
   }
  ]
 }
