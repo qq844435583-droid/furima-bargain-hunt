@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-20 05:00 JST",
- "finished_at": "2026-12-20 05:49",
+ "run_id": "2026-12-20 06:00 JST",
+ "finished_at": "2026-12-20 06:20",
  "status": "partial",
- "searched_count": 4276,
- "new_count": 0,
+ "searched_count": 4566,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4276,
+  "scanned": 4566,
   "checked": 40,
-  "qualified": 1,
-  "condition": 8,
-  "sold": 11,
+  "qualified": 4,
+  "condition": 7,
+  "sold": 9,
   "unknown": 20
  },
  "platforms": {
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【在庫処分】CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1360,
+   "reference": 3195.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T21:19:55.898939+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/d246eda576e083523ae619b4c0899106"
+  },
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【在庫処分】CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1360,
+   "reference": 3195.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T21:19:56.721613+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/f87674a3be996065eb405953aef51be1"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,11 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T20:48:42.812282+00:00",
+   "detail_checked_at": "2026-12-19T21:20:01.178503+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
+  },
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【送料無料】 CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1450,
+   "reference": 3195.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T21:20:10.960243+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/9e0b9404b908a2a950899d1a27ffc510"
   }
  ]
 }
