@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-19 14:00 JST",
- "finished_at": "2026-12-19 14:20",
+ "finished_at": "2026-12-19 14:50",
  "status": "partial",
- "searched_count": 4382,
- "new_count": 0,
+ "searched_count": 4319,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4382,
+  "scanned": 4319,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 2,
   "condition": 9,
   "sold": 9,
-  "unknown": 21
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T05:19:19.847260+00:00",
+   "detail_checked_at": "2026-12-19T05:49:24.924544+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ 第一世代*箱あり美品",
+   "price": 22000,
+   "reference": 39829,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T05:49:51.229185+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m71124336463"
   }
  ]
 }
