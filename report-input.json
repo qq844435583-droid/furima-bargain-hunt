@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-19 22:00 JST",
- "finished_at": "2026-12-19 22:20",
+ "finished_at": "2026-12-19 22:47",
  "status": "partial",
- "searched_count": 4467,
- "new_count": 0,
+ "searched_count": 4690,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4467,
+  "scanned": 4690,
   "checked": 40,
-  "qualified": 2,
-  "condition": 8,
-  "sold": 10,
-  "unknown": 20
+  "qualified": 1,
+  "condition": 9,
+  "sold": 15,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T13:19:41.823718+00:00",
+   "detail_checked_at": "2026-12-19T13:46:59.815638+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
-  },
-  {
-   "category": "MacBook Pro M1 Max 32GB",
-   "title": "MacBook Pro 16インチ 2021 M1 Max 32GB 512GB",
-   "price": 129000,
-   "reference": 234781,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-19T13:20:19.694936+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m35021202954"
   }
  ]
 }
