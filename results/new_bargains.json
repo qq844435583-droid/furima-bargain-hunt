@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "WH-1000XM4",
+   "query": "WH-1000XM4",
+   "title": "SONY WH-1000XM4本体",
+   "price_jpy": 10899,
+   "url": "https://jp.mercari.com/item/m44135532449",
+   "first_seen_at": "2026-12-19T08:38:32.304792+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T08:46:45.959304+00:00",
+   "price": 10899,
+   "group_median_jpy": 16875,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 9,
+   "reasons": [
+    "10899 <= 70% of reference median 16875 (n=9, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
