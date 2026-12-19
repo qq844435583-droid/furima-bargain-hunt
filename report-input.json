@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-19 16:00 JST",
- "finished_at": "2026-12-19 16:50",
+ "run_id": "2026-12-19 17:00 JST",
+ "finished_at": "2026-12-19 17:20",
  "status": "partial",
- "searched_count": 4639,
- "new_count": 1,
+ "searched_count": 4593,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4639,
+  "scanned": 4593,
   "checked": 40,
   "qualified": 2,
   "condition": 7,
-  "sold": 13,
-  "unknown": 18
+  "sold": 11,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "RTX 4090",
-   "title": "Bykski Zotac Gaming RTX 4090 ウォーターブロック",
-   "price": 25000,
-   "reference": 71272,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-19T07:49:33.472263+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m11950612324"
-  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -47,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T07:49:39.931377+00:00",
+   "detail_checked_at": "2026-12-19T08:19:23.360051+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体 シルバー",
+   "price": 22800,
+   "reference": 40772.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T08:19:56.411637+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m36926181080"
   }
  ]
 }

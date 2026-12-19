@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "pc_parts",
-   "group": "RTX 5070",
-   "query": "RTX 5070",
-   "title": "Palit GeForce RTX 5070 GAMING PRO 本体",
-   "price_jpy": 138000,
-   "url": "https://jp.mercari.com/item/m54295845986",
-   "first_seen_at": "2026-12-19T07:38:35.777536+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "未使用に近い",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-19T07:46:56.234289+00:00",
-   "price": 138000,
-   "group_median_jpy": 238879.5,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "A",
-   "group_count": 4,
-   "reasons": [
-    "138000 <= 70% of reference median 238879 (n=4, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
