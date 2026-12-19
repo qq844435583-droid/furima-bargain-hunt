@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-19 23:00 JST",
- "finished_at": "2026-12-19 23:50",
+ "run_id": "2026-12-20 00:00 JST",
+ "finished_at": "2026-12-20 00:21",
  "status": "partial",
- "searched_count": 4287,
- "new_count": 3,
+ "searched_count": 4694,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4287,
+  "scanned": 4694,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 4,
   "condition": 10,
-  "sold": 10,
-  "unknown": 18
+  "sold": 9,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【在庫処分】CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1360,
+   "reference": 3195.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T15:20:39.365251+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/d246eda576e083523ae619b4c0899106"
+  },
+  {
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【在庫処分】CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1360,
+   "reference": 3195.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T15:20:40.483007+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/f87674a3be996065eb405953aef51be1"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,28 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T14:49:22.133776+00:00",
+   "detail_checked_at": "2026-12-19T15:20:46.540910+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
   },
   {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max 第1世代",
-   "price": 22898,
-   "reference": 42868.5,
+   "category": "DJI Osmo Action 5 Pro",
+   "title": "【送料無料】 CYNOVA 黒のDJI ACTION 5 Pro 用ミニカメラバッグ",
+   "price": 1450,
+   "reference": 3195.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T14:49:56.009080+00:00",
-   "device_confirmed": true,
+   "detail_checked_at": "2026-12-19T15:20:48.980524+00:00",
+   "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m57117855156"
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/9e0b9404b908a2a950899d1a27ffc510"
   }
  ]
 }
