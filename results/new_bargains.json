@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070 Ti",
+   "query": "RTX 5070 Ti",
+   "title": "MSI GeForce RTX 5070 Ti 16G 本体",
+   "price_jpy": 150000,
+   "url": "https://jp.mercari.com/item/m48534869039",
+   "first_seen_at": "2026-12-19T16:38:27.569293+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T16:49:07.539232+00:00",
+   "price": 150000,
+   "group_median_jpy": 256269.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 8,
+   "reasons": [
+    "150000 <= 70% of reference median 256269 (n=8, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
