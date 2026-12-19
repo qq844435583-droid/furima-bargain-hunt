@@ -1,6 +1,6 @@
 {
- "run_id": "2026-12-19 15:00 JST",
- "finished_at": "2026-12-19 15:51",
+ "run_id": "2026-12-19 16:00 JST",
+ "finished_at": "2026-12-19 16:01",
  "status": "partial",
  "searched_count": 4833,
  "new_count": 0,
@@ -8,10 +8,10 @@
  "strict_stats": {
   "scanned": 4833,
   "checked": 40,
-  "qualified": 3,
-  "condition": 6,
-  "sold": 9,
-  "unknown": 22
+  "qualified": 5,
+  "condition": 9,
+  "sold": 13,
+  "unknown": 13
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max ワイヤレスヘッドホン",
+   "price": 17000,
+   "reference": 40000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T07:00:29.910397+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z732387552"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple純正品 AirPods Max ミッドナイト",
@@ -30,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T06:50:23.834979+00:00",
+   "detail_checked_at": "2026-12-19T07:00:39.297126+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
+  },
+  {
+   "category": "AirPods Pro",
+   "title": "Apple AirPods Pro 本体 第一世代 A2190",
+   "price": 5000,
+   "reference": 10000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T07:00:45.178298+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z745949422"
   },
   {
    "category": "AirPods Max",
@@ -47,7 +81,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T06:50:44.440301+00:00",
+   "detail_checked_at": "2026-12-19T07:01:05.267128+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -64,7 +98,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T06:51:05.738532+00:00",
+   "detail_checked_at": "2026-12-19T07:01:24.229451+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
