@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "laptops",
-   "group": "MacBook Pro M1 Max 32GB",
-   "query": "MacBook Pro M1 Max 32GB",
-   "title": "MacBook Pro 16インチ 2021 M1 Max 32GB 512GB",
-   "price_jpy": 129000,
-   "url": "https://jp.mercari.com/item/m35021202954",
-   "first_seen_at": "2026-12-19T12:38:25.180704+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-19T12:47:31.467357+00:00",
-   "price": 129000,
-   "group_median_jpy": 234781,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 15,
-   "reasons": [
-    "129000 <= 70% of reference median 234781 (n=15, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }

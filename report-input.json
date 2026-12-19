@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-19 21:00 JST",
- "finished_at": "2026-12-19 21:51",
+ "run_id": "2026-12-19 22:00 JST",
+ "finished_at": "2026-12-19 22:20",
  "status": "partial",
- "searched_count": 4851,
- "new_count": 1,
+ "searched_count": 4467,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4851,
+  "scanned": 4467,
   "checked": 40,
   "qualified": 2,
-  "condition": 9,
+  "condition": 8,
   "sold": 10,
-  "unknown": 19
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T12:50:26.108373+00:00",
+   "detail_checked_at": "2026-12-19T13:19:41.823718+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-19T12:51:02.211435+00:00",
+   "detail_checked_at": "2026-12-19T13:20:19.694936+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "スマホ・タブレット・パソコン",
