@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070",
+   "query": "RTX 5070",
+   "title": "【未開封品】 ASUS ビデオカード DUAL GeForce RTX 5070",
+   "price_jpy": 129000,
+   "url": "https://jp.mercari.com/item/m95855532360",
+   "first_seen_at": "2026-12-19T04:38:28.657988+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-19T04:48:36.795103+00:00",
+   "price": 129000,
+   "group_median_jpy": 238879.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "A",
+   "group_count": 4,
+   "reasons": [
+    "129000 <= 70% of reference median 238879 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
