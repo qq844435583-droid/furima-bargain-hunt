@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "cameras",
-   "group": "Insta360 X3",
-   "query": "Insta360 X3",
-   "title": "【新着商品】Kiowon insta360 x3用 粘着式レンズガード Lens Guards for insta360 x3 レ",
-   "price_jpy": 1740,
-   "url": "https://item.fril.jp/737898c52ef561b6fb19e4765de8123a",
-   "first_seen_at": "2026-12-20T17:08:39.559279+00:00",
-   "listed_at_text": null,
-   "category_path": "カメラ(その他)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "その他",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-20T17:18:36.714497+00:00",
-   "price": 1740,
-   "group_median_jpy": 4587,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 17,
-   "reasons": [
-    "1740 <= 70% of reference median 4587 (n=17, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
