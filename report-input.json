@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-20 20:00 JST",
- "finished_at": "2026-12-20 20:49",
+ "run_id": "2026-12-20 21:00 JST",
+ "finished_at": "2026-12-20 21:20",
  "status": "partial",
- "searched_count": 4361,
- "new_count": 0,
+ "searched_count": 4338,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4361,
+  "scanned": 4338,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 2,
   "condition": 12,
-  "sold": 9,
+  "sold": 10,
   "unknown": 16
  },
  "platforms": {
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-20T11:48:58.264193+00:00",
+   "detail_checked_at": "2026-12-20T12:20:01.602284+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -47,28 +47,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-20T11:49:16.400885+00:00",
+   "detail_checked_at": "2026-12-20T12:20:34.696999+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
-  },
-  {
-   "category": "HD650",
-   "title": "SENNHEISER ゼンハイザー HD650",
-   "price": 49800,
-   "reference": 84690,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "未使用に近い",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-20T11:49:41.121450+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/a54f5fb61447bce1ed19d7ab0a5463fc"
   }
  ]
 }
