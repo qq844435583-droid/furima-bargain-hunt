@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-21 04:00 JST",
- "finished_at": "2026-12-21 04:52",
+ "run_id": "2026-12-21 05:00 JST",
+ "finished_at": "2026-12-21 05:15",
  "status": "partial",
- "searched_count": 4684,
+ "searched_count": 4489,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4684,
+  "scanned": 4489,
   "checked": 40,
   "qualified": 4,
-  "condition": 9,
-  "sold": 12,
-  "unknown": 15
+  "condition": 10,
+  "sold": 8,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-20T19:51:00.830316+00:00",
+   "detail_checked_at": "2026-12-20T20:14:11.464727+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/c89f9bfa340ed1129d1ffa93114ed2be"
-  },
-  {
-   "category": "RTX 4090",
-   "title": "Bykski Zotac Gaming RTX 4090 ウォーターブロック",
-   "price": 20000,
-   "reference": 46046.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-20T19:51:17.617804+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m11950612324"
   },
   {
    "category": "AirPods Max",
@@ -64,7 +47,7 @@
    "available": true,
    "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-20T19:51:38.467563+00:00",
+   "detail_checked_at": "2026-12-20T20:14:38.206134+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -81,11 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-20T19:51:42.517015+00:00",
+   "detail_checked_at": "2026-12-20T20:14:42.266771+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5900,
+   "reference": 10465.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-20T20:15:23.864943+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
