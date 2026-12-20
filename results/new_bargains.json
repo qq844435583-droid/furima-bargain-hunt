@@ -1,4 +1,69 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "Bose QuietComfort Ultra Headphones付属品",
+   "price_jpy": 3500,
+   "url": "https://jp.mercari.com/item/m86071145280",
+   "first_seen_at": "2026-12-20T10:08:35.322922+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-20T10:17:05.724470+00:00",
+   "price": 3500,
+   "group_median_jpy": 28064.25,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 4,
+   "reasons": [
+    "3500 <= 70% of reference median 28064 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "【右のみ】Apple AirPods Pro ワイヤレス充電ケース付き 本体",
+   "price_jpy": 3980,
+   "url": "https://jp.mercari.com/item/m30919574265",
+   "first_seen_at": "2026-12-20T10:08:35.322922+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-20T10:16:51.621734+00:00",
+   "price": 3980,
+   "group_median_jpy": 17234.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 2,
+   "reasons": [
+    "3980 <= 70% of reference median 17234 (n=2, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
