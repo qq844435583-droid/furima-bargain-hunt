@@ -1,38 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "peripherals",
-   "group": "REALFORCE R3",
-   "query": "REALFORCE R3",
-   "title": "REALFORCE R3 キーボード R3UC11 静音モデル",
-   "price_jpy": 12000,
-   "url": "https://jp.mercari.com/item/m58451435770",
-   "first_seen_at": "2026-12-20T04:38:29.116692+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "price_drop_from": 14674,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-20T04:47:57.823413+00:00",
-   "price": 12000,
-   "group_median_jpy": 20849.75,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "A",
-   "group_count": 7,
-   "reasons": [
-    "12000 <= 70% of reference median 20849 (n=7, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
