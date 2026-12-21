@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X4",
+   "query": "Insta360 X4",
+   "title": "Insta360 X4 Air 純正 レンズキャップ CINSBBMK",
+   "price_jpy": 900,
+   "url": "https://jp.mercari.com/item/m47154416858",
+   "first_seen_at": "2026-12-21T14:38:31.129870+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-21T14:46:34.343463+00:00",
+   "price": 900,
+   "group_median_jpy": 41999.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "900 <= 70% of reference median 41999 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
