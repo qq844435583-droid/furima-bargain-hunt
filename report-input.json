@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-21 19:00 JST",
- "finished_at": "2026-12-21 19:53",
+ "run_id": "2026-12-21 20:00 JST",
+ "finished_at": "2026-12-21 20:21",
  "status": "partial",
- "searched_count": 5162,
+ "searched_count": 4519,
  "new_count": 1,
- "drop_count": 1,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 5162,
+  "scanned": 4519,
   "checked": 40,
-  "qualified": 1,
-  "condition": 12,
-  "sold": 13,
-  "unknown": 14
+  "qualified": 2,
+  "condition": 11,
+  "sold": 9,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T10:52:45.712642+00:00",
+   "detail_checked_at": "2026-12-21T11:20:22.518853+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "Insta360 X3",
+   "title": "【新品・送料無料】軽量中空彫刻デザイン: 両側に中空彫刻を採用した insta360 X3 用ケージは、右側に 1/4",
+   "price": 3578,
+   "reference": 6000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-21T11:21:01.860073+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/39d343db516b1a660489199f3dab73fa"
   }
  ]
 }
