@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-22 07:00 JST",
- "finished_at": "2026-12-22 07:51",
+ "run_id": "2026-12-22 08:00 JST",
+ "finished_at": "2026-12-22 08:19",
  "status": "partial",
- "searched_count": 5087,
- "new_count": 0,
+ "searched_count": 4389,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5087,
+  "scanned": 4389,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 4,
   "condition": 9,
-  "sold": 12,
-  "unknown": 16
+  "sold": 8,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T22:50:35.692674+00:00",
+   "detail_checked_at": "2026-12-21T23:19:15.186615+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T22:50:45.254612+00:00",
+   "detail_checked_at": "2026-12-21T23:19:22.016556+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -64,11 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T22:50:57.887146+00:00",
+   "detail_checked_at": "2026-12-21T23:19:38.808480+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 6000,
+   "reference": 10473.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-21T23:19:57.497669+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
