@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-21 13:00 JST",
- "finished_at": "2026-12-21 13:19",
+ "finished_at": "2026-12-21 13:51",
  "status": "partial",
- "searched_count": 4611,
- "new_count": 0,
+ "searched_count": 5193,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4611,
+  "scanned": 5193,
   "checked": 40,
-  "qualified": 4,
-  "condition": 8,
-  "sold": 12,
-  "unknown": 16
+  "qualified": 3,
+  "condition": 9,
+  "sold": 15,
+  "unknown": 13
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T04:19:10.051603+00:00",
+   "detail_checked_at": "2026-12-21T04:51:09.626792+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T04:19:18.592583+00:00",
+   "detail_checked_at": "2026-12-21T04:51:19.516851+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -64,28 +64,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-21T04:19:32.259704+00:00",
+   "detail_checked_at": "2026-12-21T04:51:34.237903+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple アップル/AirPods Max 2020 ピンク/MGYM3J/A/H0YDV1QVP3WF/Bランク/70【中古】",
-   "price": 29900,
-   "reference": 48980,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-21T04:19:51.512038+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/e31e115fa32797a22d1f92f3b1fae74d"
   }
  ]
 }
