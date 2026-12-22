@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "cameras",
-   "group": "Insta360 X4",
-   "query": "Insta360 X4",
-   "title": "【新着商品】The Insta360 X4 Pocket Guide: The",
-   "price_jpy": 2532,
-   "url": "https://item.fril.jp/a3a17599c340959f4c0b70adc558d7f9",
-   "first_seen_at": "2026-12-22T05:38:33.078046+00:00",
-   "listed_at_text": null,
-   "category_path": "カメラ(フィルムカメラ)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "フィルムカメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T05:49:03.638447+00:00",
-   "price": 2532,
-   "group_median_jpy": 38570,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 29,
-   "reasons": [
-    "2532 <= 70% of reference median 38570 (n=29, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
