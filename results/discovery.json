@@ -1,6 +1,70 @@
 {
- "run_at": "2026-12-21T00:19:14.286090+00:00",
+ "run_at": "2026-12-22T00:17:58.699768+00:00",
  "candidates": [
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "格安快適ゲーミングPC Ryzen RX5700XT メモリ16G SSD490",
+   "price_jpy": 77200,
+   "url": "https://item.fril.jp/4b8995cecac7ee46c96fee727a88bc73",
+   "keyword": true
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "小型ゲーミングPC ASUS VivoPC X i5 / GTX1060",
+   "price_jpy": 31500,
+   "url": "https://item.fril.jp/9bd48250feb101775e831d918c2a2353",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "国内正規品 正常動作品 マイクロソフト Xbox ワイヤレスアダプター for Windows10 11 Microsoft",
+   "price_jpy": 3700,
+   "url": "https://item.fril.jp/2a6a7aa7766db905daef7ad641a61c83",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "【在庫セール】 Club3D USB Type C to DisplayPort 2.1 DP54 8K 120Hz 2m 双方向",
+   "price_jpy": 6600,
+   "url": "https://item.fril.jp/1e7a8538fc978039f2817e6b4b061fa3",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "ゲーミングPC（訳アリ）",
+   "price_jpy": 200000,
+   "url": "https://item.fril.jp/5d6512faa43b0bb826070796df1f94ef",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "ASUS ROG Zephyrus G14 GA402RJ Ryzen9 RX6700S 16GB 1TB US配列",
+   "price_jpy": 119800,
+   "url": "https://item.fril.jp/11a7ad16f95f005661b5684a499493f6",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "【数量限定】 TOPLAND 電源タップ 延長コード ゲーミング PC AC6個口 USB2ポート 2.4A LED 2m ブラッ",
+   "price_jpy": 3600,
+   "url": "https://item.fril.jp/fd2d4c9d0a584c2a131f5ac49582895a",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ゲーミングPC",
+   "title": "AcerゲーミングPC i7-11800H RTX3060 SSD 512GB",
+   "price_jpy": 115000,
+   "url": "https://item.fril.jp/2c96dd299746d9d6f09e65c5afb6cb5f",
+   "keyword": false
+  },
   {
    "site": "rakuma",
    "query": "ゲーミングPC",
@@ -44,14 +108,6 @@
   {
    "site": "rakuma",
    "query": "ゲーミングPC",
-   "title": "国内正規品 正常動作品 マイクロソフト Xbox ワイヤレスアダプター for Windows10 11 Microsoft",
-   "price_jpy": 3800,
-   "url": "https://item.fril.jp/2a6a7aa7766db905daef7ad641a61c83",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
    "title": "Lianli ゲーミングPC",
    "price_jpy": 125000,
    "url": "https://item.fril.jp/04ea0db68a16f22d7f584fbc0e1d61db",
@@ -84,17 +140,17 @@
   {
    "site": "rakuma",
    "query": "ゲーミングPC",
-   "title": "mamama様ゲーミングpc",
-   "price_jpy": 82000,
-   "url": "https://item.fril.jp/b107ae9bc296432eb50e4d3520109daa",
+   "title": "Ryzen 7 5700X × RTX 5060 Ti ゲーミングPC 整備済",
+   "price_jpy": 201000,
+   "url": "https://item.fril.jp/3574e73a1119384951ad30196f0a1b9b",
    "keyword": false
   },
   {
    "site": "rakuma",
    "query": "ゲーミングPC",
-   "title": "Mouse G-Tune Ryzen 9 5900HX Geforce搭載 美品",
-   "price_jpy": 99800,
-   "url": "https://item.fril.jp/468509f73290ef9fbf754e21b72f7fd2",
+   "title": "mamama様ゲーミングpc",
+   "price_jpy": 82000,
+   "url": "https://item.fril.jp/b107ae9bc296432eb50e4d3520109daa",
    "keyword": false
   },
   {
@@ -116,8 +172,8 @@
   {
    "site": "rakuma",
    "query": "ゲーミングPC",
-   "title": "i7 9700K 16GB RTX 2070 SUPER 8GB SSD 512GB ゲーミング PC",
-   "price_jpy": 55000,
+   "title": "i7 9700K 16GB RTX 2070 SUPER 8GB SSD 512GB HDD 1000GB ゲーミング PC",
+   "price_jpy": 56000,
    "url": "https://item.fril.jp/9e5d0ff7cca9821834459a75646e8da0",
    "keyword": false
   },
@@ -157,7 +213,7 @@
    "site": "rakuma",
    "query": "ゲーミングPC",
    "title": "【美品】RTX5060　Ryzen7 5700XゲーミングPC",
-   "price_jpy": 149500,
+   "price_jpy": 149000,
    "url": "https://item.fril.jp/2477b96503a136e5d8b837e3a69f6ddf",
    "keyword": false
   },
@@ -219,62 +275,6 @@
   },
   {
    "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "ASUS ゲーミングノートPC RTX2070 メモリ24GB SSD1TB ROG Zephyrus S",
-   "price_jpy": 65000,
-   "url": "https://item.fril.jp/5f19055b5dfc9fcb55eb921abf2ce996",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "ゲーミングPC Windows11 Corei5 メモリ8GB SSD500GB グラボ搭載 初心者向け",
-   "price_jpy": 31800,
-   "url": "https://item.fril.jp/1bc928537e897d7cf023196a03fc7e9b",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "CREATIVE PCスピーカー GigaWorks T40 Series Ⅱ  GW-T40Ⅱ-R2A",
-   "price_jpy": 7500,
-   "url": "https://item.fril.jp/63c9567a82fe295ce5146726409eef30",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "美品　MouseゲーミングPC　i7-6700/16GB/GTX960",
-   "price_jpy": 23900,
-   "url": "https://item.fril.jp/720f24fd88b63d06b03945366c0d7c9f",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "激安　ゲーミングPC i7-6700/16GB/RX460/SSD",
-   "price_jpy": 23900,
-   "url": "https://item.fril.jp/6120534eb46629576adf48cffe617440",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "美品　G-tune高性能ゲーミング i7 6700K/gtx1070/16GB",
-   "price_jpy": 38900,
-   "url": "https://item.fril.jp/e3e74c216f3a86321ad8db1e7fb4c58d",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ゲーミングPC",
-   "title": "★高性能ゲーミングPC★ 高性能グラボ i7 SSD1TB Level ∞",
-   "price_jpy": 88000,
-   "url": "https://item.fril.jp/e3a0d2aa25bf3f48b889f904229ca580",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
    "query": "ミニPC メモリ32GB",
    "title": "MINISFORUM UM690 Pro（Venus series）ミニPC",
    "price_jpy": 95000,
@@ -292,14 +292,6 @@
   {
    "site": "rakuma",
    "query": "ミニPC メモリ32GB",
-   "title": "NEC Mate J MB-3 MJH32B-3",
-   "price_jpy": 15000,
-   "url": "https://item.fril.jp/ff760a1e2b9216e05642ed4cd540145f",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ミニPC メモリ32GB",
    "title": "期間限定特大特価☆ミニPC　BMAXryzen7 5825Uwindows11 8コア16スレッド4K",
    "price_jpy": 42000,
    "url": "https://item.fril.jp/4e083c21eb8fc443ec81d9aaed29e060",
@@ -311,14 +303,6 @@
    "title": "AOOSTAR GEM12 Ryzen7 8845HS 32GB 1TB モニターセット",
    "price_jpy": 70000,
    "url": "https://item.fril.jp/761c6412c0d53df2850c3e628b994c17",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ミニPC メモリ32GB",
-   "title": "DELL Inspiron 3250 i5-6400 SSD+HDD Win11 Office2021 無線・Bluetooth",
-   "price_jpy": 21800,
-   "url": "https://item.fril.jp/72e1031472ad2c578941901858697bab",
    "keyword": false
   },
   {
@@ -372,6 +356,14 @@
   {
    "site": "rakuma",
    "query": "ミニPC メモリ32GB",
+   "title": "32. i5 第8世代13.3型Windows11ノートパソコン",
+   "price_jpy": 14980,
+   "url": "https://item.fril.jp/7c299fb53693b9133573cae9cdde9e37",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ミニPC メモリ32GB",
    "title": "【中古】 Windows10 デスクトップ NEC MK32MB-H Core i5 4570 3.2 (〜最大3.6) GHz MEM 8GB HDD 250GB DVD-ROM Win10Pro64Bit",
    "price_jpy": 29400,
    "url": "https://item.fril.jp/2399c78a0f40b00c706a02b39a0ae74e",
@@ -399,6 +391,14 @@
    "title": "動作◎ NEC i5-4 8GB SSD128GB オフィス",
    "price_jpy": 15800,
    "url": "https://item.fril.jp/e822de3339fea59450caa1da09251762",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ミニPC メモリ32GB",
+   "title": "【バッテリほぼ新品】デル i5 16GB SSD256G ノートパソコン 832",
+   "price_jpy": 39700,
+   "url": "https://item.fril.jp/d49592b93a331f619c397b54e9ebb647",
    "keyword": false
   },
   {
@@ -439,14 +439,6 @@
    "title": "CORSAIR ノートPC用 32GB DDR5 16GBx2",
    "price_jpy": 22990,
    "url": "https://item.fril.jp/2cdf56f5e029efa29282cbb6658d0c28",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "ミニPC メモリ32GB",
-   "title": "Sharevdi G5 ミニPC Celeron J4125",
-   "price_jpy": 6500,
-   "url": "https://item.fril.jp/ccbc85113314502fd20ec1c655f4b8bc",
    "keyword": false
   },
   {
@@ -540,6 +532,14 @@
   {
    "site": "rakuma",
    "query": "ミニPC メモリ32GB",
+   "title": "【中古】「非常に良い」【Windows 11】【Office 機能搭載 】 ウィルス対策ソフト付 中古ノートパソコンDynabook Satellite B552 /Core i5 3210M 2.50GHz/メモリ 4GB/SSD",
+   "price_jpy": 50100,
+   "url": "https://item.fril.jp/060f5c0185a3049012e0ea5b0297e05a",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "ミニPC メモリ32GB",
    "title": "【中古】「非常に良い」パソコン Windows10 デスクトップ  NEC MK32MB-G Core i5 4570 3.2(～最大3.6)GHz MEM:8GB HDD:250GB DVDマルチ Win10Pro64Bit",
    "price_jpy": 45940,
    "url": "https://item.fril.jp/5e5a43144d2d8945466fb33c0dacc063",
@@ -588,6 +588,182 @@
   {
    "site": "rakuma",
    "query": "グラフィックボード",
+   "title": "格安快適ゲーミングPC Ryzen RX5700XT メモリ16G SSD490",
+   "price_jpy": 77200,
+   "url": "https://item.fril.jp/4b8995cecac7ee46c96fee727a88bc73",
+   "keyword": true
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "新品未開封　MSI GeForce RTX 5060 Ti 16GB GAMING OC グラフィックボード",
+   "price_jpy": 149999,
+   "url": "https://item.fril.jp/51c747c06473d61d3ffb35a855da74fe",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "新品未開封　ASUS エイスース ハイエンドGPU Prime GeForce RTX 5070 Ti OC 16GB GDDR7",
+   "price_jpy": 250000,
+   "url": "https://item.fril.jp/8d62bcf728aa07f0c9093a582359d322",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "小型ゲーミングPC ASUS VivoPC X i5 / GTX1060",
+   "price_jpy": 31500,
+   "url": "https://item.fril.jp/9bd48250feb101775e831d918c2a2353",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "NVIDIA GeForce GTX 1660 SUPER 6GB",
+   "price_jpy": 14000,
+   "url": "https://item.fril.jp/bfd08b8c05f69ef61c958d6b3426cdf9",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "Palit GeForce GTX 1660 Ti 6GB StormX",
+   "price_jpy": 15600,
+   "url": "https://item.fril.jp/fd30469bfd52f4524031cd5fe927078b",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 3m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1300,
+   "url": "https://item.fril.jp/64dce3565a1ba1cd514fd3741ccf8f8e",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 2m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1160,
+   "url": "https://item.fril.jp/7e12d6f77364e663b0033a13d4f93546",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1.5m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1070,
+   "url": "https://item.fril.jp/674836f6ae7f275630daf343ff999081",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1020,
+   "url": "https://item.fril.jp/959c8416bf06b0813791c57753d76237",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 3m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1300,
+   "url": "https://item.fril.jp/c684c629581320cbb3123e23dc99a76d",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 2m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1160,
+   "url": "https://item.fril.jp/133a33921cd46c998e1dc83c32a97567",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1.5m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1070,
+   "url": "https://item.fril.jp/388bf061e23f288e42f352c6c6439c09",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1020,
+   "url": "https://item.fril.jp/78d80b9a5ea03498c46b23fca10267ab",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "❤️整備済み❤️【良品】 DELL Optiplex 7010 MT",
+   "price_jpy": 39800,
+   "url": "https://item.fril.jp/e83b24e697d590438769082f8155281d",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "【特価セール】KAUMO PCIe 8ピン(オス) - PCIe 6ピン(メス) 変換 グラフィックボード 補助電源 変換ケーブル",
+   "price_jpy": 930,
+   "url": "https://item.fril.jp/0fe59d4bebae6261716262dc03866c27",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "【数量限定】長尾製作所 VGAサポートステイS自己粘着式 SS-NVGASTAY02-S",
+   "price_jpy": 1830,
+   "url": "https://item.fril.jp/c4fb14637775c0ccabe0e0bb203ded83",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 3m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1300,
+   "url": "https://item.fril.jp/a134b8fcd4723add3274d74269a8ee2b",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 2m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1160,
+   "url": "https://item.fril.jp/0576cd2ded092a6c49578c6bd4b18758",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1.5m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1070,
+   "url": "https://item.fril.jp/33d48c83a929b0bf73fc15f2cd60a658",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "DisplayPort HDMI 変換ケーブル 1m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
+   "price_jpy": 1020,
+   "url": "https://item.fril.jp/dc561a084f1caf8f2512fe72f9873578",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
+   "title": "【新品】大容量30g HY510 CPUグリス 高効率 シリコングリス CPUグリス",
+   "price_jpy": 677,
+   "url": "https://item.fril.jp/edcd9b03d5cc4b4813f12d722c6f8610",
+   "keyword": false
+  },
+  {
+   "site": "rakuma",
+   "query": "グラフィックボード",
    "title": "モンハン・バイオ推奨以上 爆速ゲーミングPC Ryzen7 RTX3070",
    "price_jpy": 131400,
    "url": "https://item.fril.jp/57df7910098b9a46c08a65bb04a6111b",
@@ -623,182 +799,6 @@
    "title": "グラフィックボード AXR5 230 1GBK3-HE 本体 訳アリ",
    "price_jpy": 1200,
    "url": "https://item.fril.jp/d707091e8ac559862a37ad4a8886ebbc",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "zotac gtx1660super",
-   "price_jpy": 12000,
-   "url": "https://item.fril.jp/1b39f68cbfd6f6a62f7d5ef5bc54804e",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "新品未開封　ASUS TUF Gaming AMD Radeon RX 9070 XT 16GB OC Edition",
-   "price_jpy": 157999,
-   "url": "https://item.fril.jp/eb35a9d0e1ef8e31695ba600e7cc8eb0",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "ONEXPLAYER X1 Core Ultra 7 155H 64GB/4TB",
-   "price_jpy": 190000,
-   "url": "https://item.fril.jp/55a367d7bc06062ead592a48a70d1a94",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "PowerColor Radeon RX 6400 4GB ITX",
-   "price_jpy": 13400,
-   "url": "https://item.fril.jp/6586e5216e4c46ea163c460299191307",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "【LPブラケット欠品】ASUS GeForce GTX 1650 4GB",
-   "price_jpy": 15000,
-   "url": "https://item.fril.jp/048b0718bed44f39c6f03438f1e12dab",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "【LPブラケット欠品】ASUS GeForce GTX 1650 4GB",
-   "price_jpy": 14200,
-   "url": "https://item.fril.jp/1740cf856a44c7c80364ecdf26b8026d",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 3m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1300,
-   "url": "https://item.fril.jp/4878f9069795cf6b84f4f957898c7a35",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 2m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1160,
-   "url": "https://item.fril.jp/868a3b4f0ea1a9e7b74a569f50f4bfc0",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 1.5m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1070,
-   "url": "https://item.fril.jp/8aac00f541662a164ca86c531b1154c0",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 1m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1020,
-   "url": "https://item.fril.jp/b8d0d9e97cc7958a5e34399fb3b15d76",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "【動作確認済】Foxconn X58 マザーボード/i7-950 /DDR3 6GB / グラボ他セット LGA1366",
-   "price_jpy": 3980,
-   "url": "https://item.fril.jp/4cde473fa67c1d7204917efed7bc11d3",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "長尾製作所 VGAサポートステイLマグネット式 SS-NVGASTAY-L",
-   "price_jpy": 1785,
-   "url": "https://item.fril.jp/9ed3f3443965d4eebc6057fce8c9dfa1",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "MSI GeForce RTX 3050 LP 6G OC ロープロ 補助電源不要 動作確認済",
-   "price_jpy": 27999,
-   "url": "https://item.fril.jp/f560310cc8b89845ef5d1aae6c38074a",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "ASUS GeForce RTX 3080 Ti 12GB TUF Gaming",
-   "price_jpy": 79400,
-   "url": "https://item.fril.jp/420e4cfc33ee7cd8ab95e084f19e3aa4",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "【動作確認済】MSI GTX 1050 Ti 4GT LP ※LPブラケットなし",
-   "price_jpy": 6500,
-   "url": "https://item.fril.jp/a522c8b05ad2b3ead00de5036a9cb59c",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "ASRock Radeon RX 7900 XTX Phantom Gaming 24GB OC グラフィックボード",
-   "price_jpy": 205000,
-   "url": "https://item.fril.jp/a25738ba0e1dfaffdb945feeda8f780e",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "ASUS グラフィックスボード GT1030-SL-2G-BRK",
-   "price_jpy": 4000,
-   "url": "https://item.fril.jp/7a3c7533205be8770a33018563d62987",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "MSI GeForce GTX 1650 SUPER 4GB VENTUS",
-   "price_jpy": 12800,
-   "url": "https://item.fril.jp/c1a3c5e965959b8483e219ee561e6c5d",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 3m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1300,
-   "url": "https://item.fril.jp/124d8470ca0005642e8f2d8ca08f4a86",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 2m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1160,
-   "url": "https://item.fril.jp/29454557ca197f2b84c42b9f2b057696",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 1.5m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1070,
-   "url": "https://item.fril.jp/56db7d4a00dfddc6146ef371b80ffe51",
-   "keyword": false
-  },
-  {
-   "site": "rakuma",
-   "query": "グラフィックボード",
-   "title": "DisplayPort HDMI 変換ケーブル 1m 4K@60Hz 2K@144Hz DP出力 HDMI入力 HDMI2.0",
-   "price_jpy": 1020,
-   "url": "https://item.fril.jp/66130804c7d0812a45ac6fd44921655c",
    "keyword": false
   }
  ]
