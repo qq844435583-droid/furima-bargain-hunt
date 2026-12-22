@@ -1,4 +1,69 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第1世代 本体",
+   "price_jpy": 6500,
+   "url": "https://jp.mercari.com/item/m68839207463",
+   "first_seen_at": "2026-12-22T10:08:35.327164+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T10:16:44.303087+00:00",
+   "price": 6500,
+   "group_median_jpy": 15369.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 6,
+   "reasons": [
+    "6500 <= 70% of reference median 15369 (n=6, history_asking_price)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第一世代 イヤホン 本体 充電ケース",
+   "price_jpy": 7000,
+   "url": "https://jp.mercari.com/item/m55181396331",
+   "first_seen_at": "2026-12-22T10:08:35.327164+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T10:16:51.338688+00:00",
+   "price": 7000,
+   "group_median_jpy": 15369.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 6,
+   "reasons": [
+    "7000 <= 70% of reference median 15369 (n=6, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
