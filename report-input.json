@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-23 05:00 JST",
- "finished_at": "2026-12-23 05:21",
+ "finished_at": "2026-12-23 05:50",
  "status": "partial",
- "searched_count": 4663,
+ "searched_count": 4270,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4663,
+  "scanned": 4270,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 2,
   "condition": 10,
   "sold": 8,
-  "unknown": 19
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T20:20:51.282126+00:00",
+   "detail_checked_at": "2026-12-22T20:49:41.943919+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -47,28 +47,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T20:21:01.542146+00:00",
+   "detail_checked_at": "2026-12-22T20:49:51.952438+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m41640616187"
-  },
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 6100,
-   "reference": 10844.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T20:21:27.084853+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
