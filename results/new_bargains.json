@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "cameras",
-   "group": "Ricoh GR IIIx",
-   "query": "RICOH GR IIIx",
-   "title": "RICOH GR IIIx用 レンズキャップ＆レンズリング 開閉式",
-   "price_jpy": 1580,
-   "url": "https://jp.mercari.com/item/m77090392976",
-   "first_seen_at": "2026-12-22T02:08:35.015079+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T02:16:52.613983+00:00",
-   "price": 1580,
-   "group_median_jpy": 196367.5,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 10,
-   "reasons": [
-    "1580 <= 70% of reference median 196367 (n=10, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
