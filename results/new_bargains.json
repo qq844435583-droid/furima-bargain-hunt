@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "vr",
+   "group": "Meta Quest 3S",
+   "query": "Meta Quest 3S",
+   "title": "KIWI design K4 Boost Quest 3S/3に対応 バッテリー",
+   "price_jpy": 11443,
+   "url": "https://item.fril.jp/4615602735621890f3406787636aea37",
+   "first_seen_at": "2026-12-22T00:38:29.213517+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラ その他(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T00:48:50.470396+00:00",
+   "price": 11443,
+   "group_median_jpy": 51650.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 40,
+   "reasons": [
+    "11443 <= 70% of reference median 51650 (n=40, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
