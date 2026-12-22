@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max(Lightningモデル)ホワイト本体",
+   "price_jpy": 20000,
+   "url": "https://jp.mercari.com/item/m74015482712",
+   "first_seen_at": "2026-12-22T12:05:17.416724+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T12:12:35.612171+00:00",
+   "price": 20000,
+   "group_median_jpy": 40791.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 12,
+   "reasons": [
+    "20000 <= 70% of reference median 40791 (n=12, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
