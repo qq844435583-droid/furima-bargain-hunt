@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-22 12:00 JST",
- "finished_at": "2026-12-22 12:50",
+ "finished_at": "2026-12-22 12:56",
  "status": "partial",
  "searched_count": 4690,
  "new_count": 0,
@@ -8,10 +8,10 @@
  "strict_stats": {
   "scanned": 4690,
   "checked": 40,
-  "qualified": 3,
-  "condition": 10,
-  "sold": 8,
-  "unknown": 19
+  "qualified": 6,
+  "condition": 13,
+  "sold": 14,
+  "unknown": 7
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T03:49:21.004732+00:00",
+   "detail_checked_at": "2026-12-22T03:55:10.110852+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T03:49:28.081651+00:00",
+   "detail_checked_at": "2026-12-22T03:55:17.099303+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m49665249447"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max シルバー ワイヤレスヘッドホン 本体のみ　Lightning　A2096",
+   "price": 19000,
+   "reference": 41000.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T03:55:31.791178+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z753104806"
   },
   {
    "category": "AirPods Max",
@@ -64,11 +81,45 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T03:49:48.507470+00:00",
+   "detail_checked_at": "2026-12-22T03:55:44.250298+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
+   "price": 21600,
+   "reference": 41000.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T03:55:46.758478+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z750679650"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price": 21600,
+   "reference": 41000.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T03:55:48.382679+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
   }
  ]
 }
