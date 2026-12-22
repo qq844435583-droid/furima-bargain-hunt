@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-22 22:00 JST",
- "finished_at": "2026-12-22 22:51",
+ "run_id": "2026-12-22 23:00 JST",
+ "finished_at": "2026-12-22 23:21",
  "status": "partial",
- "searched_count": 4706,
- "new_count": 4,
+ "searched_count": 4536,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4706,
+  "scanned": 4536,
   "checked": 40,
   "qualified": 3,
-  "condition": 8,
-  "sold": 10,
-  "unknown": 19
+  "condition": 9,
+  "sold": 8,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,34 +20,17 @@
  },
  "items": [
   {
-   "category": "Technics EAH-AZ100",
-   "title": "Technics EAH-AZ100 シャンパンゴールド",
-   "price": 10199,
-   "reference": 28591,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "未使用に近い",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T13:51:13.288840+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m14352105805"
-  },
-  {
    "category": "AirPods Max",
    "title": "Apple AirPods Max(Lightningモデル)ホワイト本体",
    "price": 20000,
-   "reference": 40791.0,
+   "reference": 41890,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T13:51:38.310078+00:00",
+   "detail_checked_at": "2026-12-22T14:20:49.904779+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -64,11 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T13:51:39.568795+00:00",
+   "detail_checked_at": "2026-12-22T14:20:55.781819+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 6100,
+   "reference": 10840.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T14:21:16.786105+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
