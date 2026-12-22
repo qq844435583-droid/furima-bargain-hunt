@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第1世代 本体 両耳イヤホン付",
+   "price_jpy": 4500,
+   "url": "https://jp.mercari.com/item/m61934630398",
+   "first_seen_at": "2026-12-22T13:08:46.603091+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-22T13:16:26.854723+00:00",
+   "price": 4500,
+   "group_median_jpy": 15369.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 4,
+   "reasons": [
+    "4500 <= 70% of reference median 15369 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
