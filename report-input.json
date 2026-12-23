@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-23 08:00 JST",
- "finished_at": "2026-12-23 08:58",
+ "run_id": "2026-12-23 09:00 JST",
+ "finished_at": "2026-12-23 09:19",
  "status": "partial",
- "searched_count": 4499,
+ "searched_count": 4374,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4499,
+  "scanned": 4374,
   "checked": 40,
-  "qualified": 5,
-  "condition": 12,
-  "sold": 21,
-  "unknown": 2
+  "qualified": 3,
+  "condition": 10,
+  "sold": 8,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,40 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "AirPods Max",
-   "title": "AirPods Max Lightning シルバー",
-   "price": 21500,
-   "reference": 42400.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T23:57:50.155502+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": null,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
-   "price": 21600,
-   "reference": 42400.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-22T23:57:53.083499+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": null,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z750679650"
-  },
   {
    "category": "AirPods Max",
    "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
@@ -64,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T23:57:57.426946+00:00",
+   "detail_checked_at": "2026-12-23T00:18:34.925729+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
@@ -81,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T23:58:30.066284+00:00",
+   "detail_checked_at": "2026-12-23T00:18:53.652358+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -89,20 +55,20 @@
   },
   {
    "category": "AirPods Max",
-   "title": "Airpods Max 値引き不可",
-   "price": 24000,
-   "reference": 42400.0,
+   "title": "Apple AirPods Max シルバー",
+   "price": 19000,
+   "reference": 33316,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-22T23:58:33.283575+00:00",
+   "detail_checked_at": "2026-12-23T00:19:04.698081+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": null,
-   "url": "https://paypayfleamarket.yahoo.co.jp/item/z540462928"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m53902327315"
   }
  ]
 }
