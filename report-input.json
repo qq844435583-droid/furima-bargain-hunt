@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-24 00:00 JST",
- "finished_at": "2026-12-24 00:49",
+ "run_id": "2026-12-24 01:00 JST",
+ "finished_at": "2026-12-24 01:19",
  "status": "partial",
- "searched_count": 4605,
- "new_count": 3,
+ "searched_count": 4658,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4605,
+  "scanned": 4658,
   "checked": 40,
   "qualified": 1,
-  "condition": 12,
-  "sold": 8,
+  "condition": 11,
+  "sold": 9,
   "unknown": 19
  },
  "platforms": {
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T15:49:16.652690+00:00",
+   "detail_checked_at": "2026-12-23T16:19:11.981873+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
