@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "vr",
+   "group": "Meta Quest 3",
+   "query": "Meta Quest 3",
+   "title": "【一つは未開封】Meta Quest 3 充電ドック　動作確認済",
+   "price_jpy": 11980,
+   "url": "https://jp.mercari.com/item/m23302672490",
+   "first_seen_at": "2026-12-23T18:38:43.228380+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "ゲーム・おもちゃ・グッズ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-23T18:47:58.156545+00:00",
+   "price": 11980,
+   "group_median_jpy": 84920.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 8,
+   "reasons": [
+    "11980 <= 70% of reference median 84920 (n=8, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
