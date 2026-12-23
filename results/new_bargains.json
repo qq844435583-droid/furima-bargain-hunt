@@ -1,38 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "AirPods Pro",
-   "query": "AirPods Pro",
-   "title": "Apple AirPods Pro イヤホン本体 充電ケース セット",
-   "price_jpy": 2000,
-   "url": "https://jp.mercari.com/item/m83662519575",
-   "first_seen_at": "2026-12-23T17:08:57.466882+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "price_drop_from": 3143,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-23T17:16:03.732739+00:00",
-   "price": 2000,
-   "group_median_jpy": 13504.5,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 1,
-   "reasons": [
-    "2000 <= 70% of reference median 13504 (n=1, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
