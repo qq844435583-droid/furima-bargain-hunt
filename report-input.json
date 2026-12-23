@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-23 14:00 JST",
- "finished_at": "2026-12-23 14:52",
+ "run_id": "2026-12-23 15:00 JST",
+ "finished_at": "2026-12-23 15:21",
  "status": "partial",
- "searched_count": 4368,
+ "searched_count": 4353,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4368,
+  "scanned": 4353,
   "checked": 40,
   "qualified": 3,
-  "condition": 10,
-  "sold": 7,
+  "condition": 9,
+  "sold": 8,
   "unknown": 20
  },
  "platforms": {
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "Bose QC Ultra",
-   "title": "BOSE QuietComfort Ultra Headphones 第一世代",
-   "price": 16000,
-   "reference": 35666.0,
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max シルバー",
+   "price": 19000,
+   "reference": 39873.5,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T05:52:22.993452+00:00",
-   "device_confirmed": true,
+   "detail_checked_at": "2026-12-23T06:21:26.717118+00:00",
+   "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m78277216569"
+   "url": "https://jp.mercari.com/item/m53902327315"
   },
   {
    "category": "AirPods Max",
@@ -47,28 +47,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T05:52:33.689857+00:00",
+   "detail_checked_at": "2026-12-23T06:21:30.752733+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   },
   {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max シルバー",
-   "price": 19000,
-   "reference": 37775,
+   "category": "Bose QC Ultra",
+   "title": "BOSE QuietComfort Ultra Headphones 第一世代",
+   "price": 16000,
+   "reference": 31458,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T05:52:41.920318+00:00",
-   "device_confirmed": false,
+   "detail_checked_at": "2026-12-23T06:21:41.445413+00:00",
+   "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m53902327315"
+   "url": "https://jp.mercari.com/item/m78277216569"
   }
  ]
 }

@@ -28981,3 +28981,61 @@
 {"ts": "2026-12-23T05:51:25.749273+00:00", "site": "rakuma", "group": "Xbox Series S", "median": 15000, "n": 37}
 {"ts": "2026-12-23T05:51:25.749273+00:00", "site": "rakuma", "group": "iPad", "median": 1850, "n": 5}
 {"ts": "2026-12-23T05:51:25.749273+00:00", "site": "rakuma", "group": "iPhone 17", "median": 174000, "n": 19}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "AirPods Max", "median": 39873.5, "n": 10}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "AirPods Pro", "median": 1783, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Bose 700", "median": 10388.5, "n": 8}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Bose QC Ultra", "median": 31458, "n": 9}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Bose QC45", "median": 12067.0, "n": 12}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "IE900", "median": 100733, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "MOMENTUM 4", "median": 23492.5, "n": 14}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "MacBook Pro M1 Max 32GB", "median": 243438, "n": 13}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "MacBook Pro M1 Max 64GB", "median": 283312, "n": 9}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "MacBook Pro M1 Pro 32GB", "median": 184152.5, "n": 4}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Nintendo Switch", "median": 15215.0, "n": 2}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Osmo Pocket 3", "median": 55833.5, "n": 10}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "RTX 5090", "median": 1416559, "n": 5}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Technics EAH-A800", "median": 36515, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Technics EAH-AZ100", "median": 30849.5, "n": 12}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Technics EAH-AZ80", "median": 12592, "n": 7}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "WH-1000XM4", "median": 15740, "n": 13}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "WH-1000XM5", "median": 22823.0, "n": 18}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "WH-1000XM6", "median": 45539.5, "n": 14}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Xbox Series S", "median": 43599.0, "n": 2}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "Xbox Series X", "median": 93388, "n": 3}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "mercari", "group": "iPad", "median": 47217, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "AirPods", "median": 14880, "n": 5}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "AirPods Max", "median": 43800, "n": 85}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "AirPods Pro", "median": 7000, "n": 35}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "Bose 700", "median": 11050.0, "n": 38}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "Bose QC Ultra", "median": 29780, "n": 39}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "Bose QC45", "median": 10000, "n": 57}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "MOMENTUM 4", "median": 15500, "n": 99}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "Technics EAH-A800", "median": 39800, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "WH-1000XM4", "median": 12600.0, "n": 110}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "WH-1000XM5", "median": 23019, "n": 65}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "paypay_furima", "group": "WH-1000XM6", "median": 36600, "n": 83}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "AirPods Max", "median": 47890.0, "n": 26}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "AirPods Pro", "median": 9600.0, "n": 8}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Bose 700", "median": 17500.0, "n": 46}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Bose QC Ultra", "median": 25000, "n": 25}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Bose QC45", "median": 4880, "n": 37}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "IE900", "median": 95000, "n": 9}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "MOMENTUM 4", "median": 22800.0, "n": 40}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "MacBook Pro M1 Max 32GB", "median": 130000, "n": 75}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "MacBook Pro M1 Max 64GB", "median": 237900.0, "n": 58}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "MacBook Pro M1 Pro 32GB", "median": 144000, "n": 55}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Nintendo Switch", "median": 19900, "n": 75}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Osmo Pocket 3", "median": 40900.0, "n": 52}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "PS5", "median": 55000, "n": 81}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Pixel 8", "median": 33800, "n": 1}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "RTX 5090", "median": 530000.0, "n": 46}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Technics EAH-A800", "median": 17500, "n": 37}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Technics EAH-AZ100", "median": 31500.0, "n": 44}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Technics EAH-AZ80", "median": 9980, "n": 37}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "WH-1000XM4", "median": 10000.0, "n": 46}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "WH-1000XM5", "median": 20300.0, "n": 36}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "WH-1000XM6", "median": 41250.0, "n": 58}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Xbox Series S", "median": 15000, "n": 37}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "Xbox Series X", "median": 74400.0, "n": 14}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "iPad", "median": 1850, "n": 5}
+{"ts": "2026-12-23T06:20:26.907594+00:00", "site": "rakuma", "group": "iPhone 17", "median": 134980, "n": 23}
