@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "cameras",
+   "group": "Ricoh GR IIIx",
+   "query": "RICOH GR IIIx",
+   "title": "RICOH (リコー) デジタルカメラ GR IIIx/GRIII/GRII/G",
+   "price_jpy": 2221,
+   "url": "https://item.fril.jp/1e4feef358518e671dbe80f20c9e99b0",
+   "first_seen_at": "2026-12-23T20:08:39.843733+00:00",
+   "listed_at_text": null,
+   "category_path": "カメラ(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-23T20:18:28.414382+00:00",
+   "price": 2221,
+   "group_median_jpy": 3270,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 31,
+   "reasons": [
+    "2221 <= 70% of reference median 3270 (n=31, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
