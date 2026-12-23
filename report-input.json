@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-23 15:00 JST",
- "finished_at": "2026-12-23 15:44",
+ "run_id": "2026-12-23 16:00 JST",
+ "finished_at": "2026-12-23 16:18",
  "status": "partial",
- "searched_count": 4894,
- "new_count": 0,
- "drop_count": 0,
+ "searched_count": 4346,
+ "new_count": 1,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4894,
+  "scanned": 4346,
   "checked": 40,
-  "qualified": 2,
-  "condition": 12,
-  "sold": 7,
-  "unknown": 19
+  "qualified": 1,
+  "condition": 11,
+  "sold": 8,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T06:44:04.730136+00:00",
+   "detail_checked_at": "2026-12-23T07:18:31.312130+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
-  },
-  {
-   "category": "Bose QC Ultra",
-   "title": "BOSE QuietComfort Ultra Headphones 第一世代",
-   "price": 16000,
-   "reference": 31458,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-23T06:44:13.511433+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m78277216569"
   }
  ]
 }
