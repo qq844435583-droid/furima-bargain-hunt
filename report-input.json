@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-23 19:00 JST",
- "finished_at": "2026-12-23 19:52",
+ "run_id": "2026-12-23 20:00 JST",
+ "finished_at": "2026-12-23 20:18",
  "status": "partial",
- "searched_count": 5214,
+ "searched_count": 4440,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5214,
+  "scanned": 4440,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 3,
   "condition": 10,
-  "sold": 13,
-  "unknown": 15
+  "sold": 7,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "Bose QC Ultra",
-   "title": "BOSE QuietComfort Ultra Headphones 第一世代",
-   "price": 16000,
-   "reference": 34522.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-23T10:51:35.056423+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m78277216569"
-  },
   {
    "category": "AirPods Max",
    "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
@@ -47,11 +30,45 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-23T10:51:50.672063+00:00",
+   "detail_checked_at": "2026-12-23T11:18:09.902384+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5400,
+   "reference": 10860.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-23T11:18:19.357737+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
+  },
+  {
+   "category": "Bose QC Ultra",
+   "title": "BOSE QuietComfort Ultra Headphones 第一世代",
+   "price": 16000,
+   "reference": 27596.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-23T11:18:40.492407+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m78277216569"
   }
  ]
 }
