@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Ricoh GR IIIx",
+   "query": "RICOH GR IIIx",
+   "title": "RICOH GR III/GR IIIx 基本＆応用 撮影ガイド",
+   "price_jpy": 750,
+   "url": "https://jp.mercari.com/item/m81584022704",
+   "first_seen_at": "2026-12-24T08:08:36.641418+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "本・雑誌・漫画",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T08:17:38.844250+00:00",
+   "price": 750,
+   "group_median_jpy": 199721.75,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 4,
+   "reasons": [
+    "750 <= 70% of reference median 199721 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
