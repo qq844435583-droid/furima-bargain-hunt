@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "peripherals",
+   "group": "Logitech MX Master 3S",
+   "query": "MX Master 3S",
+   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
+   "price_jpy": 4780,
+   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996",
+   "first_seen_at": "2026-12-24T10:38:28.426774+00:00",
+   "listed_at_text": null,
+   "category_path": "オフィス家具(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T10:50:31.272596+00:00",
+   "price": 4780,
+   "group_median_jpy": 9500,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 53,
+   "reasons": [
+    "4780 <= 70% of reference median 9500 (n=53, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
