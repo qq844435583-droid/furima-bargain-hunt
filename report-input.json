@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-24 13:00 JST",
- "finished_at": "2026-12-24 13:53",
+ "run_id": "2026-12-24 14:00 JST",
+ "finished_at": "2026-12-24 14:20",
  "status": "partial",
- "searched_count": 5274,
+ "searched_count": 4436,
  "new_count": 2,
- "drop_count": 1,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 5274,
+  "scanned": 4436,
   "checked": 40,
-  "qualified": 1,
-  "condition": 13,
-  "sold": 11,
-  "unknown": 15
+  "qualified": 3,
+  "condition": 12,
+  "sold": 6,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "Technics EAH-AZ100",
+   "title": "【極美品】Technics EAH-AZ100 ワイヤレスイヤホン 左 ブラック",
+   "price": 11480,
+   "reference": 26205.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "未使用に近い",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T05:20:04.873019+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m10639061488"
+  },
+  {
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5400,
+   "reference": 11216,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T05:20:26.558356+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
@@ -30,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T04:53:17.510551+00:00",
+   "detail_checked_at": "2026-12-24T05:20:34.974052+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
