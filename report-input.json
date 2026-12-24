@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-24 19:00 JST",
- "finished_at": "2026-12-24 19:52",
+ "run_id": "2026-12-24 20:00 JST",
+ "finished_at": "2026-12-24 20:20",
  "status": "partial",
- "searched_count": 5095,
+ "searched_count": 4508,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5095,
+  "scanned": 4508,
   "checked": 40,
-  "qualified": 3,
-  "condition": 13,
-  "sold": 10,
-  "unknown": 14
+  "qualified": 4,
+  "condition": 12,
+  "sold": 6,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,28 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T10:52:21.398032+00:00",
+   "detail_checked_at": "2026-12-24T11:20:10.393853+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m10639061488"
   },
   {
-   "category": "Logitech MX Master 3S",
-   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
-   "price": 4780,
-   "reference": 9500,
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5400,
+   "reference": 11216,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T10:52:34.796742+00:00",
-   "device_confirmed": false,
+   "detail_checked_at": "2026-12-24T11:20:23.572208+00:00",
+   "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   },
   {
    "category": "AirPods Max",
@@ -64,11 +64,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T10:52:43.373749+00:00",
+   "detail_checked_at": "2026-12-24T11:20:31.078845+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "Bose QC45",
+   "title": "Bose QuietComfort 45 ワイヤレスヘッドホン",
+   "price": 7400,
+   "reference": 13416,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T11:20:50.843125+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m70853582885"
   }
  ]
 }
