@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-25 08:00 JST",
- "finished_at": "2026-12-25 08:21",
+ "finished_at": "2026-12-25 08:51",
  "status": "partial",
- "searched_count": 4323,
+ "searched_count": 4313,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4323,
+  "scanned": 4313,
   "checked": 40,
-  "qualified": 3,
-  "condition": 13,
-  "sold": 6,
-  "unknown": 18
+  "qualified": 1,
+  "condition": 12,
+  "sold": 10,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,45 +30,11 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T23:20:03.171898+00:00",
+   "detail_checked_at": "2026-12-24T23:50:10.114539+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m10639061488"
-  },
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5400,
-   "reference": 11230,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-24T23:20:17.833420+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
-   "price": 24980,
-   "reference": 43350,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-24T23:20:59.373265+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   }
  ]
 }
