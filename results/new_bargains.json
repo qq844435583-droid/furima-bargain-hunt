@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 本体 第一世代 A2190",
+   "price_jpy": 4500,
+   "url": "https://jp.mercari.com/item/m52232502559",
+   "first_seen_at": "2026-12-24T12:08:31.162731+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T12:14:03.918631+00:00",
+   "price": 4500,
+   "group_median_jpy": 13504.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 2,
+   "reasons": [
+    "4500 <= 70% of reference median 13504 (n=2, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
