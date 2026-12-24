@@ -7,10 +7,10 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Pro",
    "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 第1世代（モデルA2190）充電ケース 本体",
-   "price_jpy": 2800,
-   "url": "https://jp.mercari.com/item/m15358345815",
-   "first_seen_at": "2026-12-24T03:38:38.270524+00:00",
+   "title": "AirPods Pro 1世代　エアーポッズプロ 本体　イヤフォン＋充電ケース",
+   "price_jpy": 8800,
+   "url": "https://jp.mercari.com/item/m99357124284",
+   "first_seen_at": "2026-12-24T04:08:34.515209+00:00",
    "listed_at_text": null,
    "category_path": null,
    "available": true,
@@ -21,15 +21,15 @@
    "eligible": true,
    "sold": false,
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T03:47:28.332548+00:00",
-   "price": 2800,
+   "detail_checked_at": "2026-12-24T04:16:45.986311+00:00",
+   "price": 8800,
    "group_median_jpy": 13504.5,
    "reference_source": "history_asking_price",
    "low_confidence": true,
-   "grade": "S",
-   "group_count": 3,
+   "grade": "A",
+   "group_count": 2,
    "reasons": [
-    "2800 <= 70% of reference median 13504 (n=3, history_asking_price)"
+    "8800 <= 70% of reference median 13504 (n=2, history_asking_price)"
    ],
    "description_checked": true
   }
