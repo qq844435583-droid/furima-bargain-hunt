@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-24 13:00 JST",
- "finished_at": "2026-12-24 13:21",
+ "finished_at": "2026-12-24 13:53",
  "status": "partial",
- "searched_count": 4782,
- "new_count": 1,
- "drop_count": 0,
+ "searched_count": 5274,
+ "new_count": 2,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4782,
+  "scanned": 5274,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 1,
   "condition": 13,
-  "sold": 8,
-  "unknown": 16
+  "sold": 11,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "AirPods Max",
-   "title": "21295 Apple AirPods Max 第一　A2096 ヘッ",
-   "price": 20000,
-   "reference": 39570.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-24T04:21:06.448249+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m20378414399"
-  },
   {
    "category": "AirPods Max",
    "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
@@ -47,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T04:21:08.151105+00:00",
+   "detail_checked_at": "2026-12-24T04:53:17.510551+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple AirPods Max 本体 シルバー",
-   "price": 21480,
-   "reference": 39570.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-24T04:21:20.674744+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m36926181080"
   }
  ]
 }
