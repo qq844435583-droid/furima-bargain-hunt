@@ -1,40 +1,40 @@
 {
  "run_id": "2026-12-24 21:00 JST",
- "finished_at": "2026-12-24 21:17",
+ "finished_at": "2026-12-24 21:50",
  "status": "partial",
- "searched_count": 1600,
+ "searched_count": 4837,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 1600,
+  "scanned": 4837,
   "checked": 40,
   "qualified": 1,
-  "condition": 4,
-  "sold": 0,
-  "unknown": 35
+  "condition": 15,
+  "sold": 7,
+  "unknown": 17
  },
  "platforms": {
-  "Rakuma (ラクマ)": "限流，覆盖不足",
+  "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
   {
-   "category": "Bose QC45",
-   "title": "Bose QuietComfort 45 ワイヤレスヘッドホン",
-   "price": 7400,
-   "reference": 13416,
+   "category": "AirPods Max",
+   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
+   "price": 24980,
+   "reference": 46290.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-24T12:17:18.423743+00:00",
-   "device_confirmed": false,
+   "detail_checked_at": "2026-12-24T12:50:27.628476+00:00",
+   "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m70853582885"
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   }
  ]
 }
