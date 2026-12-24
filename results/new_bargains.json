@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC45",
+   "query": "Bose QuietComfort 45",
+   "title": "BOSE QuietComfort 45 QC45 ワイヤレスヘッドホン",
+   "price_jpy": 8800,
+   "url": "https://jp.mercari.com/item/m96530380833",
+   "first_seen_at": "2026-12-24T07:38:33.628032+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-24T07:46:18.485167+00:00",
+   "price": 8800,
+   "group_median_jpy": 13416,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 13,
+   "reasons": [
+    "8800 <= 70% of reference median 13416 (n=13, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
