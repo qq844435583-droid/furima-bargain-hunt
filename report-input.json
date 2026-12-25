@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-26 04:00 JST",
- "finished_at": "2026-12-26 04:52",
+ "run_id": "2026-12-26 05:00 JST",
+ "finished_at": "2026-12-26 05:21",
  "status": "partial",
- "searched_count": 4784,
+ "searched_count": 4500,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4784,
+  "scanned": 4500,
   "checked": 40,
   "qualified": 1,
   "condition": 17,
-  "sold": 7,
-  "unknown": 15
+  "sold": 6,
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "RTX 5070",
-   "title": "GIGABYTE GeForce RTX 5070 12Gb 本体",
-   "price": 135000,
-   "reference": 251864.5,
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5400,
+   "reference": 10494,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T19:52:00.814450+00:00",
-   "device_confirmed": false,
+   "detail_checked_at": "2026-12-25T20:20:56.868436+00:00",
+   "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "スマホ・タブレット・パソコン",
-   "url": "https://jp.mercari.com/item/m96632266931"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
