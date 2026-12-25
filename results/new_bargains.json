@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "cameras",
-   "group": "GoPro HERO13 Black",
-   "query": "GoPro HERO13 Black",
-   "title": "新品 GoPro 純正 Enduro バッテリー HERO13 Black用 AEBAT-001",
-   "price_jpy": 2200,
-   "url": "https://item.fril.jp/1131d3cc04470f67f7a1a13c5144f983",
-   "first_seen_at": "2026-12-25T04:38:36.560454+00:00",
-   "listed_at_text": null,
-   "category_path": "スマホ/家電/カメラのカメラ(ビデオカメラ)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "ビデオカメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-25T04:49:06.503080+00:00",
-   "price": 2200,
-   "group_median_jpy": 43300,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 15,
-   "reasons": [
-    "2200 <= 70% of reference median 43300 (n=15, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
