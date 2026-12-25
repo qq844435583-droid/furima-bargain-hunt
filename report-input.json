@@ -1,16 +1,16 @@
 {
  "run_id": "2026-12-26 08:00 JST",
- "finished_at": "2026-12-26 08:20",
+ "finished_at": "2026-12-26 08:49",
  "status": "partial",
- "searched_count": 4406,
- "new_count": 1,
+ "searched_count": 4335,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4406,
+  "scanned": 4335,
   "checked": 40,
-  "qualified": 2,
-  "condition": 16,
-  "sold": 6,
+  "qualified": 1,
+  "condition": 14,
+  "sold": 9,
   "unknown": 16
  },
  "platforms": {
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T23:19:46.593346+00:00",
+   "detail_checked_at": "2026-12-25T23:49:14.570142+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m20378414399"
-  },
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5400,
-   "reference": 10494,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-25T23:20:13.813688+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
