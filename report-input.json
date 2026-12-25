@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-26 04:00 JST",
- "finished_at": "2026-12-26 04:19",
+ "finished_at": "2026-12-26 04:52",
  "status": "partial",
- "searched_count": 4307,
+ "searched_count": 4784,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4307,
+  "scanned": 4784,
   "checked": 40,
   "qualified": 1,
-  "condition": 16,
-  "sold": 6,
-  "unknown": 17
+  "condition": 17,
+  "sold": 7,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "AirPods Max",
-   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
-   "price": 24980,
-   "reference": 43350,
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 12Gb 本体",
+   "price": 135000,
+   "reference": 251864.5,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T19:19:30.590663+00:00",
-   "device_confirmed": true,
+   "detail_checked_at": "2026-12-25T19:52:00.814450+00:00",
+   "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+   "subcategory": "スマホ・タブレット・パソコン",
+   "url": "https://jp.mercari.com/item/m96632266931"
   }
  ]
 }
