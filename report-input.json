@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-25 22:00 JST",
- "finished_at": "2026-12-25 22:18",
+ "finished_at": "2026-12-25 22:50",
  "status": "partial",
- "searched_count": 4332,
- "new_count": 0,
+ "searched_count": 4719,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4332,
+  "scanned": 4719,
   "checked": 40,
-  "qualified": 1,
-  "condition": 16,
-  "sold": 7,
-  "unknown": 16
+  "qualified": 2,
+  "condition": 15,
+  "sold": 9,
+  "unknown": 14
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T13:18:26.119044+00:00",
+   "detail_checked_at": "2026-12-25T13:50:21.990510+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
    "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+  },
+  {
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 本体",
+   "price": 135000,
+   "reference": 251864.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T13:50:30.372979+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "スマホ・タブレット・パソコン",
+   "url": "https://jp.mercari.com/item/m96632266931"
   }
  ]
 }
