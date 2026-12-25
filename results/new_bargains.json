@@ -1,4 +1,69 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X5",
+   "query": "Insta360 X5",
+   "title": "新品未開封 Insta360 X5 純正バッテリー",
+   "price_jpy": 6000,
+   "url": "https://jp.mercari.com/item/m86962458597",
+   "first_seen_at": "2026-12-25T10:38:33.650787+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T10:47:20.043198+00:00",
+   "price": 6000,
+   "group_median_jpy": 70640.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 3,
+   "reasons": [
+    "6000 <= 70% of reference median 70640 (n=3, history_asking_price)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070",
+   "query": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 本体",
+   "price_jpy": 135000,
+   "url": "https://jp.mercari.com/item/m96632266931",
+   "first_seen_at": "2026-12-25T10:38:33.650787+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T10:48:24.711721+00:00",
+   "price": 135000,
+   "group_median_jpy": 257112,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 9,
+   "reasons": [
+    "135000 <= 70% of reference median 257112 (n=9, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
