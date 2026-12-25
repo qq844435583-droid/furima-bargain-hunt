@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-26 01:00 JST",
- "finished_at": "2026-12-26 01:19",
+ "finished_at": "2026-12-26 01:52",
  "status": "partial",
- "searched_count": 4586,
- "new_count": 1,
+ "searched_count": 5152,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4586,
+  "scanned": 5152,
   "checked": 40,
-  "qualified": 1,
-  "condition": 15,
-  "sold": 9,
-  "unknown": 15
+  "qualified": 3,
+  "condition": 13,
+  "sold": 10,
+  "unknown": 14
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "Logitech MX Master 3S",
+   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
+   "price": 4780,
+   "reference": 9500,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T16:52:04.629200+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996"
+  },
+  {
+   "category": "RTX 5070",
+   "title": "GIGABYTE GeForce RTX 5070 12Gb 本体",
+   "price": 135000,
+   "reference": 259735.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T16:52:22.690582+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "スマホ・タブレット・パソコン",
+   "url": "https://jp.mercari.com/item/m96632266931"
+  },
   {
    "category": "AirPods Max",
    "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
@@ -30,7 +64,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T16:19:20.680253+00:00",
+   "detail_checked_at": "2026-12-25T16:52:40.692019+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
