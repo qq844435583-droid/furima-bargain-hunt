@@ -7,13 +7,12 @@
    "category": "bluetooth_earphones",
    "group": "AirPods Pro",
    "query": "AirPods Pro",
-   "title": "Apple AirPods Pro 本体",
-   "price_jpy": 3000,
-   "url": "https://jp.mercari.com/item/m23628746875",
-   "first_seen_at": "2026-12-25T22:38:35.584375+00:00",
+   "title": "Apple AirPods Pro 本体 充電ケース付き",
+   "price_jpy": 4100,
+   "url": "https://jp.mercari.com/item/m61032953248",
+   "first_seen_at": "2026-12-25T23:08:33.510512+00:00",
    "listed_at_text": null,
    "category_path": null,
-   "price_drop_from": 5241,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -22,15 +21,15 @@
    "eligible": true,
    "sold": false,
    "detail_checked": true,
-   "detail_checked_at": "2026-12-25T22:47:40.237132+00:00",
-   "price": 3000,
+   "detail_checked_at": "2026-12-25T23:16:29.736581+00:00",
+   "price": 4100,
    "group_median_jpy": 9176,
    "reference_source": "history_asking_price",
    "low_confidence": true,
    "grade": "S",
-   "group_count": 3,
+   "group_count": 1,
    "reasons": [
-    "3000 <= 70% of reference median 9176 (n=3, history_asking_price)"
+    "4100 <= 70% of reference median 9176 (n=1, history_asking_price)"
    ],
    "description_checked": true
   }
