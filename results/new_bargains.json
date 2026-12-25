@@ -1,4 +1,69 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "vr",
+   "group": "Meta Quest 3",
+   "query": "Meta Quest 3",
+   "title": "Meta Quest 3 度付きアタッチメントセット -2.25",
+   "price_jpy": 3000,
+   "url": "https://jp.mercari.com/item/m99011738658",
+   "first_seen_at": "2026-12-25T06:38:36.419246+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T06:46:56.162504+00:00",
+   "price": 3000,
+   "group_median_jpy": 84920.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 3,
+   "reasons": [
+    "3000 <= 70% of reference median 84920 (n=3, history_asking_price)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "vr",
+   "group": "Meta Quest 3",
+   "query": "Meta Quest 3",
+   "title": "Razer Facial Interface for Meta Quest 3",
+   "price_jpy": 4000,
+   "url": "https://jp.mercari.com/item/m34768208088",
+   "first_seen_at": "2026-12-25T06:38:36.419246+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "ゲーム・おもちゃ・グッズ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T06:46:49.217273+00:00",
+   "price": 4000,
+   "group_median_jpy": 84920.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 3,
+   "reasons": [
+    "4000 <= 70% of reference median 84920 (n=3, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
