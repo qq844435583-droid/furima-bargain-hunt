@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "vr",
-   "group": "Meta Quest 3S",
-   "query": "Meta Quest 3S",
-   "title": "AMVR製ポータブル収納バッグ（Meta Quest 3S/2 PICO 4 VRヘッドセット用、PUレザー製ハードキャリングケー",
-   "price_jpy": 6780,
-   "url": "https://item.fril.jp/83be4b313d7b0286b979ff9170b98d03",
-   "first_seen_at": "2026-12-25T18:38:28.041272+00:00",
-   "listed_at_text": null,
-   "category_path": "オフィス家具(その他)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "その他",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-25T18:48:45.070415+00:00",
-   "price": 6780,
-   "group_median_jpy": 51800,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 41,
-   "reasons": [
-    "6780 <= 70% of reference median 51800 (n=41, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
