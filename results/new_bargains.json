@@ -1,4 +1,38 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Osmo Pocket 3",
+   "query": "Osmo Pocket 3",
+   "title": "DJI Osmo Pocket 3 Creator Combo",
+   "price_jpy": 35300,
+   "url": "https://jp.mercari.com/item/m36404778150",
+   "first_seen_at": "2026-12-25T08:08:36.895709+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 53795,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-25T08:17:10.962857+00:00",
+   "price": 35300,
+   "group_median_jpy": 55223.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "A",
+   "group_count": 7,
+   "reasons": [
+    "35300 <= 70% of reference median 55223 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
