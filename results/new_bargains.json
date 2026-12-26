@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "AirPods Max USB-C",
+   "price_jpy": 28200,
+   "url": "https://jp.mercari.com/item/m29444936269",
+   "first_seen_at": "2026-12-26T00:08:27.621684+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T00:15:27.432909+00:00",
+   "price": 28200,
+   "group_median_jpy": 67054,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 13,
+   "reasons": [
+    "28200 <= 70% of reference median 67054 (n=13, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
