@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27 01:00 JST",
- "finished_at": "2026-12-27 01:19",
+ "finished_at": "2026-12-27 01:21",
  "status": "partial",
  "searched_count": 4604,
  "new_count": 0,
@@ -8,15 +8,84 @@
  "strict_stats": {
   "scanned": 4604,
   "checked": 40,
-  "qualified": 0,
-  "condition": 13,
-  "sold": 7,
-  "unknown": 20
+  "qualified": 4,
+  "condition": 15,
+  "sold": 13,
+  "unknown": 8
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": []
+ "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Airpods Max 値引き不可",
+   "price": 17500,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T16:20:57.552063+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z540462928"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price": 21400,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T16:21:11.476443+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
+   "price": 21600,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T16:21:12.798256+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z750679650"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max風",
+   "price": 22000,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T16:21:15.716358+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z747242616"
+  }
+ ]
 }
