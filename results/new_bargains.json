@@ -1,38 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Technics EAH-AZ80",
-   "query": "Technics EAH-AZ80",
-   "title": "Technics EAH-AZ80",
-   "price_jpy": 6900,
-   "url": "https://jp.mercari.com/item/m12746601305",
-   "first_seen_at": "2026-12-26T22:38:32.570653+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "price_drop_from": 8395,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-26T22:49:47.227910+00:00",
-   "price": 6900,
-   "group_median_jpy": 14651,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 6,
-   "reasons": [
-    "6900 <= 70% of reference median 14651 (n=6, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
