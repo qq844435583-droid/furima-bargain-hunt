@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-26 22:00 JST",
- "finished_at": "2026-12-26 22:19",
+ "finished_at": "2026-12-26 22:51",
  "status": "partial",
- "searched_count": 4311,
+ "searched_count": 4704,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4311,
+  "scanned": 4704,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 2,
   "condition": 12,
-  "sold": 6,
-  "unknown": 19
+  "sold": 9,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T13:19:31.516802+00:00",
+   "detail_checked_at": "2026-12-26T13:51:11.264037+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,28 +47,11 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T13:19:43.011881+00:00",
+   "detail_checked_at": "2026-12-26T13:51:24.561160+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m30942211338"
-  },
-  {
-   "category": "WH-1000XM5",
-   "title": "【美品】SONY WH-1000XM5 ワイヤレスヘッドホン",
-   "price": 11500,
-   "reference": 20726.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "未使用に近い",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-26T13:19:51.847953+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m69902642006"
   }
  ]
 }
