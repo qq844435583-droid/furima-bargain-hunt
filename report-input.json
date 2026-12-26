@@ -1,12 +1,12 @@
 {
- "run_id": "2026-12-27 03:00 JST",
- "finished_at": "2026-12-27 03:50",
+ "run_id": "2026-12-27 04:00 JST",
+ "finished_at": "2026-12-27 04:19",
  "status": "partial",
- "searched_count": 4868,
- "new_count": 1,
+ "searched_count": 4327,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4868,
+  "scanned": 4327,
   "checked": 40,
   "qualified": 0,
   "condition": 14,
