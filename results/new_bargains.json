@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "game_consoles",
+   "group": "Switch 2",
+   "query": "Nintendo Switch 2 本体",
+   "title": "Switch2 プロコン ゼルダの伝説 40周年 アニバーサリーエディション",
+   "price_jpy": 14500,
+   "url": "https://item.fril.jp/cf33d4488d2c48ce3395bc677a87d45e",
+   "first_seen_at": "2026-12-26T01:38:32.514557+00:00",
+   "listed_at_text": null,
+   "category_path": "伝説 40周年 アニバーサリーエディション ニンテンドースイッチ(Nintendo Switch)のエンタメ/ホビーのゲームソフト/ゲーム機本体(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T01:49:40.740892+00:00",
+   "price": 14500,
+   "group_median_jpy": 41750.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 10,
+   "reasons": [
+    "14500 <= 70% of reference median 41750 (n=10, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
