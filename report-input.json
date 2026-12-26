@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-26 22:00 JST",
- "finished_at": "2026-12-26 22:51",
+ "run_id": "2026-12-26 23:00 JST",
+ "finished_at": "2026-12-26 23:19",
  "status": "partial",
- "searched_count": 4704,
- "new_count": 0,
+ "searched_count": 4600,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4704,
+  "scanned": 4600,
   "checked": 40,
   "qualified": 2,
-  "condition": 12,
-  "sold": 9,
-  "unknown": 17
+  "condition": 14,
+  "sold": 6,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,38 +20,38 @@
  },
  "items": [
   {
-   "category": "Technics EAH-AZ100",
-   "title": "【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック",
-   "price": 11999,
-   "reference": 23088,
+   "category": "AirPods Max",
+   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
+   "price": 24980,
+   "reference": 43350,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T13:51:11.264037+00:00",
+   "detail_checked_at": "2026-12-26T14:19:43.781316+00:00",
    "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m39086594648"
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   },
   {
-   "category": "Technics EAH-AZ100",
-   "title": "【極美品】Technics EAH-AZ100 ワイヤレスイヤホン 左 ブラック",
-   "price": 12499,
-   "reference": 23088,
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5800,
+   "reference": 10494,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "未使用に近い",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T13:51:24.561160+00:00",
+   "detail_checked_at": "2026-12-26T14:19:52.724455+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m30942211338"
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
