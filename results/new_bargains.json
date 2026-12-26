@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "vr",
+   "group": "Meta Quest 3S",
+   "query": "Meta Quest 3S",
+   "title": "Meta Quest 3S 接顔部 フェイシャルインターフェース",
+   "price_jpy": 1000,
+   "url": "https://jp.mercari.com/item/m41232970644",
+   "first_seen_at": "2026-12-26T18:38:31.995284+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "ゲーム・おもちゃ・グッズ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T18:47:04.693833+00:00",
+   "price": 1000,
+   "group_median_jpy": 47072.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "1000 <= 70% of reference median 47072 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
