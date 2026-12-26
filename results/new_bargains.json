@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Airpods max smart case",
+   "price_jpy": 3299,
+   "url": "https://jp.mercari.com/item/m58048105124",
+   "first_seen_at": "2026-12-26T06:08:36.222228+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-26T06:16:05.315985+00:00",
+   "price": 3299,
+   "group_median_jpy": 32533,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 9,
+   "reasons": [
+    "3299 <= 70% of reference median 32533 (n=9, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
