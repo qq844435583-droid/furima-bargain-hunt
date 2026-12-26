@@ -1,17 +1,17 @@
-二手监控 | 2026-12-26 13:20 JST
+二手监控 | 2026-12-26 13:52 JST
 轮次: 2026-12-26 13:00 JST | 状态: partial
-扫描商品: 4574
-新增商品: 3
+扫描商品: 5139
+新增商品: 1
 降价商品: 1
-详情核查: 40 | 合格: 5 | 成色淘汰: 13 | 已售淘汰: 7 | 未知/核查失败: 15
+详情核查: 40 | 合格: 3 | 成色淘汰: 14 | 已售淘汰: 9 | 未知/核查失败: 14
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
 Rakuma (ラクマ): 正常
 分类低价候选（已详情核查在售/成色，脚本初筛非购买推荐）:
-【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック ¥11,999 | 参考差价 +52.2% | 目立った傷や汚れなし
-https://jp.mercari.com/item/m39086594648
 Apple AirPods Max シルバー ¥19,000 | 参考差价 +51.1% | 目立った傷や汚れなし
 https://jp.mercari.com/item/m68467185419
-Bose QuietComfort Ultra Headphones ¥20,000 | 参考差价 +45.9% | 目立った傷や汚れなし
-https://jp.mercari.com/item/m77800574015
+Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1 ¥4,780 | 参考差价 +49.7% | 新品、未使用
+https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996
+【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック ¥11,999 | 参考差价 +48.0% | 目立った傷や汚れなし
+https://jp.mercari.com/item/m39086594648
 覆盖不完整，请勿将缺失数据视为零。
