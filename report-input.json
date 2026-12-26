@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-26 17:00 JST",
- "finished_at": "2026-12-26 17:48",
+ "run_id": "2026-12-26 18:00 JST",
+ "finished_at": "2026-12-26 18:14",
  "status": "partial",
- "searched_count": 4228,
+ "searched_count": 4543,
  "new_count": 1,
- "drop_count": 0,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4228,
+  "scanned": 4543,
   "checked": 40,
   "qualified": 1,
   "condition": 14,
-  "sold": 7,
-  "unknown": 18
+  "sold": 6,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "AirPods Max",
-   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
-   "price": 24980,
-   "reference": 44175.0,
+   "category": "Technics EAH-AZ100",
+   "title": "【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック",
+   "price": 11999,
+   "reference": 21093.5,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T08:48:51.825121+00:00",
+   "detail_checked_at": "2026-12-26T09:14:36.828171+00:00",
    "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m39086594648"
   }
  ]
 }
