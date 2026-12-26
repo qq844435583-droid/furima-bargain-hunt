@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-27 01:00 JST",
- "finished_at": "2026-12-27 01:52",
+ "run_id": "2026-12-27 02:00 JST",
+ "finished_at": "2026-12-27 02:19",
  "status": "partial",
- "searched_count": 5190,
+ "searched_count": 4431,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 5190,
+  "scanned": 4431,
   "checked": 40,
   "qualified": 1,
-  "condition": 12,
-  "sold": 8,
-  "unknown": 19
+  "condition": 13,
+  "sold": 5,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "Logitech MX Master 3S",
-   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
-   "price": 4780,
-   "reference": 9500,
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5800,
+   "reference": 10494,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-26T16:51:39.444565+00:00",
-   "device_confirmed": false,
+   "detail_checked_at": "2026-12-26T17:18:59.876307+00:00",
+   "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
