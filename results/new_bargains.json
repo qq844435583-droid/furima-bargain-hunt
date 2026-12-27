@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "【美品】☆当日配送☆AirPods Max　USBCモデル",
+   "price_jpy": 29999,
+   "url": "https://item.fril.jp/0be757c741614c7d7a84cfebf0f1e540",
+   "first_seen_at": "2026-12-27T18:38:31.275464+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラのオーディオ機器(ヘッドフォン/イヤフォン)",
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-27T18:48:18.792073+00:00",
+   "price": 29999,
+   "group_median_jpy": 43675.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 30,
+   "reasons": [
+    "29999 <= 70% of reference median 43675 (n=30, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
