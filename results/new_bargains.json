@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "vr",
-   "group": "Meta Quest 3",
-   "query": "Meta Quest 3",
-   "title": "PRISMXR CARINA D1 Quest 3 充電ドック",
-   "price_jpy": 4900,
-   "url": "https://jp.mercari.com/item/m53500277908",
-   "first_seen_at": "2026-12-27T15:38:47.504296+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "未使用に近い",
-   "subcategory": "ゲーム・おもちゃ・グッズ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T15:47:09.134628+00:00",
-   "price": 4900,
-   "group_median_jpy": 84920.0,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 5,
-   "reasons": [
-    "4900 <= 70% of reference median 84920 (n=5, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
