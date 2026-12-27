@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "wired_earphones",
-   "group": "IE300",
-   "query": "Sennheiser IE300",
-   "title": "SENNHEISER ダイナミック密閉型カナルイヤホン IE 300",
-   "price_jpy": 13000,
-   "url": "https://item.fril.jp/869bc0086b0e3bc09f71386207dfccf4",
-   "first_seen_at": "2026-12-27T04:08:31.475824+00:00",
-   "listed_at_text": null,
-   "category_path": "オーディオ機器(ヘッドフォン/イヤフォン)",
-   "available": true,
-   "condition": "未使用に近い",
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T04:18:16.173416+00:00",
-   "price": 13000,
-   "group_median_jpy": 18990,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 17,
-   "reasons": [
-    "13000 <= 70% of reference median 18990 (n=17, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
