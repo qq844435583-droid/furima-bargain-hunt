@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-27 12:00 JST",
- "finished_at": "2026-12-27 12:19",
+ "finished_at": "2026-12-27 12:49",
  "status": "partial",
- "searched_count": 4589,
+ "searched_count": 4662,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4589,
+  "scanned": 4662,
   "checked": 40,
-  "qualified": 2,
-  "condition": 12,
-  "sold": 6,
-  "unknown": 20
+  "qualified": 1,
+  "condition": 14,
+  "sold": 7,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,35 +23,18 @@
    "category": "AirPods Max",
    "title": "Apple AirPods Max 本体",
    "price": 23000,
-   "reference": 44287,
+   "reference": 43132.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-27T03:19:11.401024+00:00",
+   "detail_checked_at": "2026-12-27T03:49:21.811097+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m80846339733"
-  },
-  {
-   "category": "Technics EAH-AZ100",
-   "title": "【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック",
-   "price": 11999,
-   "reference": 22241.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T03:19:18.544174+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m39086594648"
   }
  ]
 }
