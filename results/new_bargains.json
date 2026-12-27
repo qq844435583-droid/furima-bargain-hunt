@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "computers",
-   "group": "Mac mini M4",
-   "query": "Mac mini M4",
-   "title": "Apple Mac mini M4 純正 電源ケーブル",
-   "price_jpy": 3500,
-   "url": "https://jp.mercari.com/item/m62310961838",
-   "first_seen_at": "2026-12-27T13:38:35.664562+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T13:47:01.042936+00:00",
-   "price": 3500,
-   "group_median_jpy": 131180,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 9,
-   "reasons": [
-    "3500 <= 70% of reference median 131180 (n=9, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
