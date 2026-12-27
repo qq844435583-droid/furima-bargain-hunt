@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "vr",
-   "group": "Meta Quest 3",
-   "query": "Meta Quest 3",
-   "title": "【数量限定】 Meta Quest Linkケーブル｜Meta Quest 3/3S/2/Proに対応｜PC VRゲーム",
-   "price_jpy": 12630,
-   "url": "https://item.fril.jp/9e94bde211a4763dbf323ec39ddad17b",
-   "first_seen_at": "2026-12-27T09:38:35.687494+00:00",
-   "listed_at_text": null,
-   "category_path": "他のその他(その他)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "その他",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T09:48:40.061339+00:00",
-   "price": 12630,
-   "group_median_jpy": 62500,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 23,
-   "reasons": [
-    "12630 <= 70% of reference median 62500 (n=23, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
