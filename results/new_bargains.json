@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "pc_parts",
-   "group": "RTX 5080",
-   "query": "RTX 5080",
-   "title": "【新古品】GAINWARD GeForce RTX5080",
-   "price_jpy": 299999,
-   "url": "https://jp.mercari.com/item/m52101256653",
-   "first_seen_at": "2026-12-27T08:08:28.838149+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "未使用に近い",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-27T08:17:35.611046+00:00",
-   "price": 299999,
-   "group_median_jpy": 461751.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "A",
-   "group_count": 8,
-   "reasons": [
-    "299999 <= 70% of reference median 461751 (n=8, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
