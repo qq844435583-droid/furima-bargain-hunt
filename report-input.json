@@ -1,22 +1,40 @@
 {
  "run_id": "2026-12-27 19:00 JST",
- "finished_at": "2026-12-27 19:20",
+ "finished_at": "2026-12-27 19:52",
  "status": "partial",
- "searched_count": 4629,
+ "searched_count": 5173,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4629,
+  "scanned": 5173,
   "checked": 40,
-  "qualified": 0,
-  "condition": 15,
-  "sold": 7,
-  "unknown": 18
+  "qualified": 1,
+  "condition": 16,
+  "sold": 8,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": []
+ "items": [
+  {
+   "category": "Logitech MX Master 3S",
+   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
+   "price": 4780,
+   "reference": 9375.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-27T10:52:49.452230+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996"
+  }
+ ]
 }
