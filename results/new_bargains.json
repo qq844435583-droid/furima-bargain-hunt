@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "vr",
+   "group": "Meta Quest 3",
+   "query": "Meta Quest 3",
+   "title": "【未開封】Meta Quest 3 シリコン接顔部 純正",
+   "price_jpy": 4200,
+   "url": "https://jp.mercari.com/item/m35898967686",
+   "first_seen_at": "2026-12-27T21:38:33.487116+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "ゲーム・おもちゃ・グッズ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-27T21:47:05.667992+00:00",
+   "price": 4200,
+   "group_median_jpy": 84920.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 4,
+   "reasons": [
+    "4200 <= 70% of reference median 84920 (n=4, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
