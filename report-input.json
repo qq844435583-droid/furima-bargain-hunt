@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-28 11:00 JST",
- "finished_at": "2026-12-28 11:21",
+ "finished_at": "2026-12-28 11:49",
  "status": "partial",
- "searched_count": 4492,
+ "searched_count": 4219,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4492,
+  "scanned": 4219,
   "checked": 40,
-  "qualified": 2,
-  "condition": 16,
-  "sold": 5,
-  "unknown": 17
+  "qualified": 1,
+  "condition": 14,
+  "sold": 7,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11019,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-28T02:21:12.680888+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
   {
    "category": "WH-1000XM5",
    "title": "SONY WH-1000XM5 ブラック ワイヤレスヘッドホン",
@@ -47,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T02:21:44.660591+00:00",
+   "detail_checked_at": "2026-12-28T02:49:25.801532+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
