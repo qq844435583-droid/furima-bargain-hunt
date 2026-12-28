@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-29 02:00 JST",
- "finished_at": "2026-12-29 02:20",
+ "finished_at": "2026-12-29 02:51",
  "status": "partial",
- "searched_count": 4441,
+ "searched_count": 4358,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4441,
+  "scanned": 4358,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 2,
   "condition": 18,
   "sold": 4,
-  "unknown": 15
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T17:19:56.033187+00:00",
+   "detail_checked_at": "2026-12-28T17:50:46.419356+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m97440621827"
-  },
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 10956,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-28T17:20:35.210246+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
   },
   {
    "category": "AirPods Max",
@@ -64,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T17:20:57.312808+00:00",
+   "detail_checked_at": "2026-12-28T17:51:41.079875+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "ヘッドフォン/イヤフォン",
