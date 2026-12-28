@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-28 16:00 JST",
- "finished_at": "2026-12-28 16:19",
+ "finished_at": "2026-12-28 16:51",
  "status": "partial",
- "searched_count": 4323,
- "new_count": 0,
+ "searched_count": 4717,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4323,
+  "scanned": 4717,
   "checked": 40,
   "qualified": 1,
-  "condition": 17,
-  "sold": 5,
-  "unknown": 17
+  "condition": 16,
+  "sold": 8,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "AirPods Max",
-   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
-   "price": 24980,
-   "reference": 43350,
+   "category": "Switch 2",
+   "title": "Switch2 プロコン ゼルダの伝説 40周年 アニバーサリーエディション",
+   "price": 14000,
+   "reference": 31000.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "目立った傷や汚れなし",
+   "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T07:19:49.595061+00:00",
+   "detail_checked_at": "2026-12-28T07:50:33.220795+00:00",
    "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/cf33d4488d2c48ce3395bc677a87d45e"
   }
  ]
 }
