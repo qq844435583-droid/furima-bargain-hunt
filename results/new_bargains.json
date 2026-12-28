@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "rakuma",
-   "site_label": "Rakuma (ラクマ)",
-   "category": "computers",
-   "group": "Mac mini M4",
-   "query": "Mac mini M4",
-   "title": "【在庫処分】ISTORA Mac mini M4 専用 VESAマウント ディス",
-   "price_jpy": 3505,
-   "url": "https://item.fril.jp/ce0cd769540dfb7ca3b359929ae8bf7d",
-   "first_seen_at": "2026-12-28T10:38:39.289375+00:00",
-   "listed_at_text": null,
-   "category_path": "PC/タブレット(PC周辺機器)",
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "PC周辺機器",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-28T10:50:55.202403+00:00",
-   "price": 3505,
-   "group_median_jpy": 58540.0,
-   "reference_source": "current_run",
-   "low_confidence": false,
-   "grade": "S",
-   "group_count": 12,
-   "reasons": [
-    "3505 <= 70% of reference median 58540 (n=12, current_run)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
