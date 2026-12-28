@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-28 16:00 JST",
- "finished_at": "2026-12-28 16:51",
+ "run_id": "2026-12-28 17:00 JST",
+ "finished_at": "2026-12-28 17:21",
  "status": "partial",
- "searched_count": 4717,
- "new_count": 1,
+ "searched_count": 4577,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4717,
+  "scanned": 4577,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 2,
   "condition": 16,
-  "sold": 8,
-  "unknown": 15
+  "sold": 5,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,21 +20,38 @@
  },
  "items": [
   {
-   "category": "Switch 2",
-   "title": "Switch2 プロコン ゼルダの伝説 40周年 アニバーサリーエディション",
-   "price": 14000,
-   "reference": 31000.0,
+   "category": "IE200",
+   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
+   "price": 5300,
+   "reference": 10914,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
-   "condition": "新品、未使用",
+   "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T07:50:33.220795+00:00",
+   "detail_checked_at": "2026-12-28T08:21:05.215253+00:00",
    "device_confirmed": true,
    "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/cf33d4488d2c48ce3395bc677a87d45e"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m47343781730"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
+   "price": 24980,
+   "reference": 43350,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T08:21:21.099115+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   }
  ]
 }
