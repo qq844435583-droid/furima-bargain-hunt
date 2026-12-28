@@ -1,16 +1,16 @@
 {
  "run_id": "2026-12-28 18:00 JST",
- "finished_at": "2026-12-28 18:22",
+ "finished_at": "2026-12-28 18:52",
  "status": "partial",
- "searched_count": 4519,
- "new_count": 1,
- "drop_count": 1,
+ "searched_count": 4533,
+ "new_count": 0,
+ "drop_count": 0,
  "strict_stats": {
-  "scanned": 4519,
+  "scanned": 4533,
   "checked": 40,
   "qualified": 1,
-  "condition": 17,
-  "sold": 7,
+  "condition": 19,
+  "sold": 5,
   "unknown": 15
  },
  "platforms": {
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T09:21:54.970453+00:00",
+   "detail_checked_at": "2026-12-28T09:51:17.892666+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
