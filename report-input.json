@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-29 06:00 JST",
- "finished_at": "2026-12-29 06:51",
+ "run_id": "2026-12-29 07:00 JST",
+ "finished_at": "2026-12-29 07:21",
  "status": "partial",
- "searched_count": 4586,
+ "searched_count": 4619,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4586,
+  "scanned": 4619,
   "checked": 40,
-  "qualified": 2,
-  "condition": 19,
-  "sold": 5,
-  "unknown": 14
+  "qualified": 1,
+  "condition": 16,
+  "sold": 6,
+  "unknown": 17
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,35 +23,18 @@
    "category": "Bose QC Ultra",
    "title": "【美品】Bose QuietComfort Ultra Headphones",
    "price": 14800,
-   "reference": 37398,
+   "reference": 38597.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T21:50:34.204412+00:00",
+   "detail_checked_at": "2026-12-28T22:20:32.144212+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m97440621827"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
-   "price": 24980,
-   "reference": 44000,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-28T21:51:29.081437+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "ヘッドフォン/イヤフォン",
-   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   }
  ]
 }
