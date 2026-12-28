@@ -1,16 +1,16 @@
 {
  "run_id": "2026-12-29 05:00 JST",
- "finished_at": "2026-12-29 05:22",
+ "finished_at": "2026-12-29 05:50",
  "status": "partial",
- "searched_count": 4514,
+ "searched_count": 4235,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4514,
+  "scanned": 4235,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 1,
   "condition": 18,
-  "sold": 4,
+  "sold": 5,
   "unknown": 16
  },
  "platforms": {
@@ -22,7 +22,7 @@
   {
    "category": "Bose QC Ultra",
    "title": "【美品】Bose QuietComfort Ultra Headphones",
-   "price": 14600,
+   "price": 14700,
    "reference": 37398,
    "currency": "JPY",
    "eligible": true,
@@ -30,28 +30,11 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T20:21:22.937246+00:00",
+   "detail_checked_at": "2026-12-28T20:49:57.015586+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m97440621827"
-  },
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11061,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-28T20:21:49.536315+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
   }
  ]
 }
