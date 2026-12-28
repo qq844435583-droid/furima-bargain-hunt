@@ -1,4 +1,71 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Bose QC Ultra",
+   "query": "Bose QuietComfort Ultra",
+   "title": "【美品】Bose QuietComfort Ultra Headphones",
+   "price_jpy": 13500,
+   "url": "https://jp.mercari.com/item/m97440621827",
+   "first_seen_at": "2026-12-28T12:08:40.042899+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 19939,
+   "available": true,
+   "condition": "未使用に近い",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T12:15:34.854278+00:00",
+   "price": 13500,
+   "group_median_jpy": 29279.0,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 5,
+   "reasons": [
+    "13500 <= 70% of reference median 29279 (n=5, history_asking_price)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "Apple AirPods Max A2096 ピンク ヘッドホン",
+   "price_jpy": 25000,
+   "url": "https://jp.mercari.com/item/m28999584844",
+   "first_seen_at": "2026-12-28T12:08:40.042899+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 29804,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T12:15:20.843106+00:00",
+   "price": 25000,
+   "group_median_jpy": 49061.0,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 8,
+   "reasons": [
+    "25000 <= 70% of reference median 49061 (n=8, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
