@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-29 00:00 JST",
- "finished_at": "2026-12-29 00:51",
+ "run_id": "2026-12-29 01:00 JST",
+ "finished_at": "2026-12-29 01:21",
  "status": "partial",
- "searched_count": 4710,
+ "searched_count": 4613,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4710,
+  "scanned": 4613,
   "checked": 40,
-  "qualified": 1,
-  "condition": 18,
-  "sold": 5,
-  "unknown": 16
+  "qualified": 2,
+  "condition": 17,
+  "sold": 6,
+  "unknown": 15
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T15:50:37.715781+00:00",
+   "detail_checked_at": "2026-12-28T16:20:42.386476+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m97440621827"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple Airpods Max シルバー ワイヤレスヘッドホン ライトニング",
+   "price": 24980,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T16:21:34.161159+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "ヘッドフォン/イヤフォン",
+   "url": "https://item.fril.jp/dd6b0de269458a7951dd7f848274ed62"
   }
  ]
 }
