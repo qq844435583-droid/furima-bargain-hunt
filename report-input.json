@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-29 07:00 JST",
- "finished_at": "2026-12-29 07:53",
+ "finished_at": "2026-12-29 07:59",
  "status": "partial",
  "searched_count": 5164,
  "new_count": 0,
@@ -8,10 +8,10 @@
  "strict_stats": {
   "scanned": 5164,
   "checked": 40,
-  "qualified": 2,
-  "condition": 16,
-  "sold": 9,
-  "unknown": 13
+  "qualified": 5,
+  "condition": 18,
+  "sold": 13,
+  "unknown": 4
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Airpods Max 値引き不可",
+   "price": 16300,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T22:58:46.076049+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z540462928"
+  },
   {
    "category": "Bose QC Ultra",
    "title": "【美品】Bose QuietComfort Ultra Headphones",
@@ -30,11 +47,45 @@
    "available": true,
    "condition": "未使用に近い",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T22:52:58.278567+00:00",
+   "detail_checked_at": "2026-12-28T22:59:00.317699+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m97440621827"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "AirPods Max Lightning シルバー",
+   "price": 21300,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T22:59:14.842967+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712164964"
+  },
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max スペースグレイ ワイヤレスヘッドホン",
+   "price": 21600,
+   "reference": 44000,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-28T22:59:17.117256+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": null,
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z750679650"
   },
   {
    "category": "Logitech MX Master 3S",
@@ -47,7 +98,7 @@
    "available": true,
    "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-28T22:53:34.398175+00:00",
+   "detail_checked_at": "2026-12-28T22:59:42.458151+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "その他",
