@@ -1,22 +1,40 @@
 {
  "run_id": "2026-12-29 22:00 JST",
- "finished_at": "2026-12-29 22:21",
+ "finished_at": "2026-12-29 22:52",
  "status": "partial",
- "searched_count": 4411,
- "new_count": 3,
- "drop_count": 0,
+ "searched_count": 4690,
+ "new_count": 5,
+ "drop_count": 2,
  "strict_stats": {
-  "scanned": 4411,
+  "scanned": 4690,
   "checked": 40,
-  "qualified": 0,
+  "qualified": 1,
   "condition": 13,
-  "sold": 7,
-  "unknown": 20
+  "sold": 8,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": []
+ "items": [
+  {
+   "category": "AirPods Max",
+   "title": "Apple AirPods Max 本体　第一世代ブルー",
+   "price": 28000,
+   "reference": 53530.5,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-29T13:52:46.168906+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m62760211978"
+  }
+ ]
 }
