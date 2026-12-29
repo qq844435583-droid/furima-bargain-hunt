@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "computers",
-   "group": "Mac mini M4",
-   "query": "Mac mini M4",
-   "title": "美品 Apple Mac mini M4 16GB SSD256GB 初期化済",
-   "price_jpy": 91000,
-   "url": "https://jp.mercari.com/item/m73206388778",
-   "first_seen_at": "2026-12-29T01:38:37.872014+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "スマホ・タブレット・パソコン",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-29T01:47:16.149478+00:00",
-   "price": 91000,
-   "group_median_jpy": 138945.5,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "A",
-   "group_count": 6,
-   "reasons": [
-    "91000 <= 70% of reference median 138945 (n=6, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
