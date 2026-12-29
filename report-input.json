@@ -1,74 +1,22 @@
 {
  "run_id": "2026-12-29 23:00 JST",
- "finished_at": "2026-12-29 23:22",
+ "finished_at": "2026-12-29 23:50",
  "status": "partial",
- "searched_count": 4510,
+ "searched_count": 4245,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4510,
+  "scanned": 4245,
   "checked": 40,
-  "qualified": 3,
-  "condition": 13,
-  "sold": 6,
-  "unknown": 18
+  "qualified": 0,
+  "condition": 14,
+  "sold": 7,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": [
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11011.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-29T14:21:37.458223+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "【美品】AirPods Max（USB-C）ミッドナイト本体",
-   "price": 30000,
-   "reference": 59769,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-29T14:21:48.668253+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m61741012931"
-  },
-  {
-   "category": "AirPods Max",
-   "title": "【美品】AirPods Max - スカイブルー（USB-C)",
-   "price": 30000,
-   "reference": 59769,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-29T14:21:55.530647+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m65474588192"
-  }
- ]
+ "items": []
 }
