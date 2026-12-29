@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "rakuma",
+   "site_label": "Rakuma (ラクマ)",
+   "category": "vr",
+   "group": "Meta Quest 3S",
+   "query": "Meta Quest 3S",
+   "title": "AMVR RGB 充電ドックMeta Quest 3/Quest 3Sに対応、磁",
+   "price_jpy": 11422,
+   "url": "https://item.fril.jp/b3a79d82cc48948a04b41742e0ce66ae",
+   "first_seen_at": "2026-12-29T00:38:35.734062+00:00",
+   "listed_at_text": null,
+   "category_path": "スマホ/家電/カメラ その他(その他)",
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "その他",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-29T00:49:19.973096+00:00",
+   "price": 11422,
+   "group_median_jpy": 51970,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 45,
+   "reasons": [
+    "11422 <= 70% of reference median 51970 (n=45, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
