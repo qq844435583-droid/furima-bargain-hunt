@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "Apple AirPods Pro 第2世代 充電ケース 本体のみ 動作確認済み",
+   "price_jpy": 3333,
+   "url": "https://jp.mercari.com/item/m95669504484",
+   "first_seen_at": "2026-12-29T17:08:40.520203+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-29T17:16:55.789908+00:00",
+   "price": 3333,
+   "group_median_jpy": 8954.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 2,
+   "reasons": [
+    "3333 <= 70% of reference median 8954 (n=2, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
