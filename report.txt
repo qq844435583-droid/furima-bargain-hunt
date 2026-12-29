@@ -1,15 +1,15 @@
-二手监控 | 2026-12-29 22:59 JST
-轮次: 2026-12-29 22:00 JST | 状态: partial
-扫描商品: 4690
+二手监控 | 2026-12-29 23:22 JST
+轮次: 2026-12-29 23:00 JST | 状态: partial
+扫描商品: 4510
 新增商品: 0
-降价商品: 2
-详情核查: 40 | 合格: 9 | 成色淘汰: 14 | 已售淘汰: 13 | 未知/核查失败: 4
+降价商品: 0
+详情核查: 40 | 合格: 3 | 成色淘汰: 13 | 已售淘汰: 6 | 未知/核查失败: 18
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
 Rakuma (ラクマ): 正常
 分类低价候选（已详情核查在售/成色，脚本初筛非购买推荐）:
-Airpods Max 値引き不可 ¥16,300 | 参考差价 +62.8% | 目立った傷や汚れなし
-https://paypayfleamarket.yahoo.co.jp/item/z540462928
-BOSE QC QuietComfort Ultra Headphones ブラック ワイヤレスヘッドホン ノイズキャンセリング ¥18,500 | 参考差价 +45.6% | 目立った傷や汚れなし
-https://paypayfleamarket.yahoo.co.jp/item/z750148806
+「接触不良あり」 SENNHEISER IE200 有線イヤホン ¥5,300 | 参考差价 +51.9% | 目立った傷や汚れなし
+https://jp.mercari.com/item/m47343781730
+【美品】AirPods Max（USB-C）ミッドナイト本体 ¥30,000 | 参考差价 +49.8% | 目立った傷や汚れなし
+https://jp.mercari.com/item/m61741012931
 覆盖不完整，请勿将缺失数据视为零。
