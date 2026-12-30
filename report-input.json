@@ -1,16 +1,16 @@
 {
  "run_id": "2026-12-30 12:00 JST",
- "finished_at": "2026-12-30 12:21",
+ "finished_at": "2026-12-30 12:51",
  "status": "partial",
- "searched_count": 4574,
- "new_count": 0,
+ "searched_count": 4607,
+ "new_count": 3,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4574,
+  "scanned": 4607,
   "checked": 40,
   "qualified": 0,
-  "condition": 13,
-  "sold": 7,
+  "condition": 14,
+  "sold": 6,
   "unknown": 20
  },
  "platforms": {
