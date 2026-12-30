@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "cameras",
-   "group": "Fujifilm X100VI",
-   "query": "FUJIFILM X100VI",
-   "title": "FUJIFILM x100vi アダプターリング ブラック 49mm",
-   "price_jpy": 2990,
-   "url": "https://jp.mercari.com/item/m34490338148",
-   "first_seen_at": "2026-12-30T08:08:39.570962+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "新品、未使用",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-30T08:17:59.403314+00:00",
-   "price": 2990,
-   "group_median_jpy": 289591.5,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 3,
-   "reasons": [
-    "2990 <= 70% of reference median 289591 (n=3, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
