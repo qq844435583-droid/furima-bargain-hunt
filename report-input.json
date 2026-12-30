@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-30 20:00 JST",
- "finished_at": "2026-12-30 20:51",
+ "run_id": "2026-12-30 21:00 JST",
+ "finished_at": "2026-12-30 21:21",
  "status": "partial",
- "searched_count": 4381,
- "new_count": 0,
+ "searched_count": 4339,
+ "new_count": 3,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4381,
+  "scanned": 4339,
   "checked": 40,
   "qualified": 1,
-  "condition": 11,
-  "sold": 7,
+  "condition": 12,
+  "sold": 6,
   "unknown": 21
  },
  "platforms": {
@@ -20,21 +20,21 @@
  },
  "items": [
   {
-   "category": "HD650",
-   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
-   "price": 11999,
-   "reference": 24676,
+   "category": "Bose QC Ultra",
+   "title": "Bose QuietComfort ULTRA Headphones 第1世代",
+   "price": 19555,
+   "reference": 38850.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-30T11:50:55.719734+00:00",
+   "detail_checked_at": "2026-12-30T12:21:16.110434+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m46823439810"
+   "url": "https://jp.mercari.com/item/m26248273602"
   }
  ]
 }
