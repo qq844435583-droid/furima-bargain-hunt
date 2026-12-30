@@ -1,40 +1,22 @@
 {
- "run_id": "2026-12-30 14:00 JST",
- "finished_at": "2026-12-30 14:52",
+ "run_id": "2026-12-30 15:00 JST",
+ "finished_at": "2026-12-30 15:21",
  "status": "partial",
- "searched_count": 4341,
- "new_count": 4,
- "drop_count": 0,
+ "searched_count": 4311,
+ "new_count": 1,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4341,
+  "scanned": 4311,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 0,
   "condition": 13,
-  "sold": 6,
-  "unknown": 20
+  "sold": 8,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
   "Mercari (メルカリ)": "正常",
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
- "items": [
-  {
-   "category": "HD650",
-   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
-   "price": 10000,
-   "reference": 24676,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-30T05:51:31.354615+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m46823439810"
-  }
- ]
+ "items": []
 }
