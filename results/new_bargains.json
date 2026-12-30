@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "peripherals",
+   "group": "Logitech MX Master 3S",
+   "query": "MX Master 3S",
+   "title": "Logicool MX Master 3S for Mac スペースグレー 本体",
+   "price_jpy": 6800,
+   "url": "https://jp.mercari.com/item/m95682005694",
+   "first_seen_at": "2026-12-30T16:38:41.639874+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-30T16:48:44.428448+00:00",
+   "price": 6800,
+   "group_median_jpy": 10745.5,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 14,
+   "reasons": [
+    "6800 <= 70% of reference median 10745 (n=14, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
