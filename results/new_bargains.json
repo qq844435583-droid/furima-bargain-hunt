@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Pro",
+   "query": "AirPods Pro",
+   "title": "美品 Apple AirPods pro 本体 ケース 動作確認済 アップル",
+   "price_jpy": 3490,
+   "url": "https://jp.mercari.com/item/m82039778620",
+   "first_seen_at": "2026-12-30T00:08:38.617939+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-30T00:16:41.390775+00:00",
+   "price": 3490,
+   "group_median_jpy": 8954.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 2,
+   "reasons": [
+    "3490 <= 70% of reference median 8954 (n=2, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
