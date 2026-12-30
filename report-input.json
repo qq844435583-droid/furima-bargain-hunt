@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-30 14:00 JST",
- "finished_at": "2026-12-30 14:21",
+ "finished_at": "2026-12-30 14:52",
  "status": "partial",
- "searched_count": 4533,
- "new_count": 2,
+ "searched_count": 4341,
+ "new_count": 4,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4533,
+  "scanned": 4341,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 1,
   "condition": 13,
   "sold": 6,
-  "unknown": 19
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,38 +20,21 @@
  },
  "items": [
   {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11026,
+   "category": "HD650",
+   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
+   "price": 10000,
+   "reference": 24676,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-30T05:21:14.587048+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
-  {
-   "category": "Insta360 X3",
-   "title": "【新品・送料無料】軽量中空彫刻デザイン: 両側に中空彫刻を採用した insta360 X3 用ケージは、右側に 1/4",
-   "price": 3578,
-   "reference": 6800,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-30T05:21:17.943226+00:00",
+   "detail_checked_at": "2026-12-30T05:51:31.354615+00:00",
    "device_confirmed": false,
    "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/39d343db516b1a660489199f3dab73fa"
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m46823439810"
   }
  ]
 }
