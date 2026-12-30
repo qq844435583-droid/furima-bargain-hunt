@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-30 21:00 JST",
- "finished_at": "2026-12-30 21:52",
+ "run_id": "2026-12-30 22:00 JST",
+ "finished_at": "2026-12-30 22:19",
  "status": "partial",
- "searched_count": 4910,
- "new_count": 0,
+ "searched_count": 4301,
+ "new_count": 2,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4910,
+  "scanned": 4301,
   "checked": 40,
-  "qualified": 1,
-  "condition": 12,
-  "sold": 5,
-  "unknown": 22
+  "qualified": 2,
+  "condition": 10,
+  "sold": 7,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,18 +23,35 @@
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort ULTRA Headphones 第1世代",
    "price": 19555,
-   "reference": 37800,
+   "reference": 38850.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-30T12:51:53.768734+00:00",
+   "detail_checked_at": "2026-12-30T13:19:06.559179+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m26248273602"
+  },
+  {
+   "category": "Bose QC Ultra",
+   "title": "Bose QuietComfort Ultra Headphones",
+   "price": 20000,
+   "reference": 38850.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-30T13:19:13.939228+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m58410982796"
   }
  ]
 }
