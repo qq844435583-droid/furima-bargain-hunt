@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "Insta360 X4",
+   "query": "Insta360 X4",
+   "title": "Insta360 X4 Quick Reader",
+   "price_jpy": 4000,
+   "url": "https://jp.mercari.com/item/m38537124167",
+   "first_seen_at": "2026-12-31T02:38:43.862846+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T02:47:02.367091+00:00",
+   "price": 4000,
+   "group_median_jpy": 41686,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 3,
+   "reasons": [
+    "4000 <= 70% of reference median 41686 (n=3, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }

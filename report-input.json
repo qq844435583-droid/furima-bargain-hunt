@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-31 11:00 JST",
- "finished_at": "2026-12-31 11:22",
+ "finished_at": "2026-12-31 11:51",
  "status": "partial",
- "searched_count": 4507,
- "new_count": 0,
+ "searched_count": 4336,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4507,
+  "scanned": 4336,
   "checked": 40,
-  "qualified": 3,
+  "qualified": 2,
   "condition": 10,
   "sold": 7,
-  "unknown": 20
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,55 +20,38 @@
  },
  "items": [
   {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11426,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T02:21:41.717039+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
-  {
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort Ultra Headphones 第1世代",
    "price": 19000,
-   "reference": 36691,
+   "reference": 37739,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T02:22:06.421469+00:00",
+   "detail_checked_at": "2026-12-31T02:50:53.444135+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m62826219900"
   },
   {
-   "category": "Bose QC Ultra",
-   "title": "Bose QuietComfort Ultra Headphones",
-   "price": 20000,
-   "reference": 36691,
+   "category": "Technics EAH-AZ100",
+   "title": "Technics EAH-AZ100 ワイヤレスイヤホン",
+   "price": 15000,
+   "reference": 27781,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T02:22:17.446597+00:00",
+   "detail_checked_at": "2026-12-31T02:51:05.563603+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m58410982796"
+   "url": "https://jp.mercari.com/item/m32150487898"
   }
  ]
 }
