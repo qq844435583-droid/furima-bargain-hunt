@@ -1,17 +1,17 @@
 {
- "run_id": "2026-12-31 12:00 JST",
- "finished_at": "2026-12-31 12:51",
+ "run_id": "2026-12-31 13:00 JST",
+ "finished_at": "2026-12-31 13:22",
  "status": "partial",
- "searched_count": 4602,
- "new_count": 0,
+ "searched_count": 4621,
+ "new_count": 5,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4602,
+  "scanned": 4621,
   "checked": 40,
-  "qualified": 1,
-  "condition": 12,
+  "qualified": 5,
+  "condition": 11,
   "sold": 8,
-  "unknown": 19
+  "unknown": 16
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,40 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "Technics EAH-AZ100",
+   "title": "【美品】Technics EAH-AZ100 左イヤホン ブラック",
+   "price": 10980,
+   "reference": 24269.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T04:21:55.433737+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m71561407090"
+  },
+  {
+   "category": "Technics EAH-AZ100",
+   "title": "【美品】Technics EAH-AZ100 右イヤホン ブラック",
+   "price": 10980,
+   "reference": 24269.0,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T04:22:02.266622+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m65622359207"
+  },
   {
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort Ultra Headphones 第1世代",
@@ -30,11 +64,45 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T03:50:53.765729+00:00",
+   "detail_checked_at": "2026-12-31T04:22:25.382052+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m62826219900"
+  },
+  {
+   "category": "Technics EAH-AZ80",
+   "title": "【美品】Technics EAH-AZ80 左イヤホン シルバー",
+   "price": 5980,
+   "reference": 11008,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T04:22:44.771370+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m98149613888"
+  },
+  {
+   "category": "Technics EAH-AZ80",
+   "title": "【美品】Technics EAH-AZ80 右イヤホン シルバー",
+   "price": 5980,
+   "reference": 11008,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T04:22:53.368619+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m30837623016"
   }
  ]
 }
