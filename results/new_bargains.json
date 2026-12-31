@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "computers",
+   "group": "Mac mini M4",
+   "query": "Mac mini M4",
+   "title": "Mac mini M4 VESAマウント＋増設プレート セット",
+   "price_jpy": 3999,
+   "url": "https://jp.mercari.com/item/m60399437795",
+   "first_seen_at": "2026-12-31T16:38:48.962812+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T16:49:00.788306+00:00",
+   "price": 3999,
+   "group_median_jpy": 138945.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "3999 <= 70% of reference median 138945 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
