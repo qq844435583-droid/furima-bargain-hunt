@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-31 22:00 JST",
- "finished_at": "2026-12-31 22:20",
+ "finished_at": "2026-12-31 22:52",
  "status": "partial",
- "searched_count": 4247,
- "new_count": 1,
+ "searched_count": 4680,
+ "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4247,
+  "scanned": 4680,
   "checked": 40,
-  "qualified": 2,
+  "qualified": 1,
   "condition": 12,
-  "sold": 7,
-  "unknown": 19
+  "sold": 9,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,35 +23,18 @@
    "category": "Technics EAH-AZ80",
    "title": "【美品】Technics EAH-AZ80 左イヤホン シルバー",
    "price": 5980,
-   "reference": 11269.5,
+   "reference": 11532,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T13:20:09.812082+00:00",
+   "detail_checked_at": "2026-12-31T13:52:03.194909+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m98149613888"
-  },
-  {
-   "category": "Technics EAH-AZ80",
-   "title": "【美品】Technics EAH-AZ80 右イヤホン シルバー",
-   "price": 5980,
-   "reference": 11269.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T13:20:16.663848+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m30837623016"
   }
  ]
 }
