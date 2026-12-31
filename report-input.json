@@ -1,16 +1,16 @@
 {
- "run_id": "2026-12-31 11:00 JST",
- "finished_at": "2026-12-31 11:51",
+ "run_id": "2026-12-31 12:00 JST",
+ "finished_at": "2026-12-31 12:22",
  "status": "partial",
- "searched_count": 4336,
+ "searched_count": 4670,
  "new_count": 1,
- "drop_count": 0,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4336,
+  "scanned": 4670,
   "checked": 40,
-  "qualified": 2,
-  "condition": 10,
-  "sold": 7,
+  "qualified": 1,
+  "condition": 12,
+  "sold": 6,
   "unknown": 21
  },
  "platforms": {
@@ -23,35 +23,18 @@
    "category": "Bose QC Ultra",
    "title": "Bose QuietComfort Ultra Headphones 第1世代",
    "price": 19000,
-   "reference": 37739,
+   "reference": 37739.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T02:50:53.444135+00:00",
+   "detail_checked_at": "2026-12-31T03:21:51.125877+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m62826219900"
-  },
-  {
-   "category": "Technics EAH-AZ100",
-   "title": "Technics EAH-AZ100 ワイヤレスイヤホン",
-   "price": 15000,
-   "reference": 27781,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T02:51:05.563603+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m32150487898"
   }
  ]
 }
