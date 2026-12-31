@@ -1,37 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Bose QC Ultra",
-   "query": "Bose QuietComfort Ultra",
-   "title": "【高音質】　Bose QuietComfort Ultra Headphones",
-   "price_jpy": 17000,
-   "url": "https://jp.mercari.com/item/m29816400531",
-   "first_seen_at": "2026-12-31T06:08:49.414610+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T06:16:29.196252+00:00",
-   "price": 17000,
-   "group_median_jpy": 37398,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 7,
-   "reasons": [
-    "17000 <= 70% of reference median 37398 (n=7, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
