@@ -1,4 +1,70 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "Technics EAH-AZ100",
+   "query": "Technics EAH-AZ100",
+   "title": "Technics EAH-AZ100 ワイヤレスイヤホン",
+   "price_jpy": 12000,
+   "url": "https://jp.mercari.com/item/m32150487898",
+   "first_seen_at": "2026-12-31T09:08:59.831219+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "price_drop_from": 15725,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T09:18:14.335166+00:00",
+   "price": 12000,
+   "group_median_jpy": 23849.5,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 8,
+   "reasons": [
+    "12000 <= 70% of reference median 23849 (n=8, current_run)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "bluetooth_earphones",
+   "group": "AirPods Max",
+   "query": "AirPods Max",
+   "title": "AirPods Max スカイブルー",
+   "price_jpy": 27500,
+   "url": "https://jp.mercari.com/item/m43343792519",
+   "first_seen_at": "2026-12-31T09:08:59.831219+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2026-12-31T09:16:39.383996+00:00",
+   "price": 27500,
+   "group_median_jpy": 41723,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "A",
+   "group_count": 11,
+   "reasons": [
+    "27500 <= 70% of reference median 41723 (n=11, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
