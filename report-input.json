@@ -1,17 +1,17 @@
 {
  "run_id": "2026-12-31 23:00 JST",
- "finished_at": "2026-12-31 23:23",
+ "finished_at": "2026-12-31 23:50",
  "status": "partial",
- "searched_count": 4462,
- "new_count": 3,
+ "searched_count": 4191,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4462,
+  "scanned": 4191,
   "checked": 40,
-  "qualified": 2,
-  "condition": 12,
-  "sold": 6,
-  "unknown": 20
+  "qualified": 1,
+  "condition": 13,
+  "sold": 8,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "IE200",
-   "title": "「接触不良あり」 SENNHEISER IE200 有線イヤホン",
-   "price": 5300,
-   "reference": 11426.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T14:22:55.981820+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m47343781730"
-  },
   {
    "category": "Technics EAH-AZ80",
    "title": "【美品】Technics EAH-AZ80 左イヤホン シルバー",
@@ -47,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T14:23:24.568537+00:00",
+   "detail_checked_at": "2026-12-31T14:50:28.149649+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
