@@ -1,17 +1,17 @@
 {
- "run_id": "2027-01-01 02:00 JST",
- "finished_at": "2027-01-01 02:52",
+ "run_id": "2027-01-01 03:00 JST",
+ "finished_at": "2027-01-01 03:21",
  "status": "partial",
- "searched_count": 4413,
+ "searched_count": 4295,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4413,
+  "scanned": 4295,
   "checked": 40,
-  "qualified": 3,
-  "condition": 14,
-  "sold": 6,
-  "unknown": 17
+  "qualified": 1,
+  "condition": 12,
+  "sold": 7,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "HD650",
-   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
-   "price": 11999,
-   "reference": 26219.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T17:52:07.893369+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m46823439810"
-  },
   {
    "category": "Technics EAH-AZ80",
    "title": "【美品】Technics EAH-AZ80 左イヤホン シルバー",
@@ -47,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T17:52:33.590031+00:00",
+   "detail_checked_at": "2026-12-31T18:21:17.035440+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m98149613888"
-  },
-  {
-   "category": "HD650",
-   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
-   "price": 13980,
-   "reference": 26219.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T17:52:47.424279+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m40346513353"
   }
  ]
 }
