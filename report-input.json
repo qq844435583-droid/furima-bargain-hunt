@@ -1,16 +1,16 @@
 {
  "run_id": "2027-01-01 10:00 JST",
- "finished_at": "2027-01-01 10:21",
+ "finished_at": "2027-01-01 10:53",
  "status": "partial",
- "searched_count": 4286,
+ "searched_count": 4687,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4286,
+  "scanned": 4687,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 2,
   "condition": 13,
-  "sold": 7,
+  "sold": 6,
   "unknown": 19
  },
  "platforms": {
@@ -30,11 +30,28 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T01:20:22.762758+00:00",
+   "detail_checked_at": "2027-01-01T01:52:41.868831+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m48930269388"
+  },
+  {
+   "category": "WH-1000XM4",
+   "title": "SONY WH-1000XM4 LIMITED EDITION",
+   "price": 5000,
+   "reference": 12585,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T01:52:50.215124+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m40428264263"
   }
  ]
 }
