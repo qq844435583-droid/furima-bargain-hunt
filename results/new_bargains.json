@@ -1,4 +1,69 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "GoPro HERO13 Black",
+   "query": "GoPro HERO13 Black",
+   "title": "Enduro バッテリー HERO13 Black AEBAT-001 国内正規",
+   "price_jpy": 2000,
+   "url": "https://jp.mercari.com/item/m64024542055",
+   "first_seen_at": "2027-01-01T16:38:39.452205+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T16:49:05.589123+00:00",
+   "price": 2000,
+   "group_median_jpy": 6797,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 9,
+   "reasons": [
+    "2000 <= 70% of reference median 6797 (n=9, current_run)"
+   ],
+   "description_checked": true
+  },
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "cameras",
+   "group": "GoPro HERO13 Black",
+   "query": "GoPro HERO13 Black",
+   "title": "GoPro Enduro Battery バッテリー HERO13 Black",
+   "price_jpy": 2390,
+   "url": "https://jp.mercari.com/item/m41377841444",
+   "first_seen_at": "2027-01-01T16:38:39.452205+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T16:48:58.537931+00:00",
+   "price": 2390,
+   "group_median_jpy": 6797,
+   "reference_source": "current_run",
+   "low_confidence": false,
+   "grade": "S",
+   "group_count": 9,
+   "reasons": [
+    "2390 <= 70% of reference median 6797 (n=9, current_run)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
