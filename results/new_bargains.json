@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "computers",
+   "group": "Mac mini M4",
+   "query": "Mac mini M4",
+   "title": "ORICO mac mini M4/M6 MiniDock VS10 本体",
+   "price_jpy": 6800,
+   "url": "https://jp.mercari.com/item/m91846737011",
+   "first_seen_at": "2027-01-01T22:38:37.700054+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T22:49:04.569451+00:00",
+   "price": 6800,
+   "group_median_jpy": 138945.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "S",
+   "group_count": 7,
+   "reasons": [
+    "6800 <= 70% of reference median 138945 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
