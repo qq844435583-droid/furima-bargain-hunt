@@ -1,9 +1,9 @@
-二手监控 | 2027-01-01 13:53 JST
-轮次: 2027-01-01 13:00 JST | 状态: partial
-扫描商品: 5160
-新增商品: 2
-降价商品: 0
-详情核查: 40 | 合格: 3 | 成色淘汰: 11 | 已售淘汰: 7 | 未知/核查失败: 19
+二手监控 | 2027-01-01 14:21 JST
+轮次: 2027-01-01 14:00 JST | 状态: partial
+扫描商品: 4426
+新增商品: 1
+降价商品: 2
+详情核查: 40 | 合格: 5 | 成色淘汰: 9 | 已售淘汰: 5 | 未知/核查失败: 21
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
 Rakuma (ラクマ): 正常
@@ -12,6 +12,10 @@ Technics EAH-AZ80 シルバー 左右イヤホンと付属品 ¥3,999 | 参考�
 https://jp.mercari.com/item/m48930269388
 SONY WH-1000XM4 LIMITED EDITION ¥5,100 | 参考差价 +61.1% | 目立った傷や汚れなし
 https://jp.mercari.com/item/m40428264263
-Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1 ¥4,780 | 参考差价 +48.3% | 新品、未使用
-https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996
+「接触不良あり」 SENNHEISER IE200 有線イヤホン ¥5,300 | 参考差价 +54.1% | 目立った傷や汚れなし
+https://jp.mercari.com/item/m47343781730
+【新品・送料無料】軽量中空彫刻デザイン: 両側に中空彫刻を採用した insta360 X3 用ケージは、右側に 1/4 ¥3,578 | 参考差价 +47.4% | 新品、未使用
+https://item.fril.jp/39d343db516b1a660489199f3dab73fa
+Palit GeForce RTX 5080 GamingPro 本体 ¥279,999 | 参考差价 +47.1% | 目立った傷や汚れなし
+https://jp.mercari.com/item/m41840454617
 覆盖不完整，请勿将缺失数据视为零。
