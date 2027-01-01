@@ -1,4 +1,37 @@
 {
  "run_at": null,
- "bargains": []
+ "bargains": [
+  {
+   "site": "mercari",
+   "site_label": "Mercari (メルカリ)",
+   "category": "pc_parts",
+   "group": "RTX 5070",
+   "query": "RTX 5070",
+   "title": "COLORFUL GeForce RTX 5070 グラフィックボード",
+   "price_jpy": 159880,
+   "url": "https://jp.mercari.com/item/m54501319849",
+   "first_seen_at": "2027-01-01T13:38:40.174890+00:00",
+   "listed_at_text": null,
+   "category_path": null,
+   "available": true,
+   "condition": "新品、未使用",
+   "subcategory": "スマホ・タブレット・パソコン",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "eligible": true,
+   "sold": false,
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T13:48:32.308666+00:00",
+   "price": 159880,
+   "group_median_jpy": 251864.5,
+   "reference_source": "history_asking_price",
+   "low_confidence": true,
+   "grade": "A",
+   "group_count": 7,
+   "reasons": [
+    "159880 <= 70% of reference median 251864 (n=7, history_asking_price)"
+   ],
+   "description_checked": true
+  }
+ ]
 }
