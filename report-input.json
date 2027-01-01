@@ -1,17 +1,17 @@
 {
  "run_id": "2027-01-01 19:00 JST",
- "finished_at": "2027-01-01 19:21",
+ "finished_at": "2027-01-01 19:54",
  "status": "partial",
- "searched_count": 4610,
- "new_count": 0,
+ "searched_count": 5187,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4610,
+  "scanned": 5187,
   "checked": 40,
-  "qualified": 2,
-  "condition": 11,
-  "sold": 8,
-  "unknown": 19
+  "qualified": 3,
+  "condition": 10,
+  "sold": 9,
+  "unknown": 18
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T10:20:25.485694+00:00",
+   "detail_checked_at": "2027-01-01T10:53:36.041814+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,11 +47,28 @@
    "available": true,
    "condition": "新品、未使用",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T10:20:38.308054+00:00",
+   "detail_checked_at": "2027-01-01T10:53:51.448833+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m80695232070"
+  },
+  {
+   "category": "Logitech MX Master 3S",
+   "title": "Logitech G PRO X SUPERLIGHT 2 MX Master 3S 3 Anywhere VGN VXE R1",
+   "price": 4780,
+   "reference": 9250,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "新品、未使用",
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T10:54:03.286824+00:00",
+   "device_confirmed": false,
+   "accessory_only": false,
+   "subcategory": "その他",
+   "url": "https://item.fril.jp/240e9dbbda36eb4a13e9f24ee46c2996"
   }
  ]
 }
