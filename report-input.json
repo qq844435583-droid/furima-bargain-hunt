@@ -1,17 +1,17 @@
 {
- "run_id": "2027-01-01 14:00 JST",
- "finished_at": "2027-01-01 14:51",
+ "run_id": "2027-01-01 15:00 JST",
+ "finished_at": "2027-01-01 15:21",
  "status": "partial",
- "searched_count": 4449,
- "new_count": 0,
+ "searched_count": 4414,
+ "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4449,
+  "scanned": 4414,
   "checked": 40,
-  "qualified": 3,
-  "condition": 9,
-  "sold": 9,
-  "unknown": 19
+  "qualified": 2,
+  "condition": 10,
+  "sold": 7,
+  "unknown": 21
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -23,14 +23,14 @@
    "category": "Technics EAH-AZ80",
    "title": "Technics EAH-AZ80 シルバー 左右イヤホンと付属品",
    "price": 3999,
-   "reference": 10488,
+   "reference": 10488.0,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T05:50:37.102971+00:00",
+   "detail_checked_at": "2027-01-01T06:20:46.954842+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -39,7 +39,7 @@
   {
    "category": "WH-1000XM4",
    "title": "SONY WH-1000XM4 LIMITED EDITION",
-   "price": 5200,
+   "price": 5300,
    "reference": 13110,
    "currency": "JPY",
    "eligible": true,
@@ -47,28 +47,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T05:50:47.398707+00:00",
+   "detail_checked_at": "2027-01-01T06:21:03.893948+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m40428264263"
-  },
-  {
-   "category": "HD650",
-   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
-   "price": 11999,
-   "reference": 26009.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2027-01-01T05:50:59.812174+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m46823439810"
   }
  ]
 }
