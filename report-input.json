@@ -1,16 +1,16 @@
 {
- "run_id": "2027-01-02 06:00 JST",
- "finished_at": "2027-01-02 06:51",
+ "run_id": "2027-01-02 07:00 JST",
+ "finished_at": "2027-01-02 07:20",
  "status": "partial",
- "searched_count": 4582,
+ "searched_count": 4616,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4582,
+  "scanned": 4616,
   "checked": 40,
-  "qualified": 3,
-  "condition": 12,
-  "sold": 6,
+  "qualified": 1,
+  "condition": 11,
+  "sold": 9,
   "unknown": 19
  },
  "platforms": {
@@ -19,23 +19,6 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
-  {
-   "category": "Technics EAH-AZ80",
-   "title": "Technics EAH-AZ80 シルバー 左右イヤホンと付属品",
-   "price": 4099,
-   "reference": 10488,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2027-01-01T21:50:31.069748+00:00",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m48930269388"
-  },
   {
    "category": "WH-1000XM4",
    "title": "SONY WH-1000XM4 LIMITED EDITION",
@@ -47,28 +30,11 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T21:51:12.888306+00:00",
+   "detail_checked_at": "2027-01-01T22:20:49.003428+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
    "url": "https://jp.mercari.com/item/m40428264263"
-  },
-  {
-   "category": "Meta Quest 3",
-   "title": "Meta Quest 3用度付きレンズ、ブルーライトカット近視レンズ、クイック分解マグネット式眼鏡フレーム、Quest",
-   "price": 7080,
-   "reference": 12685.0,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2027-01-01T21:51:13.917004+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "その他",
-   "url": "https://item.fril.jp/56bc44a17887f2e2ed177dc980efedd5"
   }
  ]
 }
