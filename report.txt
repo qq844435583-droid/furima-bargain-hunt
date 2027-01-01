@@ -1,21 +1,17 @@
-二手监控 | 2027-01-02 02:21 JST
+二手监控 | 2027-01-02 02:51 JST
 轮次: 2027-01-02 02:00 JST | 状态: partial
-扫描商品: 4529
+扫描商品: 4449
 新增商品: 1
 降价商品: 0
-详情核查: 40 | 合格: 5 | 成色淘汰: 10 | 已售淘汰: 6 | 未知/核查失败: 19
+详情核查: 40 | 合格: 3 | 成色淘汰: 10 | 已售淘汰: 6 | 未知/核查失败: 21
 Mercari (メルカリ): 正常
 PayPay Furima (PayPayフリマ): 限流，覆盖不足
 Rakuma (ラクマ): 正常
 分类低价候选（已详情核查在售/成色，脚本初筛非购买推荐）:
-andaash 2000ARCHIVES X BIBI AirPods Max ¥14,999 | 参考差价 +64.2% | 新品、未使用
+andaash 2000ARCHIVES X BIBI AirPods Max ¥14,999 | 参考差价 +61.9% | 新品、未使用
 https://jp.mercari.com/item/m80695232070
 Technics EAH-AZ80 シルバー 左右イヤホンと付属品 ¥4,099 | 参考差价 +60.9% | 目立った傷や汚れなし
 https://jp.mercari.com/item/m48930269388
-「接触不良あり」 SENNHEISER IE200 有線イヤホン ¥5,450 | 参考差价 +52.8% | 目立った傷や汚れなし
-https://jp.mercari.com/item/m47343781730
-【新品・送料無料】軽量中空彫刻デザイン: 両側に中空彫刻を採用した insta360 X3 用ケージは、右側に 1/4 ¥3,578 | 参考差价 +47.4% | 新品、未使用
-https://item.fril.jp/39d343db516b1a660489199f3dab73fa
 SONY WH-1000XM4 LIMITED EDITION ¥7,800 | 参考差价 +46.9% | 目立った傷や汚れなし
 https://jp.mercari.com/item/m40428264263
 覆盖不完整，请勿将缺失数据视为零。
