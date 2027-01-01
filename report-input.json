@@ -1,17 +1,17 @@
 {
- "run_id": "2027-01-02 05:00 JST",
- "finished_at": "2027-01-02 05:50",
+ "run_id": "2027-01-02 06:00 JST",
+ "finished_at": "2027-01-02 06:21",
  "status": "partial",
- "searched_count": 4361,
+ "searched_count": 4594,
  "new_count": 0,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4361,
+  "scanned": 4594,
   "checked": 40,
-  "qualified": 1,
+  "qualified": 2,
   "condition": 11,
-  "sold": 7,
-  "unknown": 21
+  "sold": 8,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -19,6 +19,23 @@
   "PayPay Furima (PayPayフリマ)": "限流，覆盖不足"
  },
  "items": [
+  {
+   "category": "Technics EAH-AZ80",
+   "title": "Technics EAH-AZ80 シルバー 左右イヤホンと付属品",
+   "price": 4099,
+   "reference": 10488,
+   "currency": "JPY",
+   "eligible": true,
+   "verified": true,
+   "available": true,
+   "condition": "目立った傷や汚れなし",
+   "detail_checked": true,
+   "detail_checked_at": "2027-01-01T21:21:00.304653+00:00",
+   "device_confirmed": true,
+   "accessory_only": false,
+   "subcategory": "テレビ・オーディオ・カメラ",
+   "url": "https://jp.mercari.com/item/m48930269388"
+  },
   {
    "category": "WH-1000XM4",
    "title": "SONY WH-1000XM4 LIMITED EDITION",
@@ -30,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T20:50:18.286249+00:00",
+   "detail_checked_at": "2027-01-01T21:21:45.288585+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
