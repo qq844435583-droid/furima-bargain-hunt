@@ -1,17 +1,17 @@
 {
- "run_id": "2027-01-01 08:00 JST",
- "finished_at": "2027-01-01 08:50",
+ "run_id": "2027-01-01 09:00 JST",
+ "finished_at": "2027-01-01 09:22",
  "status": "partial",
- "searched_count": 4429,
+ "searched_count": 4219,
  "new_count": 1,
  "drop_count": 0,
  "strict_stats": {
-  "scanned": 4429,
+  "scanned": 4219,
   "checked": 40,
-  "qualified": 3,
-  "condition": 11,
-  "sold": 5,
-  "unknown": 21
+  "qualified": 1,
+  "condition": 13,
+  "sold": 6,
+  "unknown": 20
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -20,55 +20,21 @@
  },
  "items": [
   {
-   "category": "HD650",
-   "title": "ONSO 03 HD650/660Sケーブル 4.4MM",
-   "price": 11999,
-   "reference": 26219.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T23:50:24.446768+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m46823439810"
-  },
-  {
    "category": "Technics EAH-AZ80",
-   "title": "【美品】Technics EAH-AZ80 左イヤホン シルバー",
-   "price": 5980,
-   "reference": 11536,
+   "title": "Technics EAH-AZ80 シルバー 左右イヤホンと付属品",
+   "price": 3999,
+   "reference": 10488,
    "currency": "JPY",
    "eligible": true,
    "verified": true,
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2026-12-31T23:50:39.330718+00:00",
+   "detail_checked_at": "2027-01-01T00:21:12.559968+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m98149613888"
-  },
-  {
-   "category": "HD650",
-   "title": "超希少!16コア2Pin(L/R) HD650 660S用4.4mmバランス接続",
-   "price": 13980,
-   "reference": 26219.5,
-   "currency": "JPY",
-   "eligible": true,
-   "verified": true,
-   "available": true,
-   "condition": "新品、未使用",
-   "detail_checked": true,
-   "detail_checked_at": "2026-12-31T23:50:46.355444+00:00",
-   "device_confirmed": false,
-   "accessory_only": false,
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "url": "https://jp.mercari.com/item/m40346513353"
+   "url": "https://jp.mercari.com/item/m48930269388"
   }
  ]
 }
