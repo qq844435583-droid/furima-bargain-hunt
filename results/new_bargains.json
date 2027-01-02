@@ -1,38 +1,4 @@
 {
  "run_at": null,
- "bargains": [
-  {
-   "site": "mercari",
-   "site_label": "Mercari (メルカリ)",
-   "category": "bluetooth_earphones",
-   "group": "Technics EAH-AZ100",
-   "query": "Technics EAH-AZ100",
-   "title": "【美品】Technics EAH-AZ100-K ワイヤレスイヤホン ブラック",
-   "price_jpy": 10999,
-   "url": "https://jp.mercari.com/item/m68469504127",
-   "first_seen_at": "2027-01-02T06:03:43.778714+00:00",
-   "listed_at_text": null,
-   "category_path": null,
-   "price_drop_from": 16865,
-   "available": true,
-   "condition": "目立った傷や汚れなし",
-   "subcategory": "テレビ・オーディオ・カメラ",
-   "device_confirmed": true,
-   "accessory_only": false,
-   "eligible": true,
-   "sold": false,
-   "detail_checked": true,
-   "detail_checked_at": "2027-01-02T06:12:28.750339+00:00",
-   "price": 10999,
-   "group_median_jpy": 24642.0,
-   "reference_source": "history_asking_price",
-   "low_confidence": true,
-   "grade": "S",
-   "group_count": 6,
-   "reasons": [
-    "10999 <= 70% of reference median 24642 (n=6, history_asking_price)"
-   ],
-   "description_checked": true
-  }
- ]
+ "bargains": []
 }
