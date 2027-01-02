@@ -1,17 +1,17 @@
 {
- "run_id": "2027-01-02 08:00 JST",
- "finished_at": "2027-01-02 08:47",
+ "run_id": "2027-01-02 09:00 JST",
+ "finished_at": "2027-01-02 09:20",
  "status": "partial",
- "searched_count": 4465,
- "new_count": 0,
- "drop_count": 0,
+ "searched_count": 4339,
+ "new_count": 1,
+ "drop_count": 1,
  "strict_stats": {
-  "scanned": 4465,
+  "scanned": 4339,
   "checked": 40,
   "qualified": 2,
   "condition": 11,
-  "sold": 9,
-  "unknown": 18
+  "sold": 8,
+  "unknown": 19
  },
  "platforms": {
   "Rakuma (ラクマ)": "正常",
@@ -30,7 +30,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T23:46:17.392836+00:00",
+   "detail_checked_at": "2027-01-02T00:20:06.316501+00:00",
    "device_confirmed": true,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
@@ -47,7 +47,7 @@
    "available": true,
    "condition": "目立った傷や汚れなし",
    "detail_checked": true,
-   "detail_checked_at": "2027-01-01T23:47:05.656755+00:00",
+   "detail_checked_at": "2027-01-02T00:20:49.159663+00:00",
    "device_confirmed": false,
    "accessory_only": false,
    "subcategory": "テレビ・オーディオ・カメラ",
